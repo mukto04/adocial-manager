@@ -1,0 +1,74 @@
+import { Check } from "lucide-react";
+import { AD_PLATFORMS, PLATFORMS_INTRO, PLATFORM_TRUST } from "@/data/siteData";
+import { Reveal } from "@/components/motion/MotionPrimitives";
+import { PlatformIcon } from "@/components/sections/PlatformIcon";
+
+function PlatformChip({ p }: { p: (typeof AD_PLATFORMS)[number] }) {
+  return (
+    <div className="flex shrink-0 items-center gap-3 rounded-full border border-line bg-white py-2 pl-2 pr-5">
+      <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface">
+        <PlatformIcon id={p.id} />
+      </span>
+      <span className="flex flex-col text-left">
+        <span className="type-body-medium leading-tight text-ink">{p.name}</span>
+        <span className="type-caption text-ink-secondary">{p.spec}</span>
+      </span>
+      <span className="ml-1 rounded-full bg-surface-strong px-2.5 py-0.5 type-caption font-medium text-brand-strong">
+        {p.tag}
+      </span>
+    </div>
+  );
+}
+
+export function PlatformsSection() {
+  const repeated = [...AD_PLATFORMS, ...AD_PLATFORMS, ...AD_PLATFORMS, ...AD_PLATFORMS];
+
+  return (
+    <section aria-label={PLATFORMS_INTRO.eyebrow} className="w-full bg-white py-[60px] overflow-hidden">
+      <Reveal yOffset={30} className="mx-auto max-w-[1320px] px-5 md:px-[30px] 2xl:px-0">
+        <p className="text-center type-label-medium uppercase tracking-[0.08em] text-brand-strong">
+          {PLATFORMS_INTRO.eyebrow}
+        </p>
+        <p className="mt-2 text-center type-lead text-ink-secondary mb-8 md:mb-10">
+          {PLATFORMS_INTRO.copy}
+        </p>
+      </Reveal>
+
+      {/* Desktop & tablet: infinite marquee with edge vignette, pauses on hover */}
+      <Reveal yOffset={30} delay={0.06} className="hidden md:block marquee-wrapper overflow-hidden">
+        <div
+          style={{
+            maskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+            WebkitMaskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+          }}
+        >
+          <ul className="animate-marquee-logos flex items-center gap-5">
+            {repeated.map((p, idx) => (
+              <li key={`${p.id}-${idx}`} aria-hidden={idx >= AD_PLATFORMS.length ? true : undefined}>
+                <PlatformChip p={p} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Reveal>
+
+      {/* Mobile: vertical list */}
+      <Reveal yOffset={30} delay={0.06} className="md:hidden flex flex-col items-center gap-3 px-5">
+        {AD_PLATFORMS.map((p) => (
+          <PlatformChip key={p.id} p={p} />
+        ))}
+      </Reveal>
+
+      <Reveal yOffset={20} delay={0.1} className="mx-auto max-w-[1320px] px-5 md:px-[30px] 2xl:px-0">
+        <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+          {PLATFORM_TRUST.map((item) => (
+            <li key={item} className="inline-flex items-center gap-2 type-label-medium text-ink">
+              <Check className="h-4 w-4 text-brand-strong" aria-hidden="true" />
+              {item}
+            </li>
+          ))}
+        </ul>
+      </Reveal>
+    </section>
+  );
+}

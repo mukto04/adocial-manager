@@ -1,0 +1,946 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  /* ==========================================================================
+     Adocial Light Theme — brand blue sampled from logo (#275FEB)
+     WCAG contrast (normal text needs 7:1 for AAA, large text 4.5:1):
+       ink            #0B1633  on #FFF 17.85 · on surface 16.79 · on surface-strong 15.63
+       ink-secondary  #3A4560  on #FFF  9.55 · on surface  8.98 · on surface-strong  8.36
+       brand-strong   #1A45B8  on #FFF  8.12 · on surface  7.63 · on surface-strong  7.11
+       #FFF on brand-strong 8.12 · #FFF on brand-deep 9.41 · #FFF on ink 17.85
+       ink-muted      #5B6478  on #FFF  5.93 · on canvas 5.54 — large/secondary headings
+       brand (logo)   #275FEB  on #FFF  5.35 — decorative / large text (>=24px) only
+     Flat surfaces only: no gradient backgrounds outside the hero.
+     ========================================================================== */
+  --bg-page: #ffffff;
+  --bg-surface: #f7f8fa;
+  --bg-surface-strong: #eef0f4;
+  /* Neutral grey band; alternates with white to separate sections */
+  --bg-canvas: #f6f7f9;
+
+  --ink-primary: #0b1633;
+  --ink-secondary: #3a4560;
+  --ink-muted: #5b6478;
+  /* Lighter step of brand-tint (hero-glow family). Closing CTA band. */
+  --brand-tint-soft: #e9effd;
+
+  --brand: #275feb;
+  --brand-strong: #1a45b8;
+  --brand-deep: #173da3;
+  --brand-tint: #dbe5fd;
+
+  --line: #e3e6eb;
+  --line-strong: #cdd2da;
+
+  /* shadcn/ui semantic mapping */
+  --background: #ffffff;
+  --foreground: #0b1633;
+  --card: #ffffff;
+  --card-foreground: #0b1633;
+  --popover: #ffffff;
+  --popover-foreground: #0b1633;
+  --primary: #1a45b8;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f8ff;
+  --secondary-foreground: #0b1633;
+  --muted: #f7f8fa;
+  --muted-foreground: #3a4560;
+  --accent: #eaf0fe;
+  --accent-foreground: #1a45b8;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: #e3e6eb;
+  --input: #ffffff;
+  --ring: #275feb;
+  --radius: 1.25rem;
+
+  /* ==========================================================================
+     Unified Typography Design System — Font Families, Weights, Scales, Rhythm
+     ========================================================================== */
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display-family: var(--font-host-grotesk), "Host Grotesk", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-barlow-family: var(--font-barlow), "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-geist-family: var(--font-geist), "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-accent-family: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+
+  /* Static UI / Body Sizes */
+  --font-button: 1.125rem;     /* 18px */
+  --font-quote: 1.125rem;      /* 18px */
+  --font-lead: 1.25rem;        /* 20px */
+  --font-body-lg: 1.125rem;    /* 18px */
+  --font-body: 1rem;           /* 16px */
+  --font-body-sm: 0.9375rem;   /* 15px */
+  --font-label: 0.875rem;      /* 14px */
+  --font-small: 0.8125rem;     /* 13px */
+  --font-caption: 0.75rem;     /* 12px */
+  --font-micro: 0.625rem;      /* 10px – tiny UI tags inside illustrations */
+
+  /* Font Weights */
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Line Heights */
+  --line-height-stat: 1.1;
+  --line-height-statement: 1.12;
+  --line-height-poster: 0.78;
+  --line-height-heading: 1.2;
+  --line-height-subheading: 1.3;
+  --line-height-faq: 1.35;
+  --line-height-h3: 1.4;
+  --line-height-prose: 1.5;
+  --line-height-lead: 1.6;
+  --line-height-label: 1.6;
+  --line-height-body: 1.7;
+  --line-height-article: 1.75;
+  --line-height-step: 1.2;
+  --line-height-small: 1.3;
+
+  /* Letter Spacing */
+  --tracking-display: -0.06em;
+  --tracking-button: -0.05em;
+  --tracking-heading: -0.04em;
+  --tracking-subheading: -0.03em;
+  --tracking-normal: 0em;
+}
+
+@theme inline {
+  --breakpoint-2xl: 90rem;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-host-grotesk), "Host Grotesk", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-barlow: var(--font-barlow), "Barlow", sans-serif;
+  --font-geist: var(--font-geist), "Geist", sans-serif;
+  --font-accent: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+
+  /* Font-size utilities bound to the global tokens below (text-body, text-figure-lg, ...).
+     Use these instead of arbitrary sizes like text-[16px]. Tune sizes in :root /
+     .typography-marketing only. Names avoid colour names (accent, line, ...). */
+  --text-caption: var(--font-caption);
+  --text-small: var(--font-small);
+  --text-label: var(--font-label);
+  --text-body-sm: var(--font-body-sm);
+  --text-body-lg: var(--font-body-lg);
+  --text-body: var(--font-body);
+  --text-quote: var(--font-quote);
+  --text-lead: var(--font-lead);
+  --text-micro: var(--font-micro);
+  --text-card-title: var(--type-card-title);
+  --text-plan-name: var(--type-plan-name);
+  --text-figure-xs: var(--type-figure-xs);
+  --text-figure-sm: var(--type-figure-sm);
+  --text-figure-md: var(--type-figure-md);
+  --text-figure-lg: var(--type-figure-lg);
+  --text-figure-xl: var(--type-figure-xl);
+  --text-numeral: var(--type-numeral);
+  --text-marquee: var(--type-marquee);
+  --text-statement: var(--type-statement);
+  --text-poster: var(--type-poster);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-brand-tint-soft: var(--brand-tint-soft);
+  --color-surface: var(--bg-surface);
+  --color-surface-strong: var(--bg-surface-strong);
+  --color-canvas: var(--bg-canvas);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-tint: var(--brand-tint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+}
+
+/* ============================================================================
+   Marketing Typography Scale Preset (.typography-marketing)
+   Mobile first -> Tablet (768px) -> Desktop 2xl (1440px)
+   ============================================================================ */
+.typography-marketing {
+  --type-display: 2.625rem;      /* 42px */
+  --type-display-sub: 2.5rem;    /* 40px */
+  --type-h1: 2.5rem;             /* 40px */
+  --type-h1-article: 2.25rem;    /* 36px */
+  --type-h2: 2.25rem;            /* 36px */
+  --type-subsection: 1.75rem;    /* 28px */
+  --type-h3: 1.625rem;           /* 26px */
+  --type-h4: 1.375rem;           /* 22px */
+  --type-h5: 1.5rem;             /* 24px */
+  --type-wordmark: clamp(3.5rem, min(27vw, 40svh), 26rem); /* fluid, footer sign-off wordmark; height-capped so the footer fits one viewport */
+  --type-footer-wordmark: clamp(2.75rem, min(12svh, 15vw), 9rem); /* fluid, torn-poster footer wordmark (sits under the tear) */
+  --type-stat: 2.25rem;          /* 36px */
+  --type-faq: 1.375rem;          /* 22px */
+  --type-list: 1.125rem;         /* 18px */
+  --type-callout: 1.25rem;       /* 20px */
+
+  /* Component headings */
+  --type-card-title: 1.375rem;   /* 22px – titles inside cards/panels */
+  --type-plan-name: 2.125rem;    /* 34px – italic serif plan names */
+  --type-accent: 1.625rem;       /* 26px – italic serif labels */
+
+  /* Numerals & figures (prices, KPIs, step numbers) */
+  --type-figure-xs: 1.5rem;      /* 24px */
+  --type-figure-sm: 1.625rem;    /* 26px */
+  --type-figure-md: 3rem;        /* 48px */
+  --type-figure-lg: 3.25rem;     /* 52px */
+  --type-figure-xl: 6rem;        /* 96px */
+  --type-numeral: 5.5rem;        /* 88px – decorative step numbers */
+
+  /* Display effects */
+  --type-marquee: 1.4rem;        /* ~22px */
+  --type-statement: clamp(2rem, 4.6vw, 4.5rem);
+  --type-poster: 44cqw;          /* fills its @container width */
+}
+
+@media (min-width: 640px) {
+  .typography-marketing {
+    --type-faq: 1.625rem;        /* 26px */
+    --type-list: 1.25rem;        /* 20px */
+    --type-marquee: 1.9rem;      /* ~30px */
+  }
+}
+
+@media (min-width: 768px) {
+  .typography-marketing {
+    --type-display: 3.5rem;      /* 56px */
+    --type-display-sub: 3.5rem;  /* 56px */
+    --type-h1: 3rem;             /* 48px */
+    --type-h1-article: 2.75rem;  /* 44px */
+    --type-h2: 2.75rem;          /* 44px */
+    --type-subsection: 2rem;     /* 32px */
+    --type-h3: 1.875rem;         /* 30px */
+    --type-faq: 1.875rem;        /* 30px */
+    --type-stat: 2.625rem;       /* 42px */
+    --type-callout: 1.375rem;    /* 22px */
+    --type-card-title: 1.5rem;   /* 24px */
+    --type-plan-name: 2.5rem;    /* 40px */
+    --type-figure-xs: 1.75rem;   /* 28px */
+    --type-figure-sm: 2rem;      /* 32px */
+    --type-figure-md: 4rem;      /* 64px */
+    --type-figure-lg: 4.5rem;    /* 72px */
+    --type-figure-xl: 8.75rem;   /* 140px */
+    --type-marquee: 2.4rem;      /* ~38px */
+  }
+}
+
+@media (min-width: 1440px) {
+  .typography-marketing {
+    --type-display: 4.375rem;    /* 70px */
+    --type-h2: 3rem;             /* 48px */
+  }
+}
+
+/* ============================================================================
+   Semantic Typography Classes (Zero Hardcoded Component Font Styles)
+   ============================================================================ */
+.type-display {
+  font-family: var(--font-display-family);
+  font-size: var(--type-display);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+}
+
+/* Uppercase poster headline (home closing CTA): heavy, tight leading. */
+.type-display-poster {
+  font-family: var(--font-display-family);
+  font-size: var(--type-display-sub);
+  font-weight: var(--font-bold);
+  line-height: 0.98;
+  letter-spacing: var(--tracking-subheading);
+  text-transform: uppercase;
+}
+
+.type-display-sub {
+  font-family: var(--font-display-family);
+  font-size: var(--type-display-sub);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h1 {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h1);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h1-article {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h1-article);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h2 {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h2);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-subsection {
+  font-family: var(--font-display-family);
+  font-size: var(--type-subsection);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-subheading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h3 {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h3);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-h3);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h3-compact {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h3);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-subheading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-h4 {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h4);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-h3);
+  letter-spacing: var(--tracking-subheading);
+}
+
+.type-wordmark {
+  font-family: var(--font-display-family);
+  font-size: var(--type-wordmark);
+  font-weight: var(--font-semibold);
+  line-height: 0.9;
+  letter-spacing: var(--tracking-display);
+}
+
+.type-h5 {
+  font-family: var(--font-display-family);
+  font-size: var(--type-h5);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-subheading);
+  letter-spacing: var(--tracking-subheading);
+}
+
+.type-stat {
+  font-family: var(--font-geist-family);
+  font-size: var(--type-stat);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-stat);
+  letter-spacing: var(--tracking-subheading);
+}
+
+.type-faq {
+  font-family: var(--font-display-family);
+  font-size: var(--type-faq);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-faq);
+  letter-spacing: var(--tracking-heading);
+}
+
+.type-callout {
+  font-family: var(--font-sans);
+  font-size: var(--type-callout);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-prose);
+  letter-spacing: var(--tracking-subheading);
+}
+
+.type-list {
+  font-family: var(--font-sans);
+  font-size: var(--type-list);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-lead);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-lead {
+  font-family: var(--font-sans);
+  font-size: var(--font-lead);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-lead);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-quote {
+  font-family: var(--font-sans);
+  font-size: var(--font-quote);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-quote);
+  letter-spacing: var(--tracking-button);
+}
+
+.type-button {
+  font-family: var(--font-sans);
+  font-size: var(--font-button);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-body);
+  letter-spacing: var(--tracking-button);
+}
+
+.type-button-sm {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-prose);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-button-ui {
+  font-family: var(--font-sans);
+  font-size: var(--font-label);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-prose);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-body {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-body);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-body-medium {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-body);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-body-article {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-article);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-body-sm {
+  font-family: var(--font-sans);
+  font-size: var(--font-body-sm);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-lead);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-nav-mobile {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-prose);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-nav-mobile-active {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-prose);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-label {
+  font-family: var(--font-sans);
+  font-size: var(--font-label);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-label);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-label-medium {
+  font-family: var(--font-sans);
+  font-size: var(--font-label);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-label);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-step {
+  font-family: var(--font-barlow-family);
+  font-size: var(--font-label);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-step);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-small {
+  font-family: var(--font-sans);
+  font-size: var(--font-small);
+  font-weight: var(--font-medium);
+  line-height: var(--line-height-small);
+  letter-spacing: var(--tracking-normal);
+}
+
+.type-caption {
+  font-family: var(--font-sans);
+  font-size: var(--font-caption);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-label);
+  letter-spacing: var(--tracking-normal);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+/* Brand accent for large headings (>=24px; #275FEB is 5.35:1 on white, AAA-large) */
+.text-accent-large {
+  color: var(--brand);
+}
+
+::selection {
+  background: var(--brand-tint);
+  color: var(--ink-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+
+/* Hero headline rotator */
+@keyframes word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Progressive enhancement for scroll reveals: content is visible in the
+   server HTML and only takes its hidden "before" state once the client has
+   hydrated (ClientProviders adds .motion-ready). Broken/blocked JS, crawlers
+   and screenshot tools therefore never see a blank page. */
+html:not(.motion-ready) [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Hero load-in (opacity/transform only, so content stays in SSR HTML for LCP) */
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-in {
+  animation: hero-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Hero eyebrow: a soft light sweep crosses the pill every few seconds. */
+.eyebrow-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.9) 50%, transparent 70%);
+  transform: translateX(-120%);
+  animation: eyebrow-sheen 4.5s cubic-bezier(0.22, 1, 0.36, 1) 1s infinite;
+  pointer-events: none;
+}
+
+@keyframes eyebrow-sheen {
+  0% { transform: translateX(-120%); }
+  35%, 100% { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eyebrow-sheen::after { animation: none; display: none; }
+}
+
+.animate-word-in {
+  display: inline-block;
+  animation: word-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Marquee Keyframes */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-logos {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee-gallery {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-logos,
+.marquee-wrapper:hover .animate-marquee-gallery {
+  animation-play-state: paused;
+}
+
+/* Pillar carousel: a card that wraps to the far end fades in there instead of sliding across the row */
+@keyframes pillar-wrap-in {
+  from {
+    opacity: 0;
+    scale: 0.94;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+/* Accordion Smooth Transitions */
+@keyframes accordion-down {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+  to {
+    height: 0;
+    opacity: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Lenis smooth scroll: it animates scroll itself, so native smooth must be off */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Home: pause-on-hover marquee used by the channel ticker */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 38s linear infinite;
+}
+.marquee-hover:hover .marquee-track {
+  animation-play-state: paused;
+}
+.marquee-track.marquee-reverse {
+  animation-direction: reverse;
+}
+.marquee-track.marquee-fast {
+  animation-duration: 30s;
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee-logos,
+  .animate-marquee-gallery,
+  .animate-word-in,
+  .hero-in,
+  .animate-accordion-down,
+  .animate-accordion-up,
+  .marquee-track {
+    animation: none !important;
+  }
+}
+
+/* Drifting glow blob (footer CTA) */
+.aurora-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.45;
+  will-change: transform;
+  animation: aurora-drift 20s ease-in-out infinite alternate;
+}
+@keyframes aurora-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(6vw, -4vh, 0) scale(1.15); }
+  100% { transform: translate3d(-5vw, 3vh, 0) scale(0.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob { animation: none; }
+}
+
+/* Card surfaces. Flat on purpose: the site uses no gradient backgrounds
+   outside the hero. Kept as classes so every card shares one definition. */
+.surface-glow {
+  background: #fff;
+}
+.surface-brand-soft {
+  background: var(--brand-tint);
+}
+/* Section backdrop glow, used behind section content. */
+.section-glow {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.35;
+}
+
+/* ROI calculator range input: filled track is set inline; this styles the rail and thumb. */
+.roi-range {
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.roi-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--brand);
+  box-shadow: 0 4px 12px -4px rgba(26, 69, 184, 0.5);
+}
+.roi-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--brand);
+  box-shadow: 0 4px 12px -4px rgba(26, 69, 184, 0.5);
+}
+.roi-range:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+
+/* Typewriter caret (hero subtitle) */
+.typewriter-caret {
+  animation: caret-blink 1s steps(1) infinite;
+}
+@keyframes caret-blink {
+  50% { opacity: 0; }
+}
+
+/* Italic serif accent for short labels (footer column headings). 26px. */
+.type-accent {
+  font-family: var(--font-accent-family);
+  font-style: italic;
+  font-size: var(--type-accent);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-heading);
+  letter-spacing: 0;
+}
+
+/* Home closing CTA: tile ring turns once per cycle (see OrbitCta). */
+@keyframes orbit-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Pushpin tear footer (see components/layout/TearFooter): display face for the
+   wordmark, column CTAs and top-bar logo. Sizes stay with the component, which
+   scales them to its container. */
+.adocial-tear .tpf-word,
+.adocial-tear .tpf-big,
+.adocial-tear .tpf-eye,
+.adocial-tear-logo {
+  font-family: var(--font-display-family);
+}
+/* Column headings ("services", "company"): italic serif accent. */
+.adocial-tear .tpf-col h3 {
+  font-family: var(--font-accent-family);
+  font-style: italic;
+  font-size: var(--type-accent);
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: 0.9;
+}
+.adocial-tear .tpf-col h3 .tpf-ico {
+  width: 0.7em;
+  height: 0.7em;
+}
+/* Top bar edges line up with the link columns (14% on desktop). */
+@container (min-width: 621px) {
+  .adocial-tear .tpf-top {
+    padding: 0 14%;
+  }
+}
+/* Top bar, left: back-to-top + socials as one frosted pill of equal buttons. */
+.adocial-tear .tpf-top .tpf-row {
+  font-size: var(--font-body-sm);
+  gap: 0.25em;
+  padding: 0.3em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22), 0 10px 30px -16px rgba(11, 22, 51, 0.45);
+  backdrop-filter: blur(10px);
+}
+.adocial-tear .tpf-top .tpf-row > span:empty {
+  display: none;
+}
+.adocial-tear .tpf-top .tpf-ib {
+  width: 2.6em;
+  height: 2.6em;
+  margin: 0;
+}
+/* No lift inside the pill: the white circle must stay centred in it. */
+.adocial-tear .tpf-top .tpf-ib:hover {
+  transform: none;
+  background: #fff;
+  color: var(--brand);
+}
+.adocial-tear .tpf-top .tpf-ib .tpf-ico {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+/* Divider between back-to-top and the socials. */
+.adocial-tear .tpf-top .tpf-up {
+  position: relative;
+  margin-right: 0.35em;
+}
+.adocial-tear .tpf-top .tpf-up::after {
+  content: "";
+  position: absolute;
+  right: -0.45em;
+  top: 25%;
+  bottom: 25%;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Top bar, centre: the Adocial mark on a white tile. */
+.adocial-tear-logo {
+  font-size: var(--font-body-lg);
+  display: grid;
+  place-items: center;
+  width: 2.7em;
+  height: 2.7em;
+  border-radius: 0.85em;
+  background: #fff;
+  box-shadow: 0 14px 30px -14px rgba(11, 22, 51, 0.55), inset 0 -2px 0 rgba(11, 22, 51, 0.06);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.adocial-tear-logo img {
+  width: 1.6em;
+  height: auto;
+}
+.adocial-tear .tpf-logo:hover .adocial-tear-logo {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+/* Top bar, right: email as a frosted pill with a white copy chip. */
+.adocial-tear .tpf-top .tpf-mail {
+  gap: 0.7em;
+  padding: 0.35em 0.35em 0.35em 1.15em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22), 0 10px 30px -16px rgba(11, 22, 51, 0.45);
+  backdrop-filter: blur(10px);
+  font-weight: var(--font-medium);
+}
+.adocial-tear .tpf-top .tpf-mail .tpf-ico {
+  width: 2.1em;
+  height: 2.1em;
+  padding: 0.5em;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--brand);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.adocial-tear .tpf-top .tpf-mail:hover .tpf-ico {
+  transform: rotate(-8deg) scale(1.06);
+}
+
+/* Tear footer email pill: the pill shows focus (ring below), so the input
+   itself gets no square outline; autofill keeps the pill's own colours. */
+.adocial-tear .tpf-pill input:focus,
+.adocial-tear .tpf-pill input:focus-visible {
+  outline: none;
+}
+.adocial-tear .tpf-pill:focus-within {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.45), 0 12px 30px -14px rgba(11, 22, 51, 0.5);
+}
+.adocial-tear .tpf-pill input:-webkit-autofill,
+.adocial-tear .tpf-pill input:-webkit-autofill:hover,
+.adocial-tear .tpf-pill input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--brand);
+  -webkit-box-shadow: 0 0 0 100px #fff inset;
+  caret-color: var(--brand);
+  transition: background-color 9999s;
+}

@@ -1,0 +1,49 @@
+/* Route Globe: layout only; type comes from the global type tokens. */
+@layer components {
+  .rg {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .rg__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    /* Horizontal drags spin the globe; vertical swipes still scroll the page. */
+    touch-action: pan-y;
+  }
+
+  .rg[data-dragging] .rg__canvas {
+    cursor: grabbing;
+  }
+
+  .rg__tip {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    background: var(--rg-tip-bg, rgb(255 255 255 / 0.92));
+    box-shadow: 0 10px 24px -14px rgb(11 22 51 / 0.45);
+    white-space: nowrap;
+    pointer-events: none;
+    transform: translate(-50%, calc(-100% - 12px));
+  }
+
+  .rg__tip span {
+    color: var(--rg-muted);
+  }
+
+  .rg__sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}

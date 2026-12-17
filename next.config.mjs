@@ -2,9 +2,10 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    unoptimized: true,
+    // WebP only: the dev optimizer hung encoding AVIF for some tiles (requests
+    // never answered, tiles stayed blank). Sources are small WebPs already.
+    formats: ["image/webp"],
   },
 };
 
 export default nextConfig;
-

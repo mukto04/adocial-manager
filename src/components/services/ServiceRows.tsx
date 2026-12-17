@@ -1,0 +1,114 @@
+"use client";
+
+import Link from "next/link";
+import { m, useReducedMotion } from "framer-motion";
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { Container } from "@/components/home/primitives";
+import { Button, ArrowBadge } from "@/components/ui/button";
+import { SERVICE_SHOWCASE, SERVICES, SERVICES_PAGE } from "@/data/siteData";
+import { BarsVisual, GraphVisual, MergeVisual, MetricsVisual } from "./ServiceVisuals";
+
+/*
+ * Service detail rows (Growza-style): one card per service, copy and an
+ * animated data visual swapping sides on every other row. Each card rises
+ * 80px on a soft spring as it enters; the visual inside runs its own
+ * entrance. Below lg each card stacks: visual first, then copy.
+ */
+
+type Row = { id: string; title: string; platform: string; description: string; points: string[]; stats?: { value: string; label: string }[] };
+
+const ROWS: Row[] = [
+  ...SERVICES.map(({ id, title, platform, description, points, stats }) => ({ id, title, platform, description, points, stats })),
+  (({ id, title, platform, description, tags }) => ({ id, title, platform, description, points: tags }))(SERVICE_SHOWCASE.reporting),
+];
+
+const VISUALS: Record<string, { node: React.ReactNode; align: string }> = {
+  meta: { node: <MergeVisual />, align: "items-center justify-center" },
+  google: { node: <BarsVisual />, align: "items-center justify-center pb-6" },
+  tracking: { node: <GraphVisual />, align: "" },
+  reporting: { node: <MetricsVisual />, align: "items-center justify-center pb-6" },
+};
+
+/* Card entrance: 80px rise, ~1.5s spring with ~1% overshoot (reference). */
+const CARD_SPRING = { type: "spring", stiffness: 44, damping: 10.6, mass: 1 } as const;
+
+export function ServiceRows() {
+  const reduce = useReducedMotion();
+
+  return (
+    <section aria-label="Services" className="bg-white pb-20 md:pb-28">
+      <Container className="flex flex-col gap-5">
+        {ROWS.map((s, i) => {
+          const visual = VISUALS[s.id];
+          return (
+            <m.article
+              key={s.id}
+              id={s.id}
+              initial={reduce ? false : { opacity: 0, y: 80 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -100px 0px" }}
+              transition={CARD_SPRING}
+              className="grid scroll-mt-28 grid-cols-1 items-center gap-8 rounded-[28px] border border-line bg-canvas p-3 md:p-4 lg:grid-cols-2 lg:gap-6"
+            >
+              <div
+                className={cn(
+                  "relative flex aspect-[4/3] overflow-hidden rounded-[22px] border border-line bg-white bg-[radial-gradient(circle_at_50%_40%,var(--brand-tint-soft)_0%,transparent_65%)]",
+                  visual.align,
+                  i % 2 === 1 && "lg:order-last",
+                )}
+              >
+                {visual.node}
+              </div>
+
+              <div className="px-3 pb-5 md:px-8 lg:py-10">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="font-display text-figure-sm leading-none text-brand-strong">0{i + 1}</span>
+                  {/* Same shiny pill as the landing hero eyebrow: glass, brand shadow, light sweep. */}
+                  <span className="eyebrow-sheen relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-white bg-gradient-to-b from-white to-brand-tint-soft py-1.5 pr-4 pl-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint">
+                    <span className="relative flex h-2 w-2" aria-hidden="true">
+                      <span className="absolute inset-0 rounded-full bg-brand opacity-40 blur-[3px]" />
+                      <span className="relative h-2 w-2 rounded-full bg-brand" />
+                    </span>
+                    {s.platform}
+                  </span>
+                </div>
+                <h2 className="mt-6 type-h3 text-ink">{s.title}</h2>
+                <p className="mt-3 max-w-[480px] type-body text-ink-secondary">{s.description}</p>
+
+                {s.stats && (
+                  <dl className="mt-6 flex gap-8">
+                    {s.stats.map((st) => (
+                      <div key={st.label} className="flex flex-col-reverse">
+                        <dt className="mt-1 type-label text-ink-muted">{st.label}</dt>
+                        <dd className="type-h5 tabular-nums text-ink">{st.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+
+                <ul className="mt-6 grid gap-3">
+                  {s.points.map((t) => (
+                    <li key={t} className="flex items-center gap-3 type-body-medium text-ink">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-strong">
+                        <Check className="h-3.5 w-3.5" strokeWidth={2.5} aria-hidden="true" />
+                      </span>
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+
+                <Button asChild variant="pill" badge="start" className="mt-8">
+                  <Link href="/contact">
+                    <ArrowBadge />
+                    <span>{SERVICES_PAGE.cta}</span>
+                  </Link>
+                </Button>
+              </div>
+            </m.article>
+          );
+        })}
+      </Container>
+    </section>
+  );
+}
