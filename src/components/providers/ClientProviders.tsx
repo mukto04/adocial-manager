@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import dynamic from "next/dynamic";
 import { LazyMotion, MotionConfig } from "framer-motion";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
 
 const Toaster = dynamic(
   () => import("react-hot-toast").then((mod) => mod.Toaster),
@@ -21,6 +22,7 @@ export function ClientProviders({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
+    <ThemeProvider>
     <LazyMotion features={loadFeatures}>
       <MotionConfig reducedMotion="user">
         <SmoothScroll />
@@ -42,5 +44,6 @@ export function ClientProviders({ children }: { children: React.ReactNode }) {
         />
       </MotionConfig>
     </LazyMotion>
+    </ThemeProvider>
   );
 }

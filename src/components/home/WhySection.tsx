@@ -1,18 +1,21 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { Check, X } from "lucide-react";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { PillarCarousel } from "@/components/approach/PillarCarousel";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
-import { COMPARISON, HOME } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * Why us: the four pillars (one open card at a time), then a full-width navy comparison. Each comparison row pairs the typical
  * agency habit with what Adocial does instead, divided by hairlines.
  */
 export function WhySection() {
+  const { COMPARISON, HOME } = useSiteData();
+  const t = useTranslations("ui.WhySection");
   return (
-    <section className="relative overflow-x-clip bg-canvas py-20 md:py-28">
+    <section className="relative overflow-x-clip bg-canvas py-14 md:py-28">
       <CloudEdge from="white" to="canvas" />
       <Container className="relative">
         <PillarCarousel
@@ -22,8 +25,8 @@ export function WhySection() {
         {/* Visible gap above matches the section's bottom padding (80 / 112px). Below lg the
             carousel adds 8px of scroll padding, so take that off; on lg the cards end ~28px
             above the carousel box, so add that back. */}
-        <Reveal yOffset={30} duration={0.8} className="mt-[72px] md:mt-[104px] lg:mt-[140px]">
-          <div className="overflow-hidden rounded-[24px] bg-ink p-6 text-white md:p-10">
+        <Reveal yOffset={24} duration={0.6} className="mt-12 md:mt-[104px] lg:mt-[140px]">
+          <div className="overflow-hidden rounded-[24px] bg-night p-6 text-white md:p-10">
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
               <div className="flex flex-col">
                 <h3 className="type-h3 text-white">{COMPARISON.heading}</h3>
@@ -47,19 +50,19 @@ export function WhySection() {
                 />
 
                 <div className="relative hidden grid-cols-2 gap-6 pb-3 sm:grid">
-                  <p className="type-accent text-white/60">Typical agencies</p>
+                  <p className="type-accent text-white/60">{t("typicalAgencies")}</p>
                   <p className="type-accent text-white">Adocial</p>
                 </div>
                 <ul className="relative divide-y divide-white/12 border-t border-white/12 sm:divide-white/15 sm:border-white/15">
                   {COMPARISON.other.map((other, i) => (
                     <li key={other} className="grid grid-cols-1 gap-2 py-4 sm:grid-cols-2 sm:gap-6">
-                      <span className="flex items-center gap-3 type-body text-white/60">
+                      <span className="flex items-center gap-3 type-body text-white/70">
                         <X className="h-4 w-4 shrink-0" aria-hidden="true" />
-                        <span className="sr-only">Typical agencies:</span>
+                        <span className="sr-only">{t("typicalAgenciesSr")}</span>
                         {other}
                       </span>
                       <span className="flex items-center gap-3 type-body-medium text-white">
-                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand sm:bg-white sm:text-brand">
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand sm:bg-paper sm:text-brand">
                           <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
                         </span>
                         <span className="sr-only">Adocial:</span>

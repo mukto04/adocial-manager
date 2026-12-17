@@ -1,0 +1,54 @@
+{
+  "ComparisonSection": {
+    "notIncluded": "Not included: "
+  },
+  "HeroSection": {
+    "principlesLabel": "Our operating principles"
+  },
+  "NotFoundView": {
+    "eyebrow": "Error",
+    "heading": "Page Not Found",
+    "copy": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to Homepage"
+  },
+  "ServicesSection": {
+    "bookCall": "Book a free strategy call"
+  },
+  "StatementReveal": {
+    "label": "What we do",
+    "accentWords": "right people, qualified leads, clearer decisions"
+  },
+  "StepsSection": {
+    "eyebrow": "Live execution pipeline",
+    "heading": "From audit to scale.",
+    "deliverable": "Deliverable"
+  },
+  "StrategySection": {
+    "visualLabel": "Adocial growth system: audience, campaigns, measurement and optimization",
+    "growthSystem": "Growth<br></br>system"
+  },
+  "ServiceRows": {
+    "label": "Services"
+  },
+  "ServicesHero": {
+    "tile": {
+      "meta": "Meta Ads",
+      "google": "Google Ads",
+      "tracking": "Tracking & Optimization"
+    }
+  },
+  "PillarCarousel": {
+    "previous": "Previous pillar",
+    "next": "Next pillar",
+    "listLabel": "How we work with you",
+    "show": "Show {title}",
+    "learnMore": "Learn more"
+  },
+  "ProcessSteps": {
+    "tabsLabel": "Process steps",
+    "previous": "Previous step",
+    "next": "Next step",
+    "deliverable": "Deliverable",
+    "outcome": "Outcome"
+  }
+}

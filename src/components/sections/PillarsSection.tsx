@@ -1,6 +1,6 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { ShieldCheck, Video, Zap, LockOpen, UserCheck } from "lucide-react";
-import { PROCESS_INTRO, PROCESS_PILLARS } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { Button, ArrowIcon } from "@/components/ui/button";
 import { SectionHeading } from "@/components/sections/SectionHeading";
@@ -11,8 +11,9 @@ const PILLAR_ICONS = { shield: ShieldCheck, video: Video, zap: Zap, user: UserCh
 const WIDE = new Set([0, 3]);
 
 export function PillarsSection() {
+  const { PROCESS_INTRO, PROCESS_PILLARS } = useSiteData();
   return (
-    <section className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0">
+    <section className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0">
       <div className="mx-auto max-w-[1320px] grid grid-cols-1 lg:grid-cols-[360px_1fr] 2xl:grid-cols-[400px_872px] lg:justify-between gap-10 lg:gap-12 items-start">
         {/* Sticky left column */}
         <Reveal className="lg:sticky lg:top-24 self-start">
@@ -69,7 +70,7 @@ export function PillarsSection() {
                     }}
                   />
                   <div className="relative z-10 flex items-center justify-center pb-8">
-                    <span className="flex h-[112px] w-[112px] items-center justify-center rounded-[28px] border border-line bg-white text-brand-strong shadow-[0_24px_48px_-24px_rgba(26,69,184,0.45)] transition-transform duration-300 group-hover:scale-105">
+                    <span className="flex h-[112px] w-[112px] items-center justify-center rounded-[28px] border border-line bg-paper text-brand-ink shadow-[0_24px_48px_-24px_rgba(26,69,184,0.45)] transition-transform duration-300 group-hover:scale-105">
                       <Icon className="h-12 w-12" strokeWidth={1.6} aria-hidden="true" />
                     </span>
                   </div>

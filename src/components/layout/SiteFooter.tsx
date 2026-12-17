@@ -1,6 +1,6 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button, ArrowBadge } from "@/components/ui/button";
-import { FOOTER } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { SectionLabel } from "@/components/home/primitives";
 import { TearFooter } from "@/components/layout/TearFooter";
@@ -12,11 +12,12 @@ import { TearFooter } from "@/components/layout/TearFooter";
 
 /** `cta={false}` drops the navy band when the page ends on its own CTA. */
 export function SiteFooter({ cta = true }: { cta?: boolean }) {
+  const { FOOTER } = useSiteData();
   return (
     <div className="relative w-full bg-canvas">
       {/* Closing CTA band */}
       {cta && (
-      <div className="rounded-t-[28px] bg-ink text-white">
+      <div className="rounded-t-[28px] bg-night text-white">
         <div className="mx-auto flex max-w-[860px] flex-col items-center gap-8 px-5 pt-16 pb-28 text-center md:px-[30px] md:pt-24 md:pb-36">
           <Reveal {...softReveal}>
             <SectionLabel tone="dark">{FOOTER.ctaEyebrow}</SectionLabel>

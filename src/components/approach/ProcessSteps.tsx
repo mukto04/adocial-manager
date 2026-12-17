@@ -8,7 +8,8 @@ import { cn } from "@/lib/utils";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { EngineDashboard } from "@/components/home/EngineDashboard";
-import { HOME, PROCESS_STEPS } from "@/data/siteData";
+import { useTranslations } from "next-intl";
+import { useSiteData } from "@/i18n/site-data";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -29,6 +30,8 @@ const STEP_MS = 6000;
  * view and not hovered or focused; never under reduced motion.
  */
 export function ProcessSteps() {
+  const { HOME, PROCESS_STEPS } = useSiteData();
+  const t = useTranslations("ui.ProcessSteps");
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -41,8 +44,8 @@ export function ProcessSteps() {
 
   useEffect(() => {
     if (!running) return;
-    const t = window.setTimeout(() => setActive((a) => (a + 1) % total), STEP_MS);
-    return () => window.clearTimeout(t);
+    const timer = window.setTimeout(() => setActive((a) => (a + 1) % total), STEP_MS);
+    return () => window.clearTimeout(timer);
   }, [running, active, total]);
 
   const go = (i: number) => setActive((i + total) % total);
@@ -57,7 +60,7 @@ export function ProcessSteps() {
   };
 
   return (
-    <section id="process" className="relative bg-white py-20 md:py-28">
+    <section id="process" className="relative bg-paper py-14 md:py-28">
       <CloudEdge from="canvas" to="white" />
       <Container className="relative">
         <SplitHeading soft label={HOME.process.eyebrow} lead={HOME.process.heading} muted={HOME.process.headingMuted} />
@@ -68,9 +71,9 @@ export function ProcessSteps() {
           onMouseLeave={() => setPaused(false)}
           onFocusCapture={() => setPaused(true)}
           onBlurCapture={() => setPaused(false)}
-          className="mt-12 md:mt-16"
+          className="mt-8 md:mt-16"
         >
-          <div role="tablist" aria-label="Process steps" className="grid grid-cols-4 gap-1 rounded-[18px] border border-line bg-canvas p-1">
+          <div role="tablist" aria-label={t("tabsLabel")} className="grid grid-cols-4 gap-1 rounded-[18px] border border-line bg-canvas p-1">
             {PROCESS_STEPS.map((s, i) => {
               const selected = i === active;
               return (
@@ -89,7 +92,7 @@ export function ProcessSteps() {
                   onKeyDown={(e) => onKeyDown(e, i)}
                   className={cn(
                     "relative isolate flex h-12 cursor-pointer items-center justify-center rounded-[14px] px-4 text-center transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 md:h-14",
-                    selected ? "text-brand-strong" : "text-ink-muted hover:text-ink"
+                    selected ? "text-brand-ink" : "text-ink-muted hover:text-ink"
                   )}
                 >
                   {/* One soft-blue pill that glides to the selected tab. */}
@@ -120,19 +123,19 @@ export function ProcessSteps() {
             <AnimatePresence mode="wait" initial={false}>
               <m.div
                 key={step.number}
-                initial={{ opacity: 0, y: 14 }}
+                initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -10 }}
-                transition={{ duration: reduce ? 0 : 0.35, ease: EASE }}
-                className="flex flex-col rounded-[24px] border border-line bg-white p-6 md:p-10"
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: reduce ? 0 : 0.22, ease: EASE }}
+                className="flex flex-col rounded-[24px] border border-line bg-paper p-5 md:p-10"
               >
-                <p className="type-accent text-brand-strong">{step.timing}</p>
-                <h3 className="mt-3 type-h3 text-ink">{step.title}</h3>
-                <p className="mt-4 max-w-[480px] type-body text-ink-secondary">{step.description}</p>
-                <ul className="mt-6 mb-8 grid gap-2.5 sm:grid-cols-2 sm:gap-x-6">
+                <p className="type-accent text-brand-ink">{step.timing}</p>
+                <h3 className="mt-2.5 type-h3 text-ink md:mt-3">{step.title}</h3>
+                <p className="mt-3 max-w-[480px] type-body text-ink-secondary md:mt-4">{step.description}</p>
+                <ul className="mt-5 mb-2 grid gap-2.5 sm:grid-cols-2 sm:gap-x-6 md:mt-6 md:mb-8">
                   {step.points.map((pt) => (
                     <li key={pt} className="flex items-start gap-2.5 type-body-sm text-ink">
-                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-strong">
+                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-ink">
                         <Check className="h-3 w-3" strokeWidth={2.5} aria-hidden="true" />
                       </span>
                       {pt}
@@ -141,28 +144,28 @@ export function ProcessSteps() {
                 </ul>
 
                 {/* Footer row mirrors the navy card: divider, then controls, on the same line as its dots. */}
-                <div className="mt-8 flex items-center gap-2 border-t border-line/50 pt-5 lg:mt-auto">
+                <div className="mt-6 flex items-center gap-2 border-t border-line/50 pt-4 md:pt-5 lg:mt-auto">
                   <button
                     type="button"
                     onClick={() => go(active - 1)}
-                    aria-label="Previous step"
+                    aria-label={t("previous")}
                     className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-line text-ink transition-colors hover:bg-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                   >
-                    <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                    <ArrowLeft className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
                   </button>
                   <button
                     type="button"
                     onClick={() => go(active + 1)}
-                    aria-label="Next step"
+                    aria-label={t("next")}
                     className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-brand text-white transition-colors hover:bg-brand-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
                   >
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <ArrowRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
                   </button>
                 </div>
               </m.div>
             </AnimatePresence>
 
-            <div className="relative flex min-h-[370px] flex-col overflow-hidden rounded-[24px] bg-ink p-6 text-white md:min-h-[380px] md:p-10">
+            <div className="relative flex flex-col overflow-hidden rounded-[24px] bg-night p-5 text-white md:min-h-[380px] md:p-10">
               {/* Rounded-tile pattern, screened onto the navy so only its lighter tiles show. */}
               <Image
                 src="/images/patterns/tile-grid.webp"
@@ -172,32 +175,37 @@ export function ProcessSteps() {
                 className="pointer-events-none object-cover opacity-85 mix-blend-screen"
               />
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-br from-black/15 to-black/35" />
-              <AnimatePresence mode="wait" initial={false}>
-                <m.div
-                  key={step.number}
-                  aria-hidden="true"
-                  initial={{ opacity: 0, scale: 0.85, rotate: -8 }}
-                  animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                  exit={{ opacity: 0, scale: 0.9, rotate: 6 }}
-                  transition={{ duration: reduce ? 0 : 0.6, ease: EASE }}
-                  className="pointer-events-none absolute right-4 top-4 h-[130px] w-[130px] md:right-8 md:top-6 md:h-[230px] md:w-[230px]"
-                >
-                  <Image src={STEP_ART[active % STEP_ART.length]} alt="" fill sizes="(min-width: 768px) 230px, 130px" className="object-contain" />
-                </m.div>
-              </AnimatePresence>
+              <div className="relative mb-3 flex items-start justify-between gap-4 md:pointer-events-none md:mb-0 md:block">
+                <span aria-hidden="true" className="font-display type-h1 leading-none text-white/12 tabular-nums md:hidden">
+                  {step.number}
+                </span>
+                <AnimatePresence mode="wait" initial={false}>
+                  <m.div
+                    key={step.number}
+                    aria-hidden="true"
+                    initial={{ opacity: 0, scale: 0.88, rotate: -6 }}
+                    animate={{ opacity: 1, scale: 1, rotate: 0 }}
+                    exit={{ opacity: 0, scale: 0.92, rotate: 4 }}
+                    transition={{ duration: reduce ? 0 : 0.32, ease: EASE }}
+                    className="relative h-[104px] w-[104px] shrink-0 md:pointer-events-none md:absolute md:end-8 md:top-6 md:h-[230px] md:w-[230px]"
+                  >
+                    <Image src={STEP_ART[active % STEP_ART.length]} alt="" fill sizes="(min-width: 768px) 230px, 104px" className="object-contain" />
+                  </m.div>
+                </AnimatePresence>
+              </div>
 
               <div className="relative mt-auto">
-                <p className="type-label-medium text-white/70">Deliverable</p>
+                <p className="type-label-medium text-white/70">{t("deliverable")}</p>
                 <p className="mt-2 type-h5 text-white md:max-w-[62%]">{step.deliverable}</p>
                 {/* Kept clear of the step art in the top-right corner. */}
                 <p className="mt-2 type-body text-white/75 md:max-w-[62%]">{step.summary}</p>
-                <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 type-label-medium text-white ring-1 ring-inset ring-white/15">
-                  <span className="text-white/60">Outcome</span>
-                  {step.outcome}
+                <p className="mt-4 flex w-full max-w-full flex-col gap-0.5 rounded-2xl bg-white/[0.08] px-4 py-2.5 type-label-medium text-white ring-1 ring-inset ring-white/15 sm:inline-flex sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2 sm:rounded-full sm:bg-white/10 sm:px-3.5 sm:py-1.5">
+                  <span className="text-white/60">{t("outcome")}</span>
+                  <span>{step.outcome}</span>
                 </p>
 
                 {/* Same height as the arrow row in the white card (pt-5 + 44px buttons) so the dividers line up. */}
-                <div className="mt-8 flex min-h-[64px] items-center gap-2 border-t border-white/[0.06] pt-5" aria-hidden="true">
+                <div className="mt-6 flex min-h-[56px] items-center gap-2 border-t border-white/[0.06] pt-4 md:mt-8 md:min-h-[64px] md:pt-5" aria-hidden="true">
                   {PROCESS_STEPS.map((s, i) => (
                     <span
                       key={s.number}

@@ -6,7 +6,10 @@ import { useInView, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, ShieldCheck, Unlock, UserCheck, Video, Zap } from "lucide-react";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { Button } from "@/components/ui/button";
-import { PROCESS_PILLARS } from "@/data/siteData";
+import { useTranslations } from "next-intl";
+// English data only for the pillar count (same in every locale); copy comes from useSiteData().
+import { PROCESS_PILLARS as PILLARS_EN } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { cn } from "@/lib/utils";
 
 const ICONS = {
@@ -24,7 +27,7 @@ const ART: Partial<Record<keyof typeof ICONS, string>> = {
   user: "/images/pillars/dedicated-buyer-person.webp",
   unlock: "/images/pillars/no-lock-in-padlock.webp",
 };
-const TOTAL = PROCESS_PILLARS.length;
+const TOTAL = PILLARS_EN.length;
 const CENTER = Math.floor(TOTAL / 2);
 const SLIDE_MS = 5000;
 const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none";
@@ -58,6 +61,8 @@ const slotX = (s: number) => {
  */
 /** `header` (the section heading) shares a row with the desktop prev/next arrows. */
 export function PillarCarousel({ header }: { header?: ReactNode }) {
+  const { PROCESS_PILLARS } = useSiteData();
+  const t = useTranslations("ui.PillarCarousel");
   /* gens[i] bumps when card i wraps around, remounting it so it fades in at its new slot. */
   const [{ active, gens }, setState] = useState({
     active: CENTER,
@@ -90,8 +95,8 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
 
   useEffect(() => {
     if (!running) return;
-    const t = window.setTimeout(() => setActive((a) => (a + 1) % TOTAL), SLIDE_MS);
-    return () => window.clearTimeout(t);
+    const timer = window.setTimeout(() => setActive((a) => (a + 1) % TOTAL), SLIDE_MS);
+    return () => window.clearTimeout(timer);
   }, [running, active]);
 
   const step = (d: 1 | -1) => setActive((a) => (a + d + TOTAL) % TOTAL);
@@ -103,24 +108,24 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
         <div className="hidden shrink-0 gap-3 lg:flex">
           {(
             [
-              [-1, ArrowLeft, "Previous pillar"],
-              [1, ArrowRight, "Next pillar"],
+              [-1, ArrowLeft, t("previous")],
+              [1, ArrowRight, t("next")],
             ] as const
           ).map(([d, ArrowIcon, label]) => (
             <button
-              key={label}
+              key={d}
               type="button"
               onClick={() => step(d)}
               aria-label={label}
-              className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-line bg-white text-brand-strong transition-[background-color,border-color,color] duration-300 hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+              className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-line bg-paper text-brand-ink transition-[background-color,border-color,color] duration-300 hover:border-brand hover:bg-brand hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
             >
-              <ArrowIcon className="h-5 w-5" aria-hidden="true" />
+              <ArrowIcon className="h-5 w-5 rtl:-scale-x-100" aria-hidden="true" />
             </button>
           ))}
         </div>
       </div>
 
-      <Reveal yOffset={30} duration={0.8} className="mt-12 md:mt-16 lg:mt-8">
+      <Reveal yOffset={24} duration={0.6} className="mt-8 md:mt-14 lg:mt-8">
         <div
           ref={ref}
           onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(true)}
@@ -130,7 +135,7 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
           className="@container"
         >
           <ul
-            aria-label="How we work with you"
+            aria-label={t("listLabel")}
             className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:-mx-[30px] md:scroll-px-[30px] md:px-[30px] lg:relative lg:mx-0 lg:block lg:h-[480px] lg:overflow-visible lg:px-0 lg:pb-0 lg:[--off:calc((100cqw_-_var(--u)*5.35_-_64px)/2)] lg:[--u:max(calc((100cqw_-_64px)/5.35),min(280px,calc((100vw_-_112px)/5.35)))]"
           >
             {PROCESS_PILLARS.map((p, i) => {
@@ -143,9 +148,9 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                   data-open={open || undefined}
                   style={{ "--x": slotX(slotOf(i, active)) } as CSSProperties}
                   className={cn(
-                    "group relative h-[440px] w-[min(300px,82vw)] shrink-0 snap-start rounded-[24px] border border-line bg-white",
+                    "group relative min-h-[340px] w-[min(320px,85vw)] shrink-0 snap-start rounded-[24px] border border-line bg-paper lg:min-h-[440px]",
                     "lg:absolute lg:top-[55px] lg:left-0 lg:h-[370px] lg:w-(--u) lg:translate-x-(--x) lg:border-transparent lg:bg-brand-tint lg:transition-[translate,top,width,height,background-color,box-shadow] lg:duration-700",
-                    "lg:data-open:z-10 lg:data-open:top-0 lg:data-open:h-[480px] lg:data-open:w-[calc(var(--u)*1.35)] lg:data-open:bg-white lg:data-open:shadow-[0_24px_48px_-24px_rgba(11,22,51,0.28)]",
+                    "lg:data-open:z-10 lg:data-open:top-0 lg:data-open:h-[480px] lg:data-open:w-[calc(var(--u)*1.35)] lg:data-open:bg-paper lg:data-open:shadow-[0_24px_48px_-24px_rgba(11,22,51,0.28)]",
                     gens[i] > 0 && "lg:animate-[pillar-wrap-in_600ms_cubic-bezier(0.22,1,0.36,1)] motion-reduce:animate-none",
                     EASE,
                   )}
@@ -155,13 +160,13 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                     type="button"
                     onClick={() => setActive(i)}
                     inert={!desktop || open}
-                    aria-label={`Show ${p.title}`}
+                    aria-label={t("show", { title: p.title })}
                     className={cn(
-                      "absolute top-0 left-0 hidden h-[370px] w-(--u) cursor-pointer flex-col items-start rounded-[24px] p-6 text-left text-brand-strong transition-[opacity,background-color] hover:bg-white/50 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-strong lg:flex",
+                      "absolute top-0 start-0 hidden h-[370px] w-(--u) cursor-pointer flex-col items-start rounded-[24px] p-6 text-start text-brand-ink transition-[opacity,background-color] hover:bg-paper/50 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-strong lg:flex",
                       open ? "pointer-events-none opacity-0 duration-150" : "opacity-100 delay-300 duration-300",
                     )}
                   >
-                    <span className="type-h4">{p.title}</span>
+                    <span className="w-full min-w-0 type-h4 hyphens-auto break-words">{p.title}</span>
                     {art ? (
                       <span className="my-3 flex min-h-0 w-full flex-1 items-center justify-center">
                         <span className="relative block aspect-square h-full max-h-[150px]">
@@ -180,7 +185,7 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                       </span>
                     )}
                     <span className="mt-auto block w-full border-t border-dashed border-brand-strong/15 pt-4">
-                      <span className="block type-label text-brand-strong/70">{p.note}</span>
+                      <span className="block type-label text-brand-ink/70">{p.note}</span>
                       <span className="mt-1 block type-h4">{p.value}</span>
                     </span>
                   </button>
@@ -189,39 +194,39 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                   <div
                     inert={desktop && !open}
                     className={cn(
-                      "absolute inset-0 flex flex-col items-start rounded-[24px] p-6 text-brand-strong lg:right-auto lg:bottom-auto lg:h-[480px] lg:w-[calc(var(--u)*1.35)] lg:bg-linear-to-b lg:from-white lg:from-55% lg:to-brand-tint-soft/70 lg:p-7 lg:transition-opacity",
+                      "relative flex h-full min-h-[340px] flex-col items-start rounded-[24px] p-5 text-brand-ink sm:p-6 lg:absolute lg:inset-0 lg:min-h-0 lg:right-auto lg:bottom-auto lg:h-[480px] lg:w-[calc(var(--u)*1.35)] lg:bg-linear-to-b lg:from-paper lg:from-55% lg:to-brand-tint-soft/70 lg:p-7 lg:transition-opacity",
                       open ? "lg:opacity-100 lg:delay-300 lg:duration-400" : "lg:pointer-events-none lg:opacity-0 lg:duration-150",
                     )}
                   >
                     <p className="flex items-start gap-3">
                       <span className="font-display text-numeral leading-none tracking-[-0.06em] text-brand">{p.figure}</span>
-                      <span className="max-w-[170px] pt-3 type-body font-medium leading-snug! text-brand-strong/80">{p.unit}</span>
+                      <span className="max-w-[170px] pt-3 type-body font-medium leading-snug! text-brand-ink/80">{p.unit}</span>
                     </p>
 
-                    {/* Name tag with a cursor-style pointer whose inner edge follows the pill's curve.
-                    Desktop: sits right under the figure and hangs 56px off the card's right edge (28px padding + 56px). */}
-                    <div className="relative mt-6 lg:mt-5 lg:-mr-[84px] lg:self-end lg:z-10 lg:drop-shadow-[0_12px_20px_rgba(37,99,235,0.28)]">
-                      <svg viewBox="0 0 29 29" className="absolute -top-[5px] -left-[5px] h-[29px] w-[29px] text-brand" aria-hidden="true">
-                        <path d="M0 0H29A29 29 0 0 0 0 29Z" fill="currentColor" />
+                    {/* Name tag with a cursor-style pointer on desktop where it hangs off the card's right edge;
+                    on mobile/tablet (< lg) keep it a clean rounded pill without the corner horn. */}
+                    <div className="relative mt-5 w-fit max-w-full lg:mt-5 lg:-me-[84px] lg:self-end lg:z-10 lg:drop-shadow-[0_12px_20px_rgba(37,99,235,0.28)]">
+                      <svg viewBox="0 0 29 29" className="absolute -top-[5px] -start-[5px] hidden h-[29px] w-[29px] text-brand rtl:-scale-x-100 lg:block" aria-hidden="true">
+                        <path d="M0 0 Q14 0 29 5 L29 29 L5 29 Q0 14 0 0 Z" fill="currentColor" />
                       </svg>
-                      <h3 className="relative flex h-12 items-center rounded-full bg-brand px-5 whitespace-nowrap type-label-medium text-white">
+                      <h3 className="relative flex min-h-10 items-center rounded-full bg-brand px-4 py-1.5 type-label-medium text-white lg:h-12 lg:px-5 lg:py-0 lg:whitespace-nowrap">
                         {p.title}
                       </h3>
                     </div>
 
-                    <p className="mt-6 type-body text-ink-secondary">{p.text}</p>
-                    {/* Footer: same note + value pair as the closed cards, with the link beside it */}
-                    <div className="mt-auto flex w-full items-end justify-between gap-4 border-t border-dashed border-brand/15 pt-4">
-                      <p className="min-w-0">
+                    <p className="mt-5 type-body text-ink-secondary lg:mt-6">{p.text}</p>
+                    {/* Footer: same note + value pair as the closed cards, aligned side-by-side with the link */}
+                    <div className="mt-auto flex w-full items-end justify-between gap-3 border-t border-dashed border-brand/20 pt-4 dark:border-line-strong lg:flex-wrap lg:gap-4">
+                      <p className="min-w-0 flex-1">
                         <span className="block type-label text-ink-secondary">{p.note}</span>
-                        <span className="mt-1 block type-h4 text-brand">{p.value}</span>
+                        <span className="mt-1 block type-h4 text-brand-ink">{p.value}</span>
                       </p>
                       <Button
                         asChild
                         variant="secondary"
-                        className="shrink-0 border-brand-tint-soft bg-brand-tint-soft text-brand-strong hover:border-brand-tint hover:bg-brand-tint"
+                        className="shrink-0 border-brand-tint-soft bg-brand-tint-soft text-brand-ink hover:border-brand-tint hover:bg-brand-tint"
                       >
-                        <a href="#process">Learn more</a>
+                        <a href="#process">{t("learnMore")}</a>
                       </Button>
                     </div>
                   </div>

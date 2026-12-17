@@ -3,14 +3,16 @@
 import { useRef, useState } from "react";
 import { m, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 import Image from "next/image";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { ArrowUpRight, ImageIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ArrowBadge, Button } from "@/components/ui/button";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
-import { CASE_STUDIES, HOME_RESULTS, PROOF, type CaseStudy } from "@/data/siteData";
+import type { CaseStudy } from "@/data/siteData";
+import { Link } from "@/i18n/navigation";
+import { useSiteData } from "@/i18n/site-data";
 
 /** "+1,180% revenue" → ["+1,180%", "revenue"] */
 function splitLift(lift: string) {
@@ -28,6 +30,8 @@ function splitLift(lift: string) {
 function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: number }) {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
+  const { HOME_RESULTS } = useSiteData();
+  const t = useTranslations("ui.CaseStudies");
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start 0.4"] });
   const p = useSpring(scrollYProgress, { stiffness: 180, damping: 28, mass: 0.6 });
   const scale = useTransform(p, [0, 1], [0.86, 1]);
@@ -40,37 +44,37 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
     <m.article
       ref={ref}
       style={reduce ? undefined : { scale, y, opacity }}
-      className="grid origin-center grid-cols-1 gap-3 rounded-[28px] border border-line bg-white p-3 shadow-[0_24px_48px_-36px_rgba(11,22,51,0.35)] will-change-transform md:p-4 lg:grid-cols-2 lg:gap-4"
+      className="grid origin-center grid-cols-1 gap-3 rounded-[28px] border border-line bg-paper p-3 shadow-[0_24px_48px_-36px_rgba(11,22,51,0.35)] will-change-transform md:p-4 lg:grid-cols-2 lg:gap-4"
     >
       {/* Copy */}
       <div className={cn("flex flex-col justify-center px-4 py-8 md:px-8 lg:py-12", index % 2 === 1 && "lg:order-last")}>
         <p className="flex items-center gap-2 type-body-sm text-ink-secondary">
           <span className="h-2 w-2 rounded-[2px] bg-brand" aria-hidden="true" />
-          Case {num} · {c.client}
+          {t("caseLabel", { num, client: c.client })}
         </p>
         <h3 className="mt-4 max-w-[22ch] type-h3 text-ink">{c.title}</h3>
 
-        <dl className="mt-8 grid grid-cols-3 gap-3">
+        <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
           {c.metrics.map((mt) => (
-            <div key={mt.label} className="flex min-h-[112px] flex-col-reverse justify-end rounded-2xl bg-canvas px-4 py-5">
-              <dt className="mt-1 type-body-sm text-ink-muted">{mt.label}</dt>
-              <dd className="type-h5 tabular-nums text-ink">{mt.after}</dd>
+            <div key={mt.label} className="flex min-w-0 flex-col-reverse justify-center rounded-2xl bg-canvas px-4 py-4 max-sm:odd:last:col-span-2 sm:min-h-[112px] sm:justify-end sm:py-5">
+              <dt className="mt-1 type-body-sm text-ink-muted hyphens-auto break-words">{mt.label}</dt>
+              <dd className="type-h5 tabular-nums text-ink break-words">{mt.after}</dd>
             </div>
           ))}
         </dl>
 
         <Link
           href={HOME_RESULTS.cta.href}
-          className="group mt-10 inline-flex w-fit items-center gap-2 type-body-sm font-medium text-brand-strong hover:text-brand-deep"
+          className="group mt-10 inline-flex w-fit items-center gap-2 type-body-sm font-medium text-brand-ink hover:text-brand-ink"
         >
-          Read the case
-          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+          {t("readCase")}
+          <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
         </Link>
       </div>
 
       {/* Visual */}
-      <div className="relative flex min-h-[320px] flex-col overflow-hidden rounded-[22px] bg-canvas bg-[radial-gradient(circle_at_55%_35%,var(--brand-tint-soft)_0%,transparent_65%)] md:min-h-[420px]">
-        <span className="pointer-events-none absolute top-4 right-5 font-display type-h1 leading-none text-ink/10 tabular-nums md:top-5 md:right-6" aria-hidden="true">
+      <div className="art-well relative flex min-h-[320px] flex-col overflow-hidden rounded-[22px] bg-canvas bg-[radial-gradient(circle_at_55%_35%,var(--brand-tint-soft)_0%,transparent_65%)] md:min-h-[420px]">
+        <span className="pointer-events-none absolute top-4 end-5 font-display type-h1 leading-none text-ink/12 dark:text-[#0b1633]/12 tabular-nums md:top-5 md:end-6" aria-hidden="true">
           {num}
         </span>
 
@@ -78,21 +82,21 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
           {c.image ? (
             <Image src={c.image} alt="" fill sizes="(min-width: 1024px) 560px, 90vw" className="object-contain p-6 mix-blend-multiply md:p-10" />
           ) : (
-            <div className="flex aspect-[4/3] w-full max-w-[340px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-line-strong bg-white/60 text-ink-muted">
+            <div className="flex aspect-[4/3] w-full max-w-[340px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-line-strong bg-paper/60 text-ink-muted">
               <ImageIcon className="h-7 w-7" aria-hidden="true" />
-              <span className="type-label-medium">Case visual</span>
+              <span className="type-label-medium">{t("caseVisual")}</span>
             </div>
           )}
         </div>
 
-        <div className="flex items-end justify-between gap-4 border-t border-line bg-white/80 px-5 py-4 backdrop-blur-sm md:px-6 md:py-5">
+        <div className="flex items-end justify-between gap-4 border-t border-line bg-paper/80 px-5 py-4 backdrop-blur-sm md:px-6 md:py-5">
           <div>
             <p className="type-body-sm text-ink-muted">{c.sector}</p>
             <p className="mt-1 type-h5 tabular-nums text-ink">
               {liftValue} <span className="type-body-sm text-ink-secondary">{liftLabel}</span>
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-1.5 pb-1.5" aria-label={`Case ${index + 1} of ${total}`}>
+          <div className="flex shrink-0 items-center gap-1.5 pb-1.5" aria-label={t("caseOfTotal", { index: index + 1, total })}>
             {Array.from({ length: total }, (_, d) => (
               <span key={d} className={cn("h-1.5 rounded-full", d === index ? "w-8 bg-brand" : "w-1.5 bg-ink/20")} />
             ))}
@@ -114,6 +118,8 @@ const GAP = 16; // px width of the drip (= grid gap)
 function CaseSelector({ cases }: { cases: CaseStudy[] }) {
   const [active, setActive] = useState(0);
   const reduce = useReducedMotion();
+  const { PROOF } = useSiteData();
+  const t = useTranslations("ui.CaseStudies");
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const i = Math.min(active, cases.length - 1);
   const c = cases[i];
@@ -143,17 +149,17 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
           left: `calc(min(340px, (100% - ${GAP}px) / 2) )`,
           width: GAP,
           top: DRIP - GAP / 2,
-          background: `radial-gradient(circle at 50% 0, transparent ${GAP / 2 - 0.5}px, #fff ${GAP / 2}px)`,
+          background: `radial-gradient(circle at 50% 0, transparent ${GAP / 2 - 0.5}px, var(--paper) ${GAP / 2}px)`,
         }}
       />
 
       {/* Case list */}
-      <div className="relative flex flex-col rounded-[28px] bg-white p-3 text-ink lg:rounded-br-none">
+      <div className="relative flex flex-col rounded-[28px] bg-paper p-3 text-ink lg:rounded-br-none">
         <p className="flex items-baseline justify-between px-4 pt-3 pb-5 type-accent text-ink">
-          <span>Client results</span>
+          <span>{t("clientResults")}</span>
           <span className="tabular-nums">{pad(cases.length)}</span>
         </p>
-        <div role="tablist" aria-label="Case studies" aria-orientation="vertical" className="flex flex-1 flex-col gap-1 [&>button:hover+button]:before:opacity-0">
+        <div role="tablist" aria-label={t("caseStudies")} aria-orientation="vertical" className="flex flex-1 flex-col gap-1 [&>button:hover+button]:before:opacity-0">
           {cases.map((cs, idx) => {
             const on = idx === i;
             return (
@@ -171,7 +177,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
                 onClick={() => setActive(idx)}
                 onKeyDown={(e) => onKey(e, idx)}
                 className={cn(
-                  "group relative flex flex-1 cursor-pointer items-center rounded-[16px] px-5 py-4 text-left transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand",
+                  "group relative flex flex-1 cursor-pointer items-center rounded-[16px] px-5 py-4 text-start transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand",
                   on ? "bg-brand-tint-soft" : "hover:bg-canvas",
                   // Hairline between rows (sits in the gap), hidden next to the lit or hovered row
                   // (the line under a hovered row is hidden from the tablist).
@@ -184,7 +190,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
                   <span className={cn("block truncate type-body-medium transition-colors", on ? "text-ink" : "text-ink-secondary group-hover:text-ink")}>
                     {cs.client}
                   </span>
-                  <span className={cn("mt-0.5 block truncate type-label tabular-nums", on ? "text-brand-strong" : "text-ink-muted")}>{cs.lift}</span>
+                  <span className={cn("mt-0.5 block truncate type-label tabular-nums", on ? "text-brand-ink" : "text-ink-muted")}>{cs.lift}</span>
                 </span>
               </button>
             );
@@ -197,7 +203,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
         id="case-panel"
         role="tabpanel"
         aria-labelledby={`case-tab-${i}`}
-        className="relative overflow-hidden rounded-[28px] bg-white p-7 text-ink md:p-10 lg:rounded-bl-none"
+        className="relative overflow-hidden rounded-[28px] bg-paper p-7 text-ink md:p-10 lg:rounded-bl-none"
       >
         <div
           aria-hidden="true"
@@ -213,7 +219,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
           >
             <div className="flex items-center justify-between gap-4">
               {/* Same shiny pill as the services eyebrows: glass, brand shadow, light sweep. */}
-              <span className="eyebrow-sheen relative inline-flex min-w-0 items-center gap-2 overflow-hidden rounded-full border border-white bg-gradient-to-b from-white to-brand-tint-soft py-1.5 pr-4 pl-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint">
+              <span className="eyebrow-sheen relative inline-flex min-w-0 items-center gap-2 overflow-hidden rounded-full border border-paper bg-gradient-to-b from-paper to-brand-tint-soft py-1.5 pe-4 ps-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint">
                 <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
                   <span className="absolute inset-0 rounded-full bg-brand opacity-40 blur-[3px]" />
                   <span className="relative h-2 w-2 rounded-full bg-brand" />
@@ -221,7 +227,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
                 <span className="truncate">{c.sector}</span>
               </span>
               <span className="shrink-0 whitespace-nowrap type-label tabular-nums text-ink-muted">
-                Case {pad(i + 1)} / {pad(cases.length)}
+                {t("caseCounter", { current: pad(i + 1), total: pad(cases.length) })}
               </span>
             </div>
 
@@ -235,13 +241,13 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
 
             <dl className="mt-10 grid grid-cols-1 gap-6 border-y border-line py-6 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line">
               {c.metrics.map((mt) => (
-                <div key={mt.label} className="sm:px-6 sm:first:pl-0 sm:last:pr-0">
+                <div key={mt.label} className="sm:px-6 sm:first:ps-0 sm:last:pe-0">
                   <dt className="type-label text-ink-muted">{mt.label}</dt>
                   <dd className="mt-2 flex items-baseline gap-2">
                     <span className="type-h4 tabular-nums text-ink">{mt.after}</span>
-                    <span className="type-label tabular-nums text-brand-strong">{mt.change}</span>
+                    <span className="type-label tabular-nums text-brand-ink">{mt.change}</span>
                   </dd>
-                  <dd className="mt-0.5 type-label tabular-nums text-ink-muted">from {mt.before}</dd>
+                  <dd className="mt-0.5 type-label tabular-nums text-ink-muted">{t("fromBefore", { before: mt.before })}</dd>
                 </div>
               ))}
             </dl>
@@ -252,12 +258,12 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
                 <dd className="mt-1.5 type-body-sm text-ink-secondary">{c.challenge}</dd>
               </div>
               <div>
-                <dt className="type-label-medium text-brand-strong">{PROOF.solutionLabel}</dt>
+                <dt className="type-label-medium text-brand-ink">{PROOF.solutionLabel}</dt>
                 <dd className="mt-1.5 type-body-sm text-ink">{c.solution}</dd>
               </div>
             </dl>
 
-            <figure className="mt-8 max-w-[60ch] border-l-2 border-brand-tint pl-4">
+            <figure className="mt-8 max-w-[60ch] border-s-2 border-brand-tint ps-4">
               <blockquote className="type-body text-ink">&ldquo;{c.quote}&rdquo;</blockquote>
               <figcaption className="mt-3 type-label text-ink-muted">
                 {c.author} · {c.role}
@@ -284,6 +290,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
  * Full mode: every case in the tabbed selector (the /results page).
  */
 export function CaseStudies({ preview = false, headingLevel = "h2" }: { preview?: boolean; headingLevel?: "h2" | "h1" }) {
+  const { CASE_STUDIES, HOME_RESULTS, PROOF } = useSiteData();
   const shown = CASE_STUDIES.slice(0, 3);
 
   return (
@@ -295,7 +302,7 @@ export function CaseStudies({ preview = false, headingLevel = "h2" }: { preview?
           <SplitHeading soft as={headingLevel} label={PROOF.eyebrow} lead={PROOF.heading} muted={PROOF.headingMuted} />
           {!preview && (
             <Reveal {...softReveal} delay={0.1}>
-              <p className="max-w-[40ch] type-body text-ink-secondary md:text-right">{PROOF.copy}</p>
+              <p className="max-w-[40ch] type-body text-ink-secondary md:text-end">{PROOF.copy}</p>
             </Reveal>
           )}
           {preview && (
@@ -303,7 +310,7 @@ export function CaseStudies({ preview = false, headingLevel = "h2" }: { preview?
               <Button asChild variant="ink">
                 <Link href={HOME_RESULTS.cta.href}>
                   {HOME_RESULTS.cta.label}
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
                 </Link>
               </Button>
             </Reveal>

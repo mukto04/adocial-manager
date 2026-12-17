@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/i18n/metadata";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { OrbitCta } from "@/components/home/OrbitCta";
@@ -6,14 +8,18 @@ import { PricingSection } from "@/components/home/PricingSection";
 import { RoiCalculator } from "@/components/home/RoiCalculator";
 import { FaqBlock } from "@/components/home/FaqBlock";
 
-export const metadata: Metadata = {
-  title: "Pricing",
-  description:
-    "$300/month flat ads management or 10–15% of ad spend, zero markup, rolling 30-day terms. Model your ROI and read common questions.",
-  alternates: { canonical: "/pricing" },
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return pageMetadata(locale, "pricing", "/pricing");
+}
 
-export default function PricingPage() {
+export default async function PricingPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <div className="min-h-screen bg-canvas text-ink">
       <SiteHeader />

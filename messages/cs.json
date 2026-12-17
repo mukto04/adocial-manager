@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Proměňte výdaje na reklamu v chytřejší růst",
+      "titleTemplate": "%s | Adocial — Agentura výkonnostní reklamy",
+      "description": "Adocial pomáhá ambiciózním firmám v USA, Velké Británii, Kanadě, Austrálii a na mezinárodních trzích získávat kvalitní leady a zvyšovat tržby díky strategické reklamě na Meta a Google.",
+      "ogDescription": "Strategická reklama zaměřená na výkon pro ambiciózní firmy v USA, Velké Británii, Kanadě a Austrálii."
+    },
+    "home": {
+      "title": "Adocial — Proměňte výdaje na reklamu v chytřejší růst",
+      "description": "Adocial pomáhá ambiciózním firmám v USA, Velké Británii, Kanadě, Austrálii a na mezinárodních trzích získávat kvalitní leady a zvyšovat tržby díky strategické reklamě na Meta a Google."
+    },
+    "services": {
+      "title": "Služby",
+      "description": "Správa Meta Ads, správa Google Ads a server-side měření s CAPI pro ambiciózní firmy."
+    },
+    "approach": {
+      "title": "Náš přístup",
+      "description": "Strategie před výdaji, 7denní kreativní sprinty, server-side měření a transparentní týdenní reporty: takto Adocial řídí placenou akvizici."
+    },
+    "results": {
+      "title": "Výsledky",
+      "description": "Případové studie s čísly před a po z účtů Meta a Google Ads, které spravuje Adocial."
+    },
+    "pricing": {
+      "title": "Ceník",
+      "description": "Paušální správa reklam za $300 měsíčně nebo 10–15 % z výdajů na reklamu, bez přirážky, s průběžnými 30denními podmínkami. Spočítejte si ROI a přečtěte si časté dotazy."
+    },
+    "contact": {
+      "title": "Rezervujte si bezplatnou strategickou konzultaci",
+      "description": "Řekněte nám o svém podnikání a cílech. Bezplatná 15minutová revize strategie pro Meta Ads, Google Ads a měření konverzí."
+    },
+    "legal": {
+      "title": "Právní informace a soukromí",
+      "description": "Ochrana soukromí, vlastnictví účtů a podmínky spolupráce s Adocial."
+    },
+    "notFound": {
+      "title": "Stránka nenalezena",
+      "description": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Jazyk"
+    },
+    "ApproachSection": {
+      "cta": "Rezervovat bezplatnou konzultaci"
+    },
+    "CaseStudies": {
+      "caseLabel": "Případ {num} · {client}",
+      "readCase": "Přečíst případovou studii",
+      "caseVisual": "Vizuál případu",
+      "caseOfTotal": "Případ {index} z {total}",
+      "clientResults": "Výsledky klientů",
+      "caseStudies": "Případové studie",
+      "caseCounter": "Případ {current} / {total}",
+      "fromBefore": "z {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Server-side měření",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Testování kreativ",
+      "youtubeAds": "Reklamy na YouTube",
+      "audienceTargeting": "Cílení na publikum",
+      "instagramAds": "Reklamy na Instagramu",
+      "clearReporting": "Přehledné reporty"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Vyplňte prosím jméno a e-mail.",
+      "errorInvalidEmail": "Zadejte prosím platnou e-mailovou adresu.",
+      "success": "Zpráva přijata! Odpovíme do 24 hodin.",
+      "whatsappChat": "Chat na WhatsAppu",
+      "fullFormLink": "Raději celý strategický formulář? →",
+      "name": "Jméno*",
+      "email": "E-mail*",
+      "message": "Zpráva",
+      "termsLink": "obchodními podmínkami a zásadami ochrany soukromí",
+      "sending": "Odesílání…",
+      "consent": "Odesláním souhlasíte s našimi <link>obchodními podmínkami a zásadami ochrany soukromí</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Služby"
+    },
+    "EngineDashboard": {
+      "caption": "Aktivní struktura kampaní",
+      "campaign": "Kampaň",
+      "spend": "Výdaje"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Ještě máte otázky?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Podporované platformy",
+      "howWeWork": "Jak pracujeme"
+    },
+    "IntroHero": {
+      "introduction": "Úvod"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · posledních 7 dní",
+      "pauseVideo": "Pozastavit video",
+      "playVideo": "Přehrát video"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Dobrý den, Adocial, chtěl(a) bych plán pro výdaje na reklamu {spend} měsíčně s cílovým ROAS {roas}x.",
+      "monthlyAdSpend": "Měsíční výdaje na reklamu",
+      "perMonth": "{amount} / měs.",
+      "targetRoas": "Cílový ROAS",
+      "monthlyManagementFee": "Měsíční poplatek za správu",
+      "typicalAgency": "Běžná agentura ({rate} % z výdajů)",
+      "adocialFlatFee": "Paušál Adocial",
+      "feeSummary": "Agenturní poplatek 15 % by u tohoto rozpočtu činil <strong>{agencyFee}/měs.</strong> Adocial účtuje paušál <strong>{flatFee}/měs.</strong>, takže vám měsíčně zůstane zhruba <brand>{saving}</brand> na reinvestici do vítězných reklam.",
+      "projectedMonthlyReturns": "Předpokládané měsíční výnosy",
+      "estimatedGrossSales": "Odhadované hrubé tržby",
+      "marginLift": "Nárůst marže po odečtení reklamy",
+      "returnPerDollar": "Výnos na každý utracený $1",
+      "feeSavedVsAgency": "Úspora oproti 15% agentuře",
+      "feeSavedPerYear": "Roční úspora na poplatcích"
+    },
+    "ServicesStack": {
+      "readMore": "Číst dál"
+    },
+    "VideoButton": {
+      "closeVideo": "Zavřít video"
+    },
+    "WhySection": {
+      "typicalAgencies": "Běžné agentury",
+      "typicalAgenciesSr": "Běžné agentury:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Navigace webu",
+      "primaryNavigation": "Hlavní navigace",
+      "home": "Adocial – úvod",
+      "openMenu": "Otevřít menu",
+      "closeMenu": "Zavřít menu",
+      "letsTalk": "Pojďme mluvit"
+    },
+    "ThemeToggle": {
+      "light": "Světlý",
+      "dark": "Tmavý",
+      "system": "Systém",
+      "ariaLabel": "Motiv: {name}. Přepnout na {next}",
+      "title": "Motiv: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Zpět nahoru"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "E-mail",
+      "newsletterLabel": "Bezplatný audit reklamního účtu. Zanechte nám e-mail.",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "otevírám formulář…",
+      "mark": "Od $300/měs. · Bez závazku",
+      "aside": "Působíme v US · UK · AU",
+      "auditCta": "audit.",
+      "talkCta": "pokec.",
+      "chat": "whatsapp",
+      "privacy": "soukromí",
+      "terms": "podmínky",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Domluvit hovor"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Zpět nahoru",
+      "home": "{name}, úvod",
+      "copyAddress": "Kopírovat {email}",
+      "copyEmail": "Kopírovat e-mail",
+      "emailCopied": "e-mail zkopírován",
+      "onTheList": "jste na seznamu",
+      "subscribe": "Odebírat",
+      "localTime": "Místní čas · {zone}",
+      "repin": "Znovu připnout: odtrhnout nový okraj",
+      "pullPin": "Vytáhnout špendlík"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Glóbus s {count} trasami z {hub}",
+      "noteFrom": "{note} z {hub}",
+      "route": "{hub} – {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Vyplňte prosím jméno a pracovní e-mail.",
+      "errorInvalidEmail": "Zadejte prosím platnou e-mailovou adresu.",
+      "successToast": "Žádost o strategii přijata! Odpovíme do 24 hodin.",
+      "successBody": "Děkujeme, <strong>{name}</strong>. Senior media buyer z Adocial posoudí ekonomiku vašeho podnikání a do 24 hodin vás kontaktuje na <strong>{email}</strong>.",
+      "chatWhatsApp": "Napsat na WhatsApp",
+      "sendAnother": "Odeslat další žádost",
+      "nameLabel": "Vaše jméno",
+      "namePlaceholder": "Jane Smith",
+      "emailLabel": "Pracovní e-mail",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "Web",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "Měsíční rozpočet na reklamu",
+      "goalsLabel": "Vaše cíle",
+      "goalsPlaceholder": "Napište nám něco o svých cílech…",
+      "required": "Povinné",
+      "sending": "Odesílání…"
+    },
+    "LegalPage": {
+      "eyebrow": "Informace",
+      "heading": "Právní informace a soukromí",
+      "copy": "Jak {legalName} nakládá s vašimi daty, reklamními účty a naší dohodou o spolupráci.",
+      "sections": {
+        "privacy": {
+          "title": "1. Ochrana soukromí",
+          "body": "Adocial shromažďuje pouze firemní kontaktní údaje, které nám sami pošlete přes formulář žádosti o strategii nebo kontaktní formulář. Kontaktní záznamy klientů ani data o výkonu reklam nikdy neprodáváme, nepronajímáme ani nesdílíme s třetími stranami."
+        },
+        "ownership": {
+          "title": "2. Vlastnictví účtu a bezpečnost dat",
+          "body": "Plný administrátorský přístup ke svým reklamním účtům, pixelům a kreativám máte vždy vy. Přístup se uděluje přes oficiální partnerská oprávnění platforem — bez sdílení hesel."
+        },
+        "terms": {
+          "title": "3. Podmínky spolupráce",
+          "body": "Žádné 12měsíční okovy. Pracujeme na průběžných 30denních smlouvách s transparentními výstupy a vaši důvěru si zasluhujeme každý měsíc."
+        },
+        "contact": {
+          "title": "4. Kontakt",
+          "body": "S dotazy k ochraně soukromí, žádostmi o výmaz dat nebo k podmínkám partnerství pište na {email}."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Není zahrnuto:"
+    },
+    "HeroSection": {
+      "principlesLabel": "Naše pracovní principy"
+    },
+    "NotFoundView": {
+      "eyebrow": "Chyba",
+      "heading": "Stránka nenalezena",
+      "copy": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
+      "backHome": "Zpět na hlavní stránku"
+    },
+    "ServicesSection": {
+      "bookCall": "Rezervovat bezplatnou konzultaci"
+    },
+    "StatementReveal": {
+      "label": "Co děláme",
+      "accentWords": "správné lidi, kvalitní leady jasnější rozhodnutí"
+    },
+    "StepsSection": {
+      "eyebrow": "Živý průběh realizace",
+      "heading": "Od auditu ke škálování.",
+      "deliverable": "Výstup"
+    },
+    "StrategySection": {
+      "visualLabel": "Růstový systém Adocial: publikum, kampaně, měření a optimalizace",
+      "growthSystem": "Růstový<br></br>systém"
+    },
+    "ServiceRows": {
+      "label": "Služby"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Měření a optimalizace"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Předchozí pilíř",
+      "next": "Další pilíř",
+      "listLabel": "Jak s vámi spolupracujeme",
+      "show": "Zobrazit {title}",
+      "learnMore": "Zjistit více"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Kroky procesu",
+      "previous": "Předchozí krok",
+      "next": "Další krok",
+      "deliverable": "Výstup",
+      "outcome": "Výsledek"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Vyhledávání a Performance Max",
+        "tag": "Vysoký záměr"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ a škálování",
+        "tag": "Objem a škálování"
+      },
+      {
+        "name": "Reklamy na Instagramu",
+        "spec": "Reels a vizuální kreativa",
+        "tag": "Rychlost značky"
+      },
+      {
+        "name": "Reklamy na YouTube",
+        "spec": "Videokampaně Video Action",
+        "tag": "Vysoké LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "DTC e-commerce",
+        "lift": "+1 180 % tržeb",
+        "title": "Přes strop $50k/měs. s Advantage+ a CAPI",
+        "client": "Nordic Home & Decor",
+        "challenge": "Zasekli se na ROAS 1.9x se ztrátou 40 % signálu po aktualizacích iOS a s únavou reklam.",
+        "solution": "Znovu postavená server-side CAPI na Cloudflare, 7denní sprinty UGC hooků a škálování rozpočtů Advantage+.",
+        "metrics": [
+          {
+            "label": "Měsíční výdaje"
+          },
+          {
+            "label": "Celkový ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Měsíční tržby"
+          }
+        ],
+        "quote": "Adocial nás dostal z ROAS 1.9x na 4.4x a zároveň jsme pětinásobně navýšili měsíční výdaje, vše v našem vlastním Meta Business Portfolio.",
+        "author": "Marcus Vance",
+        "role": "Zakladatel a CEO, Nordic Home"
+      },
+      {
+        "sector": "DTC oblečení",
+        "lift": "+417 % ziskových výdajů",
+        "title": "Trojnásobný čistý zisk díky testování UGC v Reels 9:16",
+        "client": "Aura Apparel Co.",
+        "challenge": "Vysoké CPC a nízká konverze u generických statických katalogových reklam.",
+        "solution": "Veškeré výdaje na kreativu přesunuty do sprintů UGC hooků od tvůrců ve formátu 9:16 s deduplikací událostí CAPI.",
+        "metrics": [
+          {
+            "label": "Měsíční výdaje"
+          },
+          {
+            "label": "Celkový ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "AOV první objednávky"
+          }
+        ],
+        "quote": "Náš ROAS se z nestabilních 1.8x dostal na pevných 4.1x, s naprostou finanční přehledností.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "B2B SaaS",
+        "lift": "−64 % nákladů na akvizici",
+        "title": "O 64 % nižší kvalifikované CPA díky precizní práci s vyhledáváním s vysokým záměrem",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Platili přes $140 za domluvené demo a 60 % lidí z dotazů ve volné shodě nedorazilo.",
+        "solution": "Odstranili jsme únik rozpočtu přes volnou shodu, vybudovali strukturu vylučujících klíčových slov, napojili Smart Bidding na domluvená dema a synchronizovali HubSpot.",
+        "metrics": [
+          {
+            "label": "Cena za demo"
+          },
+          {
+            "label": "Účast leadů"
+          },
+          {
+            "label": "Hodnota pipeline",
+            "before": "$80k/měs.",
+            "after": "$260k/měs."
+          }
+        ],
+        "quote": "Snížení kvalifikovaného CPA z $142 na $49 změnilo naši unit economics. Obchodní kalendář je plný už 5 měsíců.",
+        "author": "Sarah Jenkins",
+        "role": "VP of Marketing, TalentFlow"
+      },
+      {
+        "sector": "B2B fintech",
+        "lift": "+518 % ARR v pipeline",
+        "title": "Domluvené obchodní hovory z 18 na 94 měsíčně z Google Search",
+        "client": "LedgerPulse Global",
+        "challenge": "Rozpočet utrácený za informační dotazy bez jakýchkoli dem.",
+        "solution": "Přísné úrovně přesné shody, vyloučení negativního záměru a offline události tržeb z CRM.",
+        "metrics": [
+          {
+            "label": "Domluvená dema",
+            "before": "18/měs.",
+            "after": "94/měs."
+          },
+          {
+            "label": "Kvalifikované CPA"
+          },
+          {
+            "label": "ARR v pipeline",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Architektura Google Ads od Adocial srazila naše nekvalitní leady na nulu a naplnila pipeline kupci s vysokým záměrem.",
+        "author": "Liam O'Connor",
+        "role": "Head of Growth, LedgerPulse"
+      },
+      {
+        "sector": "Zdraví a výkon",
+        "lift": "Stabilní ROAS 4.8x",
+        "title": "Škálování s vysokým LTV díky video hookům a dynamické kreativě",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Únava kreativ do 5 dnů a CAC vyšší o 80 %.",
+        "solution": "Týdenní modulární testy kreativ (3 hooky × 2 těla × 2 CTA) s automatickým vypínáním unavených reklam.",
+        "metrics": [
+          {
+            "label": "Životnost kreativy",
+            "before": "5 dní",
+            "after": "28 dní",
+            "change": "5.6x"
+          },
+          {
+            "label": "ROAS z nákupů",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Zisk z první objednávky",
+            "before": "Na nule",
+            "after": "+32 % čistého",
+            "change": "Den 1"
+          }
+        ],
+        "quote": "Týdenní audity v Loomu jsou skvělé. Jako bychom měli na účtu vlastního VP of Performance Marketing.",
+        "author": "David Chen",
+        "role": "Spoluzakladatel, VitaPeak"
+      },
+      {
+        "sector": "Spotřební zboží a wellness",
+        "lift": "−48 % CAC zákazníka",
+        "title": "O 48 % nižší CAC nových zákazníků díky sprintům s různými úhly",
+        "client": "PureBotanics Lab",
+        "challenge": "Změny ochrany soukromí v iOS udělaly z akvizice zákazníků ztrátovou záležitost.",
+        "solution": "Server-side CAPI, video testy postavené na úhlech sdělení a multi-touch atribuce.",
+        "metrics": [
+          {
+            "label": "Celkové CAC"
+          },
+          {
+            "label": "Retence"
+          },
+          {
+            "label": "Hrubé tržby",
+            "before": "$32k/měs.",
+            "after": "$148k/měs."
+          }
+        ],
+        "quote": "Dodali přesně to, co slíbili: plný přístup k našemu reklamnímu účtu, žádné řeči navíc a skutečný růst tržeb.",
+        "author": "Sophia Sterling",
+        "role": "Managing Director, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "NAŠI KLIENTI",
+      "headingLines": [
+        "Značky, které",
+        "důvěřují Adocial",
+        "a rostou rychleji"
+      ],
+      "heading": "Značky, které nám důvěřují",
+      "headingMuted": "a rostou rychleji.",
+      "segments": [
+        {
+          "title": "E-commerce značky",
+          "copy": "Ziskové kampaně na Meta a Google pro e-shopy, postavené na skutečných maržích."
+        },
+        {
+          "title": "Lokální firmy",
+          "copy": "Stálý přísun kvalitních leadů pro firmy se službami na přeplněných lokálních trzích."
+        },
+        {
+          "title": "Rychle rostoucí startupy",
+          "copy": "Strategie, spuštění a týdenní optimalizace pro startupy, jejichž placený růst se má násobit, ne stagnovat."
+        },
+        {
+          "title": "Tvůrci a osobní značky",
+          "copy": "Reklamy, které zvyšují dosah, budují publikum a mění pozornost v prodeje."
+        },
+        {
+          "title": "SaaS firmy",
+          "copy": "Návštěvnost s vysokým záměrem a registrace do trialu z akvizice postavené na datech z vašeho funnelu."
+        },
+        {
+          "title": "Globální e-shopy",
+          "copy": "Kampaně škálované napříč zeměmi s lokalizovanou kreativou a přehledným reportingem."
+        },
+        {
+          "title": "Digitální produkty a kurzy",
+          "copy": "Launchové i evergreen funnely, které prodávají kurzy, členství a digitální nabídky."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Proč Adocial",
+      "heading": "Žádná černá skříňka.",
+      "copy": "Vždy víte, co testujeme, proč na tom záleží a kam jde každý dolar.",
+      "otherLabel": "(Běžné agentury)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Metriky pro parádu",
+        "Záhadné tabulky",
+        "Kampaně podle jedné šablony",
+        "Smlouvy s 12měsíčním závazkem",
+        "Reklamní účty drží agentura"
+      ],
+      "ours": [
+        "Smysluplné akce a jasné reporty",
+        "Týdenní video průvodce v Loomu",
+        "Strategie před výdaji",
+        "Průběžné 30denní smlouvy",
+        "Účty ze 100 % vlastní klient"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Průměrná odpověď do 2 hodin"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Kontakt",
+      "badge": "Bezplatná 15minutová revize strategie",
+      "heading": "Pojďme probrat",
+      "headingMuted": "vaši reklamní strategii.",
+      "panelHeading": "Máte růstový cíl? Připravíme plán, jak ho dosáhnout.",
+      "panelCopy": "Řekněte nám o svém podnikání a kam ho chcete posunout.",
+      "reach": [
+        {
+          "title": "Napište nám",
+          "note": "Průměrná odpověď do 2 hodin."
+        },
+        {
+          "title": "Pošlete e-mail",
+          "note": "Pro briefy, audity a dotazy."
+        },
+        {
+          "title": "Kde působíme",
+          "note": "Obsluhujeme klienty ve třech regionech."
+        }
+      ],
+      "helpLabel": "S čím vám můžeme pomoct?",
+      "copy": "Žádný prodejní tlak. Posoudíme jednotkové marže a zjistíme, zda placená reklama dokáže vaši nabídku škálovat.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "USA a Kanada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Velká Británie (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Austrálie (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Evropa / jiné mezinárodní"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook a Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Search a PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta i Google omnichannel"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Optimalizace měření a CAPI"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / měsíc"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / měsíc"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / měsíc"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / měsíc (Enterprise)"
+        }
+      ],
+      "messagePlaceholder": "např. škálování CPA na Meta, nastavení server-side CAPI nebo zachycení návštěvnosti z Google s vysokým záměrem...",
+      "submit": "Odeslat žádost o strategii",
+      "trust": [
+        "Žádná sdílená hesla",
+        "Účty ze 100 % vlastní klient"
+      ],
+      "successTitle": "Žádost o strategii přijata"
+    },
+    "CTA": {
+      "eyebrow": "Začněte novou kapitolu",
+      "heading": "Chcete, aby vaše výdaje na reklamu",
+      "headingAccent": "pracovaly chytřeji?",
+      "copy": "Řekněte nám o svém podnikání a o tom, k čemu směřujete. Pojďme zjistit, zda by vám pomohl promyšlenější přístup k reklamě.",
+      "primary": "Začít konverzaci",
+      "secondary": "Napsat Adocial",
+      "guarantees": [
+        "15minutový audit bez závazků",
+        "Žádné dlouhodobé smlouvy (30denní podmínky)",
+        "Přístup k účtu ze 100 % ve vlastnictví klienta"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial Intelligence Engine",
+      "badge": "CAPI živě",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "Signál CAPI"
+      ],
+      "kpis": [
+        {
+          "label": "Výdaje za 30 dní",
+          "note": "Škálováno se ziskovou marží"
+        },
+        {
+          "label": "Tržby",
+          "note": "Ověřeno first-party daty"
+        },
+        {
+          "label": "Celkový ROAS",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "Napříč celým funnelem"
+        },
+        {
+          "label": "Kvalita párování",
+          "delta": "Výborná",
+          "note": "Nulový výpadek z iOS"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 nejlepších video hooků",
+          "roas": "4.90x"
+        },
+        {
+          "name": "Sprint UGC úhlů #12",
+          "detail": "Problém–řešení vs unboxing",
+          "roas": "4.15x"
+        },
+        {
+          "name": "Katalog MOFU / BOFU",
+          "detail": "Zobrazeno 30 d · bez kupujících",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Data reklamního účtu vlastníte ze 100 %. Žádná přirážka k výdajům na reklamu."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Otázky a odpovědi",
+      "heading": "Pár věcí, které vás",
+      "headingAccent": "možná zajímají.",
+      "copy": "Každá firma je jiná. Tady je trochu víc o tom, jak může naše spolupráce začít."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Které reklamní platformy spravujete?",
+        "answer": "Adocial se zaměřuje na Meta Ads (Facebook a Instagram) a Google Ads; měření a optimalizace kampaní jsou součástí promyšleného výkonnostního přístupu."
+      },
+      {
+        "question": "S jakými firmami spolupracujete?",
+        "answer": "Zajímají nás ambiciózní malé a střední firmy, e-commerce značky a firmy poskytující služby. První rozhovor nám pomůže zjistit, zda si sedneme."
+      },
+      {
+        "question": "Kolik bych měl(a) investovat do reklamy?",
+        "answer": "Záleží na vašem trhu, cílech, nabídce a ekonomice. Místo univerzálního čísla probereme realistický startovní rozpočet podle vaší situace."
+      },
+      {
+        "question": "Kdy uvidím výsledky?",
+        "answer": "Načasování se liší podle platformy, nabídky, publika, rozpočtu a kvality měření. Soustředíme se na vytvoření užitečného výchozího stavu, učení se z prvních signálů a poctivou komunikaci pokroku."
+      },
+      {
+        "question": "Jak vám dáme přístup k našim reklamním účtům?",
+        "answer": "Heslo nikdy nesdílíte. Pozvete partnerské ID naší agentury do svého Meta Business Portfolio nebo Google Ads Manageru s oprávněním media buyera a plné vlastnictví účtu i rozpočtu zůstává vám."
+      },
+      {
+        "question": "Jak funguje paušál $300 měsíčně?",
+        "answer": "Najmete si Adocial jako vzdáleného správce reklam. Kampaně stavíme, sledujeme, testujeme a optimalizujeme. Meta nebo Google účtují výdaje na reklamu přímo na vaši kartu bez agenturní přirážky, na průběžných 30denních podmínkách."
+      },
+      {
+        "question": "Čím se server-side CAPI liší od standardního pixelu?",
+        "answer": "Prohlížečové pixely přicházejí o 30–45 % konverzních dat kvůli iOS 14.5+, blokátorům reklam a omezením cookies. Server-side CAPI posílá first-party události z vašeho serveru do Meta a Google, obnovuje atribuci a snižuje celkové CAC."
+      },
+      {
+        "question": "Jak rychle se kampaně spustí?",
+        "answer": "Po úvodním hovoru a auditu účtu ověříme měření a nové struktury kampaní spustíme do 3 až 5 pracovních dnů."
+      },
+      {
+        "question": "Jak začít?",
+        "answer": "Pošlete nám zprávu nebo si domluvte úvodní hovor. Seznámíme se s vaším podnikáním, probereme cíle a navrhneme rozumné další kroky."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Pojďme mluvit",
+      "bio": "Promyšlená výkonnostní reklama navržená tak, aby škálovala ambiciózní značky s přehledností, důkladným testováním a předvídatelnými tržbami.",
+      "navigation": [
+        {
+          "label": "Služby"
+        },
+        {
+          "label": "Přístup"
+        },
+        {
+          "label": "Výsledky"
+        },
+        {
+          "label": "Ceník"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook a IG)"
+        },
+        {
+          "label": "Google Search a PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Měření konverzí a CAPI"
+        }
+      ],
+      "tagline": "Agentura výkonnostní reklamy",
+      "ctaHeading": "Pojďme proměnit vaše výdaje na reklamu v měřitelný růst.",
+      "ctaLabel": "Domluvit strategický hovor",
+      "statement": "Nejjasnější cesta k růstu s reklamou na Meta a Google.",
+      "columns": [
+        {
+          "title": "Služby",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook a IG)"
+            },
+            {
+              "label": "Google Search a PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Měření konverzí a CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Společnost",
+          "links": [
+            {
+              "label": "Náš přístup"
+            },
+            {
+              "label": "Výsledky"
+            },
+            {
+              "label": "Ceník a ROI"
+            },
+            {
+              "label": "FAQ"
+            },
+            {
+              "label": "Naše myšlenky"
+            },
+            {
+              "label": "Kontakt"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Služby"
+      },
+      {
+        "label": "Přístup"
+      },
+      {
+        "label": "Výsledky"
+      },
+      {
+        "label": "Ceník"
+      }
+    ],
+    "HERO": {
+      "badge": "Výkonnostní reklama",
+      "headingLead": "Proměňte výdaje na reklamu v",
+      "rotatingWords": [
+        {
+          "prefix": "chytřejší",
+          "accent": "růst."
+        },
+        {
+          "prefix": "skutečné",
+          "accent": "tržby."
+        },
+        {
+          "prefix": "škálování",
+          "accent": "a zisk."
+        },
+        {
+          "prefix": "měřitelnou",
+          "accent": "ROI."
+        }
+      ],
+      "copy": "Pomáháme ambiciózním firmám oslovit ty správné lidi, získávat kvalitní leady a dělat jasnější rozhodnutí díky strategické reklamě zaměřené na výkon.",
+      "primaryCta": {
+        "label": "Rezervovat bezplatnou konzultaci"
+      },
+      "secondaryCta": {
+        "label": "Prozkoumat naše služby"
+      },
+      "video": {
+        "label": "Přehrát video"
+      },
+      "note": "Jasná strategie. Promyšlené testování. Transparentní reporty.",
+      "principles": [
+        "Řízeno signálem",
+        "Řízeno testy",
+        "Lidská srozumitelnost"
+      ],
+      "trust": [
+        "Meta Certified Media Buying",
+        "Google Premier Partner",
+        "Auditované výdaje $3.4M+"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Důvěřují nám rostoucí značky po celém světě"
+      },
+      "intro": {
+        "greeting": "Meta & Google Ads",
+        "lede": "Výkonnostní reklama, která přináší kvalitní leady, ne jen kliky."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Reklamy na Instagramu",
+          "Reklamy na YouTube",
+          "Reklamy na TikToku",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Kvalitní leady",
+          "Server-side CAPI",
+          "Synchronizace Shopify a CRM",
+          "Testování kreativ",
+          "Atribuce",
+          "ROAS",
+          "Škálování"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Integrace",
+        "heading": "Každá platforma,",
+        "headingMuted": "na které vaše reklamy běží a reportují",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Postaveno na podmínkách,",
+        "headingMuted": "na kterých nás můžete držet.",
+        "promiseLabel": "Slib Adocial",
+        "headline": {
+          "label": "Reklamní účty, pixely i kreativa patří klientovi. Vše zůstává vždy vám."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Server-side měření",
+            "tag": "Živě"
+          },
+          {
+            "value": "Týdně",
+            "label": "Průvodce v Loomu",
+            "tag": "Srozumitelně"
+          },
+          {
+            "value": "Nula",
+            "label": "Sdílených hesel",
+            "tag": "Bezpečně"
+          },
+          {
+            "value": "Vaše karta",
+            "label": "Rozpočet zůstává u vás",
+            "tag": "Napřímo"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7denní",
+            "label": "Kreativní sprinty"
+          },
+          {
+            "value": "30denní",
+            "label": "Průběžné smlouvy"
+          },
+          {
+            "value": "<2 hod.",
+            "label": "Prům. doba odpovědi"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Reklamní účty, pixely a kreativa ve vlastnictví klienta"
+          },
+          {
+            "value": "7denní",
+            "label": "Kreativní sprinty s novými úhly a hooky"
+          },
+          {
+            "value": "30denní",
+            "label": "Průběžné smlouvy. Bez dlouhodobého závazku"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Kanály",
+        "heading": "Kanály, které",
+        "headingMuted": "řídíme každý den."
+      },
+      "why": {
+        "eyebrow": "Proč Adocial",
+        "heading": "Proč si nás značky vybírají",
+        "headingMuted": "a zůstávají s námi?",
+        "sub": "Vše, co potřebujete. Na jednom místě."
+      },
+      "offer": {
+        "eyebrow": "Co nabízíme",
+        "heading": "Tři služby.",
+        "headingMuted": "Jeden růstový systém."
+      },
+      "process": {
+        "eyebrow": "Jak to funguje",
+        "heading": "Od auditu",
+        "headingMuted": "ke škálování.",
+        "tags": [
+          "Audit",
+          "Strategie",
+          "Spuštění",
+          "Škálování"
+        ],
+        "stat": {
+          "label": "Přesnost signálu",
+          "text": "Ověřeno server-side CAPI."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Čtyři fáze",
+            "title": "Jeden tým od auditu po škálování"
+          },
+          "toolkit": {
+            "eyebrow": "02 · Dny 4-5",
+            "title": "Strategie a architektura"
+          },
+          "audit": {
+            "eyebrow": "01 · Dny 1-3",
+            "title": "Audit a analýza",
+            "note": "Úniky odhalené v prvním týdnu"
+          },
+          "signal": {
+            "eyebrow": "03 · Týdenní sprinty",
+            "title": "Spuštění a ověření signálu"
+          },
+          "report": {
+            "eyebrow": "04 · Průběžně",
+            "title": "Škálování, optimalizace a reporting",
+            "badge": "Týdenní Loom"
+          },
+          "video": {
+            "eyebrow": "V pohybu",
+            "title": "Živá kampaň"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Spolupráce",
+        "heading": "Jednoduchá",
+        "headingMuted": "a transparentní spolupráce.",
+        "priceLead": "Paušální správa od",
+        "priceStrong": "$300/měs.",
+        "priceUnit": "/ průběžné 30denní podmínky · bez přirážky k výdajům",
+        "included": "Co je v ceně:",
+        "note": "Rozpočty závisí na vašem trhu, nabídce a ekonomice. Realistický začátek doporučíme během hovoru.",
+        "cta": "Domluvit hovor"
+      },
+      "insights": {
+        "cta": "Ozvěte se nám"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "Vše, co potřebujete",
+        "headingMuted": "vědět.",
+        "asideTitle": "Hledáte něco konkrétního?",
+        "asideCopy": "Každá dobrá kampaň začíná jasnou strategií. Pojďme probrat tu vaši.",
+        "asideCta": "Domluvit hovor",
+        "emailLead": "Raději e-mail? Najdete nás na",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Kontakt",
+        "heading": "S čím vám",
+        "headingMuted": "můžeme pomoct?",
+        "interestLabel": "Mám zájem o",
+        "submit": "Odeslat zprávu",
+        "consent": "Odesláním souhlasíte s našimi"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Zobrazit všechny případové studie"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Co děláme",
+      "heading": "Tři služby.",
+      "headingMuted": "Jeden růstový systém.",
+      "cta": {
+        "label": "Prozkoumat všechny služby"
+      },
+      "short": {
+        "meta": "Kampaně na Facebooku a Instagramu postavené na vašich cílech.",
+        "google": "Zachyťte vyhledávání s vysokým záměrem díky chytřejšímu bidování.",
+        "tracking": "Server-side CAPI a reporty, kterým můžete věřit."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Měřte smysluplně",
+        "title": "Ať čísla vyprávějí jasnější příběh.",
+        "text": "Dobrý reporting by vám měl pomoct pochopit, co se stalo, co to může znamenat a co testovat dál.",
+        "chips": [
+          "Co se stalo",
+          "Co to znamená",
+          "Co testovat dál"
+        ]
+      },
+      {
+        "label": "Testujte s cílem",
+        "title": "Kreativa je rozhovor, ne hádání.",
+        "text": "Testujte jasné hypotézy, zjistěte, jak lidé reagují, a využijte poznatky k tomu, aby další iterace byla silnější.",
+        "chips": [
+          "Sdělení",
+          "Publikum",
+          "Poznatky"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Jak přemýšlíme",
+      "heading": "Za hranicí kliku.",
+      "headingAccent": "Blíž tomu, na čem záleží.",
+      "copy": "Propojujeme detaily kampaně s celkovým obrazem: záměrem zákazníka, užitečnou kreativou a rozhodnutími, která posouvají byznys dopředu."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Proměňte výdaje na reklamu v chytřejší růst.",
+        "cta": "Domluvit strategický hovor"
+      },
+      "/services": {
+        "title": "Meta, Google a server-side měření, spravované od A do Z.",
+        "cta": "Prozkoumat služby"
+      },
+      "/approach": {
+        "title": "Audit, příprava, spuštění, škálování. Proces postavený na ROAS.",
+        "cta": "Náš přístup"
+      },
+      "/results": {
+        "title": "Šest účtů. Skutečná čísla před a po.",
+        "cta": "Zobrazit výsledky"
+      },
+      "/pricing": {
+        "title": "Paušál $300/měs. nebo 10-15 % z výdajů. Bez přirážky.",
+        "cta": "Ceník a ROI"
+      },
+      "/contact": {
+        "title": "Řekněte nám své cíle. Odpovíme do 2 hodin.",
+        "cta": "Začít konverzaci"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Úvod"
+      },
+      {
+        "label": "Služby"
+      },
+      {
+        "label": "Přístup"
+      },
+      {
+        "label": "Výsledky"
+      },
+      {
+        "label": "Ceník"
+      },
+      {
+        "label": "Kontakt"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Reklamy se přescrollují.",
+        "Ty vaše ne."
+      ],
+      "copy": "Bezplatný audit vašich reklam na Meta a Google. Bez prodejních řečí.",
+      "primary": {
+        "label": "Domluvit bezplatný hovor"
+      },
+      "secondary": {
+        "label": "Nejdřív se podívat na výsledky"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Oficiální reklamní sítě",
+      "copy": "Jedna ucelená strategie postavená na datech napříč kanály s vysokou konverzí"
+    },
+    "PLATFORM_TRUST": [
+      "Server-side CAPI a first-party signál",
+      "Nákupčí s certifikací Meta a Google Premier",
+      "Multi-touch atribuce bez dvojího započítání"
+    ],
+    "PRICING": {
+      "eyebrow": "Transparentní ceny",
+      "heading": "Předvídatelná investice.",
+      "headingMuted": "Žádná přirážka k výdajům.",
+      "copy": "Pozvěte našeho media buyera do svého účtu Meta nebo Google Ads. Stavíme, testujeme a optimalizujeme přímo v něm a výdaje na reklamu zůstávají na vaší kartě.",
+      "plans": [
+        {
+          "kicker": "Měsíční paušál",
+          "name": "Dedikovaný správce reklam",
+          "unit": "/ měsíc",
+          "blurb": "Váš vzdálený správce reklam, který pracuje přímo ve vašem účtu Meta nebo Google Ads.",
+          "features": [
+            "Přidán jako správce do vašeho Meta (FB a IG) nebo Google Ads",
+            "Jakýkoli typ kampaně: leady, prodeje, chaty na WhatsAppu, hovory, návštěvnost",
+            "100 % výdajů na reklamu účtováno na vaši kartu, bez přirážky",
+            "Cílení, texty, nastavení kreativ a měření přes CAPI",
+            "Denní monitoring, úpravy rozpočtu a vypínání slabých reklam",
+            "Týdenní reporty a video audity přes WhatsApp nebo Loom",
+            "Průběžně na 30 dní. Kdykoli zrušte nebo pozastavte"
+          ],
+          "cta": "Najmout dedikovaného správce"
+        },
+        {
+          "kicker": "Podíl z výkonu",
+          "name": "Výkonnostní partner",
+          "unit": "/ z výdajů na reklamu",
+          "blurb": "Flexibilní správa na částečný úvazek podle objemu vašich výdajů.",
+          "features": [
+            "Platíte 10–15 % podle skutečných měsíčních výdajů na reklamu",
+            "Kompletní správa ve vašich účtech Meta nebo Google",
+            "Výdaje na reklamu účtovány přímo na vaši platební metodu",
+            "Celý funnel: prospecting, retargeting a lookalike publika",
+            "Průběžné testování kreativ, hooků a úhlů",
+            "Denní řízení rozpočtu směrem k vítězným sestavám reklam",
+            "Prioritní přímý kontakt přes WhatsApp"
+          ],
+          "cta": "Začít výkonnostní partnerství",
+          "badge": "Doporučujeme"
+        }
+      ],
+      "guarantees": [
+        "100% vlastnictví reklamního účtu",
+        "Rozpočet zůstává na vaší kartě",
+        "Průběžné 30denní smlouvy",
+        "Transparentní týdenní reporty"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Operační systém Adocial",
+      "heading": "Promyšlená práce.",
+      "headingAccent": "Vyladěná krok za krokem.",
+      "copy": "Vždy víte, co testujeme, proč na tom záleží a kam jde každý dolar. Žádné metriky pro parádu, žádné záhadné tabulky a žádná černá skříňka.",
+      "cta": {
+        "label": "Proberte s námi své cíle"
+      },
+      "capacity": "Tento měsíc přijímáme 2 nové partnery"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "100% vlastnictví účtu",
+        "unit": "procent vaše",
+        "note": "Plný přístup",
+        "value": "Vždy",
+        "text": "Plný administrátorský přístup ke svým reklamním účtům, pixelům a kreativám máte vždy vy."
+      },
+      {
+        "title": "Týdenní video briefy v Loomu",
+        "unit": "video každý týden",
+        "note": "Průvodce v Loomu",
+        "value": "Týdně",
+        "text": "Každý týden vám váš media buyer natočí upřímné video s procházkou metrikami a dalšími testy."
+      },
+      {
+        "title": "7denní kreativní sprinty",
+        "unit": "dní na sprint",
+        "note": "Nová kreativa každých",
+        "value": "7 dní",
+        "text": "Neustálá iterace kreativ s novými úhly, hooky a formáty nasazovanými každých 7 dní."
+      },
+      {
+        "title": "Dedikovaný senior buyer",
+        "unit": "senior buyer na vašem účtu",
+        "note": "Žádné předávání juniorům",
+        "value": "1:1",
+        "text": "Váš účet od začátku do konce vede jeden senior media buyer. Žádné předávání juniorům a žádní account manažeři jako prostředníci."
+      },
+      {
+        "title": "Žádný dlouhodobý závazek",
+        "unit": "měsíců závazku",
+        "note": "Průběžná smlouva",
+        "value": "30 dní",
+        "text": "Žádné 12měsíční okovy. Pracujeme na průběžných 30denních smlouvách a vaši důvěru si zasluhujeme každý měsíc."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "Dny 1-3",
+        "title": "Audit a analýza",
+        "summary": "Zjistíme, kde rozpočet uniká a kde se skrývá prostor ke škálování.",
+        "deliverable": "24bodový audit a růstová roadmapa",
+        "outcome": "Odhalení 20–35 % promrhaných výdajů na reklamu",
+        "points": [
+          "Audit promrhaných výdajů a stavu pixelu",
+          "Model celkového CAC a ROAS na nule",
+          "Rozbor kreativ konkurence",
+          "Přístup na pozvánku, nikdy přes heslo"
+        ],
+        "description": "Analyzujeme vaše dosavadní výdaje, stav pixelu, benchmarky CAC a historii kreativ, abychom přesně určili, kde se plýtvá rozpočtem a kde leží okamžitý potenciál ke škálování."
+      },
+      {
+        "timing": "Dny 4-5",
+        "title": "Strategie a architektura",
+        "summary": "Struktura celého funnelu postavená na vaší unit economics.",
+        "deliverable": "Multiplatformní růstová mapa",
+        "outcome": "Kampaně spuštěné do 3–5 pracovních dnů",
+        "points": [
+          "Struktura celého funnelu napříč Meta a Google",
+          "Vyloučení publik a úhly nabídky",
+          "Testovací rozpočty podle vašich marží",
+          "Naplánovaná synchronizace Shopify, HubSpot a CRM"
+        ],
+        "description": "Navrhujeme struktury kampaní pro celý funnel napříč Meta a Google, nastavujeme vyloučení publik, vlastní úhly nabídky a testovací rozpočty přizpůsobené vaší unit economics."
+      },
+      {
+        "timing": "Týdenní sprinty",
+        "title": "Spuštění a ověření signálu",
+        "summary": "Spuštění se server-side měřením, kterému můžete věřit.",
+        "deliverable": "Cloudflare CAPI + serverový kontejner GTM",
+        "outcome": "99.4% míra párování událostí",
+        "points": [
+          "Server-side CAPI pro Meta a Google",
+          "Deduplikace událostí, EMQ 9.0+",
+          "7denní sprinty: 3 hooky × 2 těla × 2 CTA",
+          "Hooky postavené na udržení 3 sekund"
+        ],
+        "description": "Všechny kampaně startují s ověřeným first-party serverovým měřením CAPI pro 100% přesnost signálu. Nasazujeme kreativní úhly s vysokou konverzí a sbíráme data pro algoritmy."
+      },
+      {
+        "timing": "Průběžně",
+        "title": "Škálování, optimalizace a reporting",
+        "summary": "Vypínat poražené, škálovat vítěze, každý týden srozumitelně reportovat.",
+        "deliverable": "Týdenní audity v Loomu + portál ve Slacku",
+        "outcome": "3x delší životnost kreativy",
+        "points": [
+          "Rozpočty škálované po 15–20 %",
+          "Automatické vypínání unavených reklam včas odstaví poražené",
+          "Bid capy a vylučující klíčová slova v Google",
+          "10minutový Loom nad syrovými čísly"
+        ],
+        "description": "Ztrátové sestavy reklam rychle vypínáme, sázíme na vítězné hooky a každý týden posíláme video průvodce v Loomu s transparentními metrikami bez žargonu."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Auditovaný výkon",
+      "heading": "Doložené výsledky",
+      "headingMuted": "napříč klientskými účty.",
+      "copy": "Každá kampaň běží ve vlastním reklamním účtu klienta, takže všechna čísla níže vidí i on.",
+      "challengeLabel": "Výzva",
+      "solutionLabel": "Řešení",
+      "filters": [
+        "Vše",
+        "DTC e-commerce",
+        "B2B generování leadů",
+        "Spotřebitelské značky"
+      ],
+      "cta": "Bezplatný audit mého účtu",
+      "ownership": "Všechna data, pixely, konverze i kreativa zůstávají vaším vlastnictvím."
+    },
+    "ROI": {
+      "eyebrow": "Simulátor ROI",
+      "heading": "Spočítejte si návratnost",
+      "headingMuted": "bez skrytých přirážek.",
+      "copy": "Nastavte měsíční rozpočet a cílový ROAS a uvidíte předpokládané tržby, nárůst marže a kolik ušetří paušál $300/měs. oproti 15% agenturnímu poplatku.",
+      "roas": {
+        "marks": [
+          "2.5x na nule",
+          "4.2x průměr Adocial",
+          "6.0x velké škálování"
+        ]
+      },
+      "cta": "Sestavit tento plán přes WhatsApp",
+      "note": "Projekce jsou ilustrativní a nezaručují výsledky."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Správa Meta Ads",
+        "description": "Oslovte správné lidi na Facebooku a Instagramu díky promyšlenému cílení, experimentům s kreativou a kampaním postaveným na vašich obchodních cílech.",
+        "summary": "Plánování kampaní napříč funnelem, testování dynamických kreativ, segmentace publik s vysokým záměrem a algoritmické škálování v celém ekosystému Meta.",
+        "linkLabel": "Prozkoumat Meta Ads",
+        "tags": [
+          "Plánování celého funnelu",
+          "Testování dynamických kreativ",
+          "Segmentace publika"
+        ],
+        "points": [
+          "Segmentace publika napříč funnelem",
+          "Dynamické testy kreativ na hooky, těla a CTA",
+          "Vypínání unavených reklam a řízení rozpočtu",
+          "Nativní rámce pro Reels 9:16 a UGC"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "Prům. ROAS"
+          },
+          {
+            "label": "Hooky × úhly na sprint"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Správa Google Ads",
+        "description": "Oslovte zákazníky ve chvíli silného záměru díky cíleným vyhledávacím kampaním, chytřejší práci s klíčovými slovy a průběžné optimalizaci nabídek a vstupních stránek.",
+        "summary": "Zachycení vyhledávání s vysokým záměrem, precizní vylučující klíčová slova, sladění Smart Bidding a komerční zdroje publik navržené pro získávání leadů.",
+        "linkLabel": "Prozkoumat Google Ads",
+        "tags": [
+          "Vyhledávání s vysokým záměrem",
+          "Precizní vylučující klíčová slova",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Precizní vylučující klíčová slova, žádné úniky přes volnou shodu",
+          "Úrovně přesné shody, které odfiltrují nekvalitní dotazy",
+          "Performance Max napříč Search, Maps a YouTube",
+          "Smart Bidding na cílové CPA a cílový ROAS"
+        ],
+        "stats": [
+          {
+            "label": "Quality Score u přesné shody"
+          },
+          {
+            "label": "Utraceno za nekvalitní dotazy"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "Měření a optimalizace",
+        "description": "Zjistěte, co funguje, díky jasnému měření, užitečnému reportingu, strukturovaným testům a praktickým dalším krokům podloženým daty.",
+        "summary": "Nasazení serverového Conversion API, multi-touch ověřování událostí, nulová ztráta dat z iOS a strukturované testování pro rozhodování o rozpočtu na základě dat.",
+        "linkLabel": "Prozkoumat optimalizaci",
+        "tags": [
+          "Server-side CAPI",
+          "Multi-touch ověřování",
+          "Strukturované testování"
+        ],
+        "points": [
+          "First-party serverové tokeny, které projdou blokátory reklam i iOS",
+          "Multi-touch deduplikace bez dvojího započítání",
+          "Offline události ze Shopify, HubSpotu a CRM",
+          "Týdenní audity v Loomu přímo z vašeho účtu"
+        ],
+        "stats": [
+          {
+            "label": "Kvalita párování událostí"
+          },
+          {
+            "value": "38 ms",
+            "label": "Latence serverové CAPI"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Začněte",
+      "headingLead": "Chcete",
+      "headingAccent": "škálovat",
+      "headingTail": "své výdaje na reklamu?",
+      "copy": "Pokud chcete měřitelný růst, účet ve vlastním vlastnictví a tým, který každý týden reportuje, jste na správném místě.",
+      "cta": {
+        "label": "Domluvit 30min hovor"
+      },
+      "kicker": [
+        "Průběžné 30denní podmínky",
+        "Bez přirážky k výdajům",
+        "Reklamní účet vlastníte vy"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Co děláme",
+      "heading": "Dobré reklamy nejsou náhoda.",
+      "headingAccent": "Vznikají se záměrem.",
+      "copy": "Od prvního kliknutí po smysluplnou akci spojujeme strategii, testování kreativ a měření, aby každé rozhodnutí bylo promyšlenější."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Služby",
+      "heading": "Tři služby.",
+      "headingMuted": "Jeden růstový systém.",
+      "copy": "Meta, Google a server-side měření jako jeden plán od jednoho týmu.",
+      "cta": "Domluvit hovor",
+      "clientsCta": {
+        "title": "Nevíte, co je pro vás to pravé?",
+        "text": "Řekněte nám o svém podnikání. Upřímně vám řekneme, zda má placená reklama smysl."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Jeden plán Advantage+"
+      },
+      "google": {
+        "badge": "+422 % dem",
+        "source": "LedgerPulse Global · Google Search"
+      },
+      "tracking": {
+        "badge": "Celkový ROAS 4.4x",
+        "source": "Nordic Home & Decor · server-side CAPI"
+      },
+      "reporting": {
+        "title": "Reporting a škálování",
+        "description": "Každá služba končí na stejném místě: týdenním reportem, který přečtete za pět minut, a jasným rozhodnutím, kam půjde další dolar.",
+        "tags": [
+          "Transparentní týdenní reporty",
+          "Rozhodnutí o přerozdělení rozpočtu",
+          "Škálujeme jen to, co se osvědčilo"
+        ],
+        "rows": [
+          {
+            "label": "Měsíční výdaje"
+          },
+          {
+            "label": "Celkový ROAS"
+          },
+          {
+            "label": "Měsíční tržby"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 dní"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Proměňte výdaje na reklamu v chytřejší růst",
+      "tagline": "Výkonnostní reklama pro ambiciózní firmy",
+      "description": "Adocial pomáhá ambiciózním firmám v USA, Velké Británii, Kanadě, Austrálii a na mezinárodních trzích získávat kvalitní leady a zvyšovat tržby díky strategické reklamě na Meta a Google.",
+      "ogDescription": "Strategická reklama zaměřená na výkon pro ambiciózní firmy v USA, Velké Británii, Kanadě a Austrálii.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Agentura výkonnostní reklamy",
+        "Správa Meta Ads",
+        "Správa Google Ads",
+        "Agentura placené reklamy USA",
+        "Reklamy na Facebooku UK Kanada Austrálie",
+        "Optimalizace konverzního poměru",
+        "Server-side CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "V čem je Adocial jiný",
+      "heading": "Každý klik má svůj příběh.",
+      "headingAccent": "Pojďme mu porozumět.",
+      "copy": "Reklama funguje nejlépe, když do sebe všechny části zapadají: jasná nabídka, správné publikum, užitečná vstupní stránka a měření, ze kterého se můžete učit.",
+      "coreLabel": "Růstový systém",
+      "nodes": [
+        {
+          "title": "Publikum",
+          "text": "Oslovení s cílem"
+        },
+        {
+          "title": "Kampaně",
+          "text": "Testovat a učit se"
+        },
+        {
+          "title": "Měření",
+          "text": "Měřit to podstatné"
+        },
+        {
+          "title": "Optimalizace",
+          "text": "Zlepšovat na základě poznatků"
+        }
+      ],
+      "features": [
+        {
+          "title": "Strategie před výdaji",
+          "text": "Začněte u obchodních cílů a záměru zákazníka, ne u kampaně podle jedné šablony."
+        },
+        {
+          "title": "Měřte to, na čem záleží",
+          "text": "Zaměřte se na smysluplné akce a jasné reporty, ne jen na metriky pro parádu."
+        },
+        {
+          "title": "Stále se učit, stále se zlepšovat",
+          "text": "Využívejte strukturované testování a pravidelné revize k lépe podloženým rozhodnutím."
+        }
+      ]
+    }
+  }
+}

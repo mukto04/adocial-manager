@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { m, useReducedMotion } from "framer-motion";
 import { Container, SectionLabel } from "@/components/home/primitives";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
@@ -19,6 +19,8 @@ export interface HeroTile {
   href: string;
   /** Image padding/scale: source art differs in footprint, so balance it by eye. */
   fit: string;
+  /** True for true transparent RGBA artwork that blends natively on dark surfaces. */
+  cutout?: boolean;
 }
 
 /*
@@ -44,8 +46,8 @@ export function TileHero({
   const reduce = useReducedMotion();
 
   return (
-    <section className="bg-white pt-28 pb-14 md:pt-32 md:pb-20">
-      <Container className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-12">
+    <section className="bg-paper pt-24 pb-16 md:pt-32 md:pb-20">
+      <Container className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-12">
         <div>
           <Reveal {...softReveal}>
             <SectionLabel>{eyebrow}</SectionLabel>
@@ -73,35 +75,43 @@ export function TileHero({
           {tiles.map((t, i) => (
             <m.li
               key={t.id}
-              initial={reduce ? false : { opacity: 0, y: 40 }}
+              initial={reduce ? false : { opacity: 0, y: 28 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: reduce ? 0 : 0.8, delay: reduce ? 0 : 0.15 + i * 0.1, ease: EASE }}
-              className={i === 1 ? "translate-y-8 md:translate-y-12" : undefined}
+              transition={{ duration: reduce ? 0 : 0.55, delay: reduce ? 0 : 0.08 + i * 0.08, ease: EASE }}
+              className={i === 1 ? "translate-y-4 sm:translate-y-8 md:translate-y-12" : undefined}
             >
               <Link
                 href={t.href}
-                className="group block rounded-[24px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4"
+                className="group block rounded-[20px] sm:rounded-[24px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4"
               >
-                <span className="relative block aspect-[3/4] overflow-hidden rounded-[24px] border border-line bg-[radial-gradient(circle_at_50%_45%,#fff_0%,var(--bg-canvas)_75%)] isolate shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-[translate,box-shadow,border-color] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:-translate-y-0.5 group-hover:border-brand/25 group-hover:shadow-[0_10px_24px_-14px_rgba(37,99,235,0.22)] motion-reduce:transition-none">
+                <span
+                  className={cn(
+                    "relative block aspect-[3/4] overflow-hidden rounded-[20px] border border-line bg-[radial-gradient(circle_at_50%_45%,var(--paper)_0%,var(--bg-canvas)_75%)] isolate shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-[translate,box-shadow,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:-translate-y-0.5 group-hover:border-brand/25 group-hover:shadow-[0_10px_24px_-14px_rgba(37,99,235,0.22)] motion-reduce:transition-none sm:rounded-[24px]",
+                    t.cutout
+                      ? "dark:bg-[radial-gradient(circle_at_45%_32%,#1d2c52_0%,var(--bg-canvas)_82%)] dark:border-line-strong/80"
+                      : "art-well",
+                  )}
+                >
                   <span
                     aria-hidden="true"
-                    className="absolute top-3 right-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-white text-brand opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 md:top-4 md:right-4"
+                    className="absolute top-3 end-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-paper text-brand opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 md:top-4 md:end-4"
                   >
-                    <ArrowDownRight className="h-4 w-4" />
+                    <ArrowDownRight className="h-4 w-4 rtl:-scale-x-100" />
                   </span>
                   <Image
                     src={t.image}
                     alt=""
                     fill
+                    priority
                     sizes="(min-width: 1024px) 220px, 30vw"
                     className={cn(
-                      /* will-change keeps the image on its own layer from the start, so the blend doesn't pop when hover begins */
-                      "object-contain mix-blend-multiply transition-[scale] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:scale-[1.03] motion-reduce:transition-none",
+                      "object-contain transition-[scale] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:scale-[1.03] motion-reduce:transition-none",
+                      t.cutout ? "dark:drop-shadow-[0_10px_18px_rgba(0,0,0,0.45)]" : "mix-blend-multiply",
                       t.fit,
                     )}
                   />
                 </span>
-                <span className="mt-4 block type-body-medium text-ink">{t.title}</span>
+                <span className="mt-2.5 block text-center type-body-medium leading-snug text-ink sm:mt-4 sm:text-start">{t.title}</span>
               </Link>
             </m.li>
           ))}

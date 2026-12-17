@@ -1,15 +1,18 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Button, ArrowIcon } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { RotatingWord } from "@/components/sections/RotatingWord";
-import { HERO } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 export function HeroSection() {
+  const { HERO } = useSiteData();
+  const t = useTranslations("ui.HeroSection");
   return (
     <section
       id="home"
-      className="sticky top-0 z-0 w-full min-h-[680px] md:min-h-[820px] 2xl:min-h-[900px] flex flex-col items-center justify-center overflow-hidden bg-white pt-28 pb-24 2xl:pt-[160px] 2xl:pb-[140px]"
+      className="sticky top-0 z-0 w-full min-h-[680px] md:min-h-[820px] 2xl:min-h-[900px] flex flex-col items-center justify-center overflow-hidden bg-paper pt-28 pb-24 2xl:pt-[160px] 2xl:pb-[140px]"
     >
       <SiteHeader overlay />
 
@@ -48,14 +51,14 @@ export function HeroSection() {
         </div>
 
         <ul
-          aria-label="Our operating principles"
+          aria-label={t("principlesLabel")}
           className="hero-in mt-8 flex flex-wrap items-center justify-center gap-2"
           style={{ animationDelay: "0.52s" }}
         >
           {HERO.principles.map((p) => (
             <li
               key={p}
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-white/80 px-3.5 py-1.5 type-label-medium text-ink"
+              className="inline-flex items-center gap-2 rounded-full border border-line bg-paper/80 px-3.5 py-1.5 type-label-medium text-ink"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
               {p}

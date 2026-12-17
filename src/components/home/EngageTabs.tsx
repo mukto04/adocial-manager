@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { AnimatePresence, m } from "framer-motion";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -10,7 +10,8 @@ import { ArrowBadge, Button } from "@/components/ui/button";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
-import { CTA, HOME, SERVICES } from "@/data/siteData";
+import { Link } from "@/i18n/navigation";
+import { useSiteData } from "@/i18n/site-data";
 
 // 3D art per service tab (transparent cut-outs in /public/images/engage).
 const ART: Record<string, string> = {
@@ -21,6 +22,8 @@ const ART: Record<string, string> = {
 
 /** Service cards (tabs) beside a white detail panel with price, scope and terms. */
 export function EngageTabs() {
+  const { CTA, HOME, SERVICES } = useSiteData();
+  const t = useTranslations("ui.EngageTabs");
   const [active, setActive] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const service = SERVICES[active];
@@ -44,7 +47,7 @@ export function EngageTabs() {
           {/* Service cards stand on the page; the detail panel is its own dark card. */}
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,400px)_1fr]">
 
-            <div role="tablist" aria-label="Services" aria-orientation="vertical" className="flex flex-col gap-3">
+            <div role="tablist" aria-label={t("servicesLabel")} aria-orientation="vertical" className="flex flex-col gap-3">
               {SERVICES.map((s, i) => {
                 const selected = i === active;
                 return (
@@ -62,10 +65,10 @@ export function EngageTabs() {
                     onClick={() => setActive(i)}
                     onKeyDown={(e) => onKeyDown(e, i)}
                     className={cn(
-                      "group relative flex flex-1 cursor-pointer items-center gap-4 rounded-[22px] border p-5 text-left transition-[background-color,border-color,color] duration-300",
+                      "group relative flex flex-1 cursor-pointer items-center gap-4 rounded-[22px] border p-5 text-start transition-[background-color,border-color,color] duration-300",
                       selected
-                        ? "border-brand-tint bg-white text-ink shadow-[0_10px_28px_-20px_rgba(11,22,51,0.35)]"
-                        : "border-line bg-white text-ink hover:border-line-strong"
+                        ? "border-brand-tint bg-paper text-ink shadow-[0_10px_28px_-20px_rgba(11,22,51,0.35)]"
+                        : "border-line bg-paper text-ink hover:border-line-strong"
                     )}
                   >
                     <Image
@@ -102,7 +105,7 @@ export function EngageTabs() {
               id="engage-panel"
               role="tabpanel"
               aria-labelledby={`engage-tab-${service.id}`}
-              className="relative isolate overflow-hidden rounded-[28px] border border-line bg-white p-6 md:p-9"
+              className="relative isolate overflow-hidden rounded-[28px] border border-line bg-paper p-6 md:p-9"
             >
               <span
                 aria-hidden="true"
@@ -123,9 +126,9 @@ export function EngageTabs() {
                       <h3 className="type-h3 text-ink">{service.title}</h3>
                       <p className="mt-1 type-body-sm text-ink-muted">{service.platform}</p>
                     </div>
-                    <div className="sm:text-right">
+                    <div className="sm:text-end">
                       <p className="type-label text-ink-muted">{HOME.engage.priceLead}</p>
-                      <p className="type-h3 text-brand-strong">{HOME.engage.priceStrong}</p>
+                      <p className="type-h3 text-brand-ink">{HOME.engage.priceStrong}</p>
                     </div>
                   </div>
 
@@ -137,7 +140,7 @@ export function EngageTabs() {
                   <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
                     {[...service.tags, ...CTA.guarantees].map((t) => (
                       <li key={t} className="flex items-start gap-3 type-body text-ink">
-                        <span className="mt-[3px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-tint-soft text-brand-strong">
+                        <span className="mt-[3px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-tint-soft text-brand-ink">
                           <Check className="h-3 w-3" aria-hidden="true" />
                         </span>
                         {t}

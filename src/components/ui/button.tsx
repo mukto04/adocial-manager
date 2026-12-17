@@ -16,16 +16,16 @@ const buttonVariants = cva(
         primary:
           "bg-brand-strong border-brand-strong text-white hover:bg-brand-deep hover:border-brand-deep shadow-[0_10px_30px_-12px_rgba(26,69,184,0.55)]",
         secondary:
-          "bg-white border-line-strong text-ink hover:border-brand-strong hover:text-brand-strong",
+          "bg-paper border-line-strong text-ink hover:border-brand-strong hover:text-brand-ink",
         // Brand pill, usually with a white <ArrowBadge />.
         pill:
           "bg-brand border-brand text-white shadow-[0_12px_28px_-12px_rgba(39,95,235,0.6)] hover:bg-brand-strong hover:border-brand-strong",
         // Soft tinted pill with a brand border and trailing arrow.
         "pill-outline":
-          "bg-[#eef3ff] border-2 border-brand text-brand-strong hover:bg-brand-tint",
-        ink: "bg-ink border-ink text-white hover:bg-brand-strong hover:border-brand-strong",
+          "bg-brand-tint-soft border-2 border-brand text-brand-ink hover:bg-brand-tint",
+        ink: "bg-night border-night text-white hover:bg-brand-strong hover:border-brand-strong",
         // For dark or brand-coloured surfaces.
-        white: "bg-white border-white text-ink hover:bg-brand-tint hover:border-brand-tint",
+        white: "bg-paper border-paper text-ink hover:bg-brand-tint hover:border-brand-tint",
         // Text only; same box so it lines up with its neighbours.
         ghost: "border-transparent text-ink",
       },
@@ -52,7 +52,7 @@ export function ArrowIcon({
   return (
     <span
       className={cn(
-        "relative inline-flex w-4 h-4 overflow-hidden items-center justify-center shrink-0",
+        "relative inline-flex w-4 h-4 overflow-hidden items-center justify-center shrink-0 rtl:-scale-x-100",
         className
       )}
       aria-hidden="true"
@@ -116,7 +116,7 @@ export function ArrowBadge({ className, children }: { className?: string; childr
   return (
     <span
       className={cn(
-        "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-brand transition-transform duration-300 group-hover:translate-x-0.5",
+        "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-paper text-brand transition-transform duration-300 group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5",
         className
       )}
       aria-hidden="true"

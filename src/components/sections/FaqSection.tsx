@@ -1,6 +1,6 @@
 "use client";
 
-import { FAQ_INTRO, FAQ_ITEMS } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import {
   Accordion,
   AccordionContent,
@@ -11,10 +11,11 @@ import { Reveal } from "@/components/motion/MotionPrimitives";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 
 export function FaqSection() {
+  const { FAQ_INTRO, FAQ_ITEMS } = useSiteData();
   return (
     <section
       id="faq"
-      className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
+      className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
     >
       <div className="mx-auto max-w-[1320px] grid grid-cols-1 lg:grid-cols-[424px_1fr] 2xl:grid-cols-[424px_650px] lg:justify-between gap-10 lg:gap-12 items-start">
         <Reveal className="lg:sticky lg:top-24 self-start">

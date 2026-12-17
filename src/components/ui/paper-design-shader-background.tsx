@@ -4,6 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { MeshGradient } from "@paper-design/shaders-react";
 import { useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { useTheme } from "@/components/providers/ThemeProvider";
+
+const LIGHT_COLORS = ["#f3f5fa", "#cddcfc", "#eef2fb", "#b3c8f8"];
+const DARK_COLORS = ["#0e1527", "#1a2b57", "#10182b", "#22397a"];
 
 /*
  * Ambient mesh-gradient backdrop (WebGL), decorative only.
@@ -19,7 +23,7 @@ import { cn } from "@/lib/utils";
  */
 export function GradientBackground({
   className,
-  colors = ["#f3f5fa", "#cddcfc", "#eef2fb", "#b3c8f8"],
+  colors: colorsProp,
   distortion = 0.55,
   swirl = 0.12,
   speed = 0.28,
@@ -31,6 +35,8 @@ export function GradientBackground({
   speed?: number;
 }) {
   const reduce = useReducedMotion();
+  const { resolved } = useTheme();
+  const colors = colorsProp ?? (resolved === "dark" ? DARK_COLORS : LIGHT_COLORS);
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(true);
   const [ready, setReady] = useState(false);

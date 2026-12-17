@@ -21,7 +21,7 @@ export function Eyebrow({ children, className }: { children: React.ReactNode; cl
   return (
     <p
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border border-line bg-white px-3.5 py-1 type-label-medium text-ink",
+        "inline-flex items-center gap-2 rounded-full border border-line bg-paper px-3.5 py-1 type-label-medium text-ink",
         className
       )}
     >
@@ -55,7 +55,7 @@ export function SectionLabel({
       )}
     >
       <span
-        className={cn("h-2 w-2 shrink-0 rounded-[2px]", tone === "dark" ? "bg-brand-tint" : "bg-brand")}
+        className={cn("h-2 w-2 shrink-0 rounded-[2px]", tone === "dark" ? "bg-night-tint" : "bg-brand")}
         aria-hidden="true"
       />
       {children}
@@ -89,11 +89,29 @@ export function SplitHeading({
   if (label) {
     return (
       <div className={cn("flex flex-col", align === "center" ? "items-center" : "items-start", className)}>
-        <Reveal {...lineMotion}>
+        {Tag === "h1" ? (
           <SectionLabel>{label}</SectionLabel>
-        </Reveal>
+        ) : (
+          <Reveal {...lineMotion}>
+            <SectionLabel>{label}</SectionLabel>
+          </Reveal>
+        )}
         <SplitHeading lead={lead} muted={muted} as={Tag} align={align} soft={soft} className="mt-5" />
       </div>
+    );
+  }
+  if (Tag === "h1") {
+    return (
+      <h1
+        className={cn(
+          "type-h2 text-balance text-ink",
+          align === "center" && "text-center",
+          className
+        )}
+      >
+        <span className="block">{lead}</span>
+        <span className="block text-ink-muted">{muted}</span>
+      </h1>
     );
   }
   return (

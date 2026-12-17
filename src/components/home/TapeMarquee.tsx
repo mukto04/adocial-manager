@@ -1,5 +1,5 @@
 import { Asterisk } from "lucide-react";
-import { HOME } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { cn } from "@/lib/utils";
 
 /*
@@ -46,7 +46,7 @@ function Tape({
 }
 
 export function TapeMarquee() {
-  const { dark, brand } = HOME.tapes;
+  const { dark, brand } = useSiteData().HOME.tapes;
 
   return (
     // Tall enough that the tilted ends never reach the clip edge, even on very wide screens.
@@ -54,9 +54,9 @@ export function TapeMarquee() {
       <p className="sr-only">{[...dark, ...brand].join(", ")}</p>
       <Tape
         words={dark}
-        className="top-1/2 -translate-y-1/2 -mt-6 md:-mt-8 -rotate-[3deg] bg-ink"
+        className="top-1/2 -translate-y-1/2 -mt-6 md:-mt-8 -rotate-[3deg] bg-night"
         textClass="text-white"
-        stars={["text-brand", "text-brand-tint"]}
+        stars={["text-brand", "text-night-tint"]}
       />
       <Tape
         words={brand}

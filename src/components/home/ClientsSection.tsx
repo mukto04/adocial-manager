@@ -13,11 +13,12 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowBadge, Button } from "@/components/ui/button";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
-import { CLIENTS, SERVICES_PAGE, type ClientIconId, type ClientSegment } from "@/data/siteData";
+import type { ClientIconId, ClientSegment } from "@/data/siteData";
+import { Link } from "@/i18n/navigation";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * "Who we work with": heading on top, then a 3-column grid of illustrated
@@ -54,7 +55,7 @@ function ClientCard({ segment, index }: { segment: ClientSegment; index: number 
         ) : (
           <span
             aria-hidden="true"
-            className="flex h-20 w-20 items-center justify-center rounded-[24px] bg-white text-brand-strong shadow-[0_16px_32px_-18px_rgba(39,95,235,0.45)] transition-transform duration-500 group-hover:scale-[1.06]"
+            className="flex h-20 w-20 items-center justify-center rounded-[24px] bg-paper text-brand-ink shadow-[0_16px_32px_-18px_rgba(39,95,235,0.45)] transition-transform duration-500 group-hover:scale-[1.06]"
           >
             <Icon className="h-9 w-9" strokeWidth={1.6} />
           </span>
@@ -62,7 +63,7 @@ function ClientCard({ segment, index }: { segment: ClientSegment; index: number 
       </div>
       <div className="px-3 pt-6 pb-4 md:px-4">
         <h3 className="type-h5 text-ink">
-          <span className="mr-2 tabular-nums text-ink-muted">{String(index + 1).padStart(2, "0")}</span>
+          <span className="me-2 tabular-nums text-ink-muted">{String(index + 1).padStart(2, "0")}</span>
           {segment.title}
         </h3>
         <p className="mt-2 type-body text-ink-secondary">{segment.copy}</p>
@@ -87,8 +88,9 @@ function Cell({ index, children, className }: { index: number; children: React.R
 }
 
 export function ClientsSection() {
+  const { CLIENTS, SERVICES_PAGE } = useSiteData();
   return (
-    <section aria-labelledby="clients-heading" className="relative bg-white py-20 md:py-28">
+    <section aria-labelledby="clients-heading" className="relative bg-paper py-20 md:py-28">
       <CloudEdge from="canvas" to="white" />
       <Container className="relative">
         <div id="clients-heading" className="max-w-[640px]">
@@ -104,7 +106,7 @@ export function ClientsSection() {
           <Cell index={CLIENTS.segments.length} className="h-full lg:col-span-2">
             <div className="grid h-full grid-cols-1 gap-3 rounded-[24px] bg-brand p-3 text-white md:grid-cols-[1.1fr_1fr]">
               {/* Art panel: same white panel as the segment cards; on top on phones. */}
-              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-white md:order-last md:aspect-auto md:min-h-[240px]">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-paper md:order-last md:aspect-auto md:min-h-[240px]">
                 <Image
                   src="/images/menu/contact-chat-v2.webp"
                   alt=""
@@ -119,7 +121,7 @@ export function ClientsSection() {
                 <Button asChild variant="white" badge="start" className="mt-8 focus-visible:ring-white focus-visible:ring-offset-brand">
                   <Link href="/contact">
                     <ArrowBadge className="bg-brand text-white">
-                      <ArrowUpRight className="h-4 w-4" />
+                      <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" />
                     </ArrowBadge>
                     {SERVICES_PAGE.cta}
                   </Link>

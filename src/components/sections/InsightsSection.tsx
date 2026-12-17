@@ -1,14 +1,15 @@
-import { INSIGHTS, INSIGHTS_INTRO } from "@/data/siteData";
+import { useSiteData, type SiteData } from "@/i18n/site-data";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 
 export function InsightsSection() {
+  const { INSIGHTS, INSIGHTS_INTRO } = useSiteData();
   const [measure, creative] = INSIGHTS;
 
   return (
     <section
       id="insights"
-      className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
+      className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
     >
       <div className="mx-auto max-w-[1320px] grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-[406px_1fr_406px] gap-8 2xl:gap-6 items-start">
         <Reveal yOffset={30} className="order-2 2xl:order-1">
@@ -35,7 +36,7 @@ function InsightCard({
   item,
   variant,
 }: {
-  item: (typeof INSIGHTS)[number];
+  item: SiteData["INSIGHTS"][number];
   variant: "chart" | "stack";
 }) {
   const dark = variant === "chart";
@@ -71,7 +72,7 @@ function InsightCard({
             {item.chips.map((chip, i) => (
               <span
                 key={chip}
-                className="w-full max-w-[260px] rounded-[14px] border border-line bg-white px-4 py-3 text-center type-label-medium uppercase tracking-[0.06em] text-ink shadow-[0_16px_30px_-22px_rgba(26,69,184,0.6)]"
+                className="w-full max-w-[260px] rounded-[14px] border border-line bg-paper px-4 py-3 text-center type-label-medium uppercase tracking-[0.06em] text-ink shadow-[0_16px_30px_-22px_rgba(26,69,184,0.6)]"
                 style={{ transform: `translateX(${(i - 1) * 18}px) rotate(${(i - 1) * -2}deg)` }}
               >
                 {chip}
@@ -85,7 +86,7 @@ function InsightCard({
       <div className="relative z-10 flex flex-col items-center p-6 pb-7 text-center">
         <span
           className={`rounded-full px-3 py-1 type-caption font-semibold uppercase tracking-[0.08em] ${
-            dark ? "bg-white text-brand-strong" : "bg-surface-strong text-brand-strong"
+            dark ? "bg-paper text-brand-ink" : "bg-surface-strong text-brand-ink"
           }`}
         >
           {item.label}

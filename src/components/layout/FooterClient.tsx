@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 /** Live studio time (London). Renders a stable placeholder until mounted to avoid hydration drift. */
 export function StudioClock() {
@@ -28,14 +29,15 @@ export function StudioClock() {
 }
 
 export function BackToTop() {
+  const t = useTranslations("ui.FooterClient");
   return (
     <button
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="group inline-flex items-center gap-3 type-body-sm text-ink-secondary transition-colors hover:text-ink"
     >
-      Back to top
-      <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-line-strong transition-colors duration-300 group-hover:border-ink group-hover:bg-ink group-hover:text-white">
+      {t("backToTop")}
+      <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-line-strong transition-colors duration-300 group-hover:border-ink group-hover:bg-night group-hover:text-white">
         <ArrowUp className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true" />
       </span>
     </button>

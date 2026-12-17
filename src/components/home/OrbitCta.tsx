@@ -1,11 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { CalendarDays } from "lucide-react";
 import { ArrowBadge, Button } from "@/components/ui/button";
 import { Container } from "@/components/home/primitives";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
-import { ORBIT_CTA } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * Closing CTA with a slow ring of image tiles (motion measured from the
@@ -45,28 +45,30 @@ function RollingLabel({ text }: { text: string }) {
 
 /** `afterWhite` blends in from a white section above (adds top space + seam). */
 export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
+  const { ORBIT_CTA } = useSiteData();
   const { tiles } = ORBIT_CTA;
   const step = 360 / tiles.length;
+  const mid = Math.floor(tiles.length / 2);
+  const mobileRows = [tiles, [...tiles.slice(mid), ...tiles.slice(0, mid)]];
 
   return (
     <section
       aria-labelledby="orbit-cta-heading"
-      className={`relative w-full bg-canvas pb-20 md:pb-28${afterWhite ? " pt-20 md:pt-28" : ""}`}
+      className={`relative w-full bg-canvas pb-14 md:pb-28${afterWhite ? " pt-14 md:pt-28" : ""}`}
     >
       {afterWhite && <CloudEdge from="white" to="canvas" />}
       <Container>
-        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft px-5 pt-56 pb-40 text-center md:pt-[310px] md:pb-[130px]">
-          {/* Ring: centred, 16px from the top, clipped by the card. The copy sits
-              low enough to stay inside the ring's clear middle (radius 0.4 × ring width). */}
+        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft px-5 pt-12 pb-8 text-center md:pt-[310px] md:pb-[130px]">
+          {/* Desktop ring: centred, 16px from the top, clipped by the card. */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute top-4 left-1/2 -z-10 aspect-square w-[clamp(1000px,calc(100%-80px),1200px)] -translate-x-1/2"
+            className="pointer-events-none absolute top-4 left-1/2 -z-10 hidden aspect-square w-[clamp(1000px,calc(100%-80px),1200px)] -translate-x-1/2 md:block"
           >
             <div className="relative h-full w-full animate-[orbit-spin_82s_linear_infinite] will-change-transform motion-reduce:animate-none">
               {tiles.map((src, i) => (
                 <div
                   key={src + i}
-                  className="absolute top-0 left-[45%] aspect-square w-[10%] overflow-hidden rounded-[25%] bg-white shadow-[0_18px_40px_-24px_rgba(11,22,51,0.45)]"
+                  className="absolute top-0 left-[45%] aspect-square w-[10%] overflow-hidden rounded-[25%] bg-paper shadow-[0_18px_40px_-24px_rgba(11,22,51,0.45)]"
                   style={{ transformOrigin: "50% 500%", transform: `rotate(${i * step}deg)` }}
                 >
                   <Image src={src} alt="" fill sizes="120px" className="object-cover" />
@@ -75,8 +77,8 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
             </div>
           </div>
 
-          {/* Progressive blur over the clipped lower arc. */}
-          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-56">
+          {/* Progressive blur over the clipped lower arc (desktop). */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 hidden h-56 md:block">
             {BLUR_BANDS.map((b) => (
               <div
                 key={b.blur}
@@ -100,10 +102,10 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
           </Reveal>
 
           <Reveal {...softReveal} delay={0.1}>
-            <p className="mx-auto mt-5 max-w-[440px] type-body-medium text-ink-secondary">{ORBIT_CTA.copy}</p>
+            <p className="mx-auto mt-4 max-w-[440px] type-body-medium text-ink-secondary md:mt-5">{ORBIT_CTA.copy}</p>
           </Reveal>
 
-          <Reveal {...softReveal} delay={0.2} className="mt-9 flex flex-col items-center gap-3 sm:flex-row">
+          <Reveal {...softReveal} delay={0.2} className="mt-7 flex flex-col items-center gap-3 sm:flex-row md:mt-9">
             <Button asChild variant="ink" badge="start">
               <Link href={ORBIT_CTA.primary.href}>
                 <ArrowBadge className="text-ink">
@@ -120,6 +122,37 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
               </Link>
             </Button>
           </Reveal>
+
+          {/* Mobile 2-layer opposite infinite marquee below CTA copy */}
+          <div
+            aria-hidden="true"
+            dir="ltr"
+            className="marquee-hover mt-9 -mx-5 flex w-[calc(100%+2.5rem)] flex-col gap-3 overflow-hidden md:hidden"
+            style={{
+              maskImage: "linear-gradient(to right, transparent, #000 10%, #000 90%, transparent)",
+              WebkitMaskImage: "linear-gradient(to right, transparent, #000 10%, #000 90%, transparent)",
+            }}
+          >
+            {mobileRows.map((row, rowIdx) => (
+              <div
+                key={rowIdx}
+                className={`marquee-track${rowIdx === 1 ? " marquee-reverse" : ""}`}
+              >
+                {[0, 1].map((copy) => (
+                  <div key={copy} className="flex shrink-0 items-center gap-3 pe-3">
+                    {row.map((src, i) => (
+                      <div
+                        key={`${rowIdx}-${copy}-${i}`}
+                        className="relative h-[74px] w-[74px] shrink-0 overflow-hidden rounded-[22%] bg-paper shadow-[0_14px_28px_-18px_rgba(11,22,51,0.45)] dark:ring-1 dark:ring-white/10"
+                      >
+                        <Image src={src} alt="" fill sizes="74px" className="object-cover" />
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </Container>
     </section>

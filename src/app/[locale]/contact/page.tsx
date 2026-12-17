@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Check, CheckCircle2, Clock3, Globe2, Mail, MessageCircle, type LucideIcon } from "lucide-react";
 import toast from "react-hot-toast";
+import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -16,7 +17,7 @@ import {
 } from "@/components/ui/select";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { Container, SplitHeading } from "@/components/home/primitives";
-import { CONTACT, CONTACT_PAGE } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 const INITIAL = {
   name: "",
@@ -34,19 +35,21 @@ const REACH_ICONS: Record<string, LucideIcon> = {
 
 /** Boxed field on the white form card: soft fill, brand focus ring. */
 const FIELD =
-  "mt-2 h-12 w-full rounded-[12px] border border-line bg-canvas px-4 type-body text-ink placeholder:text-ink-muted transition-colors duration-200 hover:border-line-strong focus:border-brand focus:bg-white focus:outline-none focus:ring-4 focus:ring-brand/15";
+  "mt-2 h-12 w-full rounded-[12px] border border-line bg-canvas px-4 type-body text-ink placeholder:text-ink-muted transition-colors duration-200 hover:border-line-strong focus:border-brand focus:bg-paper focus:outline-none focus:ring-4 focus:ring-brand/15";
 
 /** Visible field label (never placeholder-only). */
 function FieldLabel({ htmlFor, children, required }: { htmlFor: string; children: React.ReactNode; required?: boolean }) {
   return (
     <label htmlFor={htmlFor} className="type-label-medium text-ink">
       {children}
-      {required && <span className="text-brand-strong"> *</span>}
+      {required && <span className="text-brand-ink"> *</span>}
     </label>
   );
 }
 
 export default function ContactPage() {
+  const t = useTranslations("ui.ContactPage");
+  const { CONTACT, CONTACT_PAGE } = useSiteData();
   const [form, setForm] = useState(INITIAL);
   const [interests, setInterests] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
@@ -67,11 +70,11 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.name.trim() || !form.email.trim()) {
-      toast.error("Please provide your name and work email.");
+      toast.error(t("errorMissing"));
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
-      toast.error("Please enter a valid email address.");
+      toast.error(t("errorInvalidEmail"));
       return;
     }
     setLoading(true);
@@ -81,7 +84,7 @@ export default function ContactPage() {
       setSubmittedAs({ name: form.name, email: form.email });
       setForm(INITIAL);
       setInterests([]);
-      toast.success("Strategy request received! We'll reply within 24 hours.");
+      toast.success(t("successToast"));
     }, 700);
   };
 
@@ -110,43 +113,43 @@ export default function ContactPage() {
                   const body = (
                     <>
                       <div className="flex items-start gap-4">
-                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint-soft text-brand-strong transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint-soft text-brand-ink transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
                         <div className="min-w-0 flex-1">
-                          <h2 className="pr-10 type-body-medium text-ink">{r.title}</h2>
+                          <h2 className="pe-10 type-body-medium text-ink">{r.title}</h2>
                           <p className="mt-0.5 type-label text-ink-secondary">{r.note}</p>
                         </div>
                       </div>
 
                       {/* Corner notch: a canvas-coloured cut-out in the top-right corner, with two small
                           inverse-radius pieces so the card's edges curve into it, holding a round badge. */}
-                      <span aria-hidden="true" className="pointer-events-none absolute top-0 right-0 h-[60px] w-[60px] rounded-bl-[20px] bg-canvas" />
+                      <span aria-hidden="true" className="pointer-events-none absolute top-0 end-0 h-[60px] w-[60px] rounded-es-[20px] bg-canvas" />
                       <span
                         aria-hidden="true"
-                        className="pointer-events-none absolute top-0 right-[60px] h-5 w-5 bg-[radial-gradient(circle_at_0_100%,transparent_19.5px,var(--bg-canvas)_20px)]"
+                        className="pointer-events-none absolute top-0 end-[60px] h-5 w-5 rtl:-scale-x-100 bg-[radial-gradient(circle_at_0_100%,transparent_19.5px,var(--bg-canvas)_20px)]"
                       />
                       <span
                         aria-hidden="true"
-                        className="pointer-events-none absolute top-[60px] right-0 h-5 w-5 bg-[radial-gradient(circle_at_0_100%,transparent_19.5px,var(--bg-canvas)_20px)]"
+                        className="pointer-events-none absolute top-[60px] end-0 h-5 w-5 rtl:-scale-x-100 bg-[radial-gradient(circle_at_0_100%,transparent_19.5px,var(--bg-canvas)_20px)]"
                       />
                       <span
                         aria-hidden="true"
                         className={cn(
-                          "absolute top-1 right-1 flex h-[52px] w-[52px] items-center justify-center rounded-full bg-white text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] transition-colors duration-300",
+                          "absolute top-1 end-1 flex h-[52px] w-[52px] items-center justify-center rounded-full bg-paper text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] transition-colors duration-300",
                           link && "group-hover:bg-brand group-hover:text-white",
                         )}
                       >
                         {link ? (
                           <ArrowUpRight
-                            className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none"
+                            className="h-5 w-5 rtl:-scale-x-100 transition-transform duration-300 group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none"
                           />
                         ) : (
                           <Clock3 className="h-5 w-5" />
                         )}
                       </span>
                       {link ? (
-                        <p className="mt-4 border-t border-line pt-4 type-label-medium text-ink transition-colors group-hover:text-brand-strong">
+                        <p className="mt-4 border-t border-line pt-4 type-label-medium text-ink transition-colors group-hover:text-brand-ink">
                           {link.label}
                         </p>
                       ) : (
@@ -161,7 +164,7 @@ export default function ContactPage() {
                     </>
                   );
 
-                  const card = "group relative block rounded-[20px] bg-white p-5 md:p-6";
+                  const card = "group relative block rounded-[20px] bg-paper p-5 md:p-6";
                   return link ? (
                     <a
                       key={r.id}
@@ -183,28 +186,30 @@ export default function ContactPage() {
               <Reveal
                 {...softReveal}
                 delay={0.1}
-                className="order-1 rounded-[28px] border border-line bg-white p-6 sm:p-10 lg:order-2 lg:p-12"
+                className="order-1 rounded-[28px] border border-line bg-paper p-6 sm:p-10 lg:order-2 lg:p-12"
               >
                 {submittedAs ? (
                   <div className="flex min-h-[420px] flex-col items-start justify-center" role="status">
-                    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-brand-tint-soft text-brand-strong">
+                    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-brand-tint-soft text-brand-ink">
                       <CheckCircle2 className="h-7 w-7" aria-hidden="true" />
                     </span>
                     <h2 className="mt-6 type-h3-compact text-ink">{CONTACT_PAGE.successTitle}</h2>
                     <p className="mt-3 max-w-[480px] type-body text-ink-secondary">
-                      Thank you, <strong className="text-ink">{submittedAs.name}</strong>. A senior media
-                      buyer from Adocial will review your business economics and contact you at{" "}
-                      <strong className="text-ink">{submittedAs.email}</strong> within 24 hours.
+                      {t.rich("successBody", {
+                        name: submittedAs.name,
+                        email: submittedAs.email,
+                        strong: (chunks) => <strong className="text-ink">{chunks}</strong>,
+                      })}
                     </p>
                     <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                       <Button asChild variant="pill" badge="start">
                         <a href={CONTACT.whatsappLink} target="_blank" rel="noopener noreferrer">
                           <ArrowBadge />
-                          <span>Chat on WhatsApp</span>
+                          <span>{t("chatWhatsApp")}</span>
                         </a>
                       </Button>
                       <Button type="button" variant="secondary" onClick={() => setSubmittedAs(null)}>
-                        Send another request
+                        {t("sendAnother")}
                       </Button>
                     </div>
                   </div>
@@ -215,17 +220,17 @@ export default function ContactPage() {
 
                     <form onSubmit={handleSubmit} noValidate className="mt-8 space-y-6 border-t border-line pt-8">
                       <div>
-                        <FieldLabel htmlFor="c-name" required>Your name</FieldLabel>
-                        <input id="c-name" className={FIELD} required autoComplete="name" placeholder="Jane Smith" value={form.name} onChange={(e) => set("name")(e.target.value)} />
+                        <FieldLabel htmlFor="c-name" required>{t("nameLabel")}</FieldLabel>
+                        <input id="c-name" className={FIELD} required autoComplete="name" placeholder={t("namePlaceholder")} value={form.name} onChange={(e) => set("name")(e.target.value)} />
                       </div>
                       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                         <div>
-                          <FieldLabel htmlFor="c-email" required>Work email</FieldLabel>
-                          <input id="c-email" className={FIELD} type="email" required autoComplete="email" placeholder="you@company.com" value={form.email} onChange={(e) => set("email")(e.target.value)} />
+                          <FieldLabel htmlFor="c-email" required>{t("emailLabel")}</FieldLabel>
+                          <input id="c-email" className={FIELD} type="email" required autoComplete="email" placeholder={t("emailPlaceholder")} value={form.email} onChange={(e) => set("email")(e.target.value)} />
                         </div>
                         <div>
-                          <FieldLabel htmlFor="c-site">Website</FieldLabel>
-                          <input id="c-site" className={FIELD} type="url" inputMode="url" autoComplete="url" placeholder="yourbrand.com" value={form.website} onChange={(e) => set("website")(e.target.value)} />
+                          <FieldLabel htmlFor="c-site">{t("websiteLabel")}</FieldLabel>
+                          <input id="c-site" className={FIELD} type="url" inputMode="url" autoComplete="url" placeholder={t("websitePlaceholder")} value={form.website} onChange={(e) => set("website")(e.target.value)} />
                         </div>
                       </div>
 
@@ -240,8 +245,8 @@ export default function ContactPage() {
                                 className={cn(
                                   "inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border px-4 py-2 type-label-medium transition-colors duration-200 has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/20",
                                   on
-                                    ? "border-brand bg-brand-tint-soft text-brand-strong"
-                                    : "border-line bg-white text-ink hover:border-line-strong"
+                                    ? "border-brand bg-brand-tint-soft text-brand-ink"
+                                    : "border-line bg-paper text-ink hover:border-line-strong"
                                 )}
                               >
                                 <input type="checkbox" className="sr-only" checked={on} onChange={() => toggle(c.value)} />
@@ -262,11 +267,11 @@ export default function ContactPage() {
                       </fieldset>
 
                       <div>
-                        <FieldLabel htmlFor="c-budget">Monthly ad budget</FieldLabel>
+                        <FieldLabel htmlFor="c-budget">{t("budgetLabel")}</FieldLabel>
                         <Select value={form.spend} onValueChange={set("spend")}>
                           <SelectTrigger
                             id="c-budget"
-                            className="mt-2 h-12 rounded-[12px] border border-line bg-canvas px-4 type-body text-ink shadow-none hover:border-line-strong focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/15 [&>svg]:text-ink-muted"
+                            className="mt-2 h-12 rounded-[12px] border border-line bg-canvas px-4 type-body text-ink shadow-none hover:border-line-strong focus:border-brand focus:bg-paper focus:ring-4 focus:ring-brand/15 [&>svg]:text-ink-muted"
                           >
                             <SelectValue />
                           </SelectTrigger>
@@ -279,12 +284,12 @@ export default function ContactPage() {
                       </div>
 
                       <div>
-                        <FieldLabel htmlFor="c-msg">Your goals</FieldLabel>
+                        <FieldLabel htmlFor="c-msg">{t("goalsLabel")}</FieldLabel>
                         <textarea
                           id="c-msg"
                           rows={4}
                           className={cn(FIELD, "h-auto resize-none py-3")}
-                          placeholder="Tell us a little about your goals…"
+                          placeholder={t("goalsPlaceholder")}
                           value={form.message}
                           onChange={(e) => set("message")(e.target.value)}
                         />
@@ -292,11 +297,11 @@ export default function ContactPage() {
 
                       <div className="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center sm:justify-between">
                         <p className="type-label text-ink-secondary">
-                          <span className="text-brand-strong">*</span> Required
+                          <span className="text-brand-ink">*</span> {t("required")}
                         </p>
                         <Button type="submit" variant="pill" badge="start" disabled={loading}>
                           <ArrowBadge />
-                          <span>{loading ? "Sending…" : CONTACT_PAGE.submit}</span>
+                          <span>{loading ? t("sending") : CONTACT_PAGE.submit}</span>
                         </Button>
                       </div>
                     </form>

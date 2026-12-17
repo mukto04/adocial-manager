@@ -1,0 +1,95 @@
+{
+  "SiteHeader": {
+    "siteNavigation": "Site navigation",
+    "primaryNavigation": "Primary navigation",
+    "home": "Adocial home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "letsTalk": "Let’s talk"
+  },
+  "ThemeToggle": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "ariaLabel": "Theme: {name}. Switch to {next}",
+    "title": "Theme: {name}"
+  },
+  "FooterClient": {
+    "backToTop": "Back to top"
+  },
+  "TearFooter": {
+    "eyebrow": "meta & google ads",
+    "email": "Email",
+    "newsletterLabel": "Free ad account audit. Leave your email.",
+    "newsletterPlaceholder": "you@company.com",
+    "newsletterSent": "opening the form…",
+    "mark": "From $300/mo · No lock-in",
+    "aside": "Serving US · UK · AU",
+    "auditCta": "audit.",
+    "talkCta": "talk.",
+    "chat": "whatsapp",
+    "privacy": "privacy",
+    "terms": "terms",
+    "copyright": "© {year} Adocial",
+    "bookCall": "Book a call"
+  },
+  "PushpinTearFooter": {
+    "backToTop": "Back to top",
+    "home": "{name}, home",
+    "copyAddress": "Copy {email}",
+    "copyEmail": "Copy email",
+    "emailCopied": "email copied",
+    "onTheList": "you're on the list",
+    "subscribe": "Subscribe",
+    "localTime": "Local time · {zone}",
+    "repin": "Re-pin: tear a new edge",
+    "pullPin": "Pull the pin"
+  },
+  "RouteGlobe": {
+    "ariaLabel": "A globe with {count} routes from {hub}",
+    "noteFrom": "{note} from {hub}",
+    "route": "{hub} to {place}"
+  },
+  "ContactPage": {
+    "errorMissing": "Please provide your name and work email.",
+    "errorInvalidEmail": "Please enter a valid email address.",
+    "successToast": "Strategy request received! We'll reply within 24 hours.",
+    "successBody": "Thank you, <strong>{name}</strong>. A senior media buyer from Adocial will review your business economics and contact you at <strong>{email}</strong> within 24 hours.",
+    "chatWhatsApp": "Chat on WhatsApp",
+    "sendAnother": "Send another request",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Jane Smith",
+    "emailLabel": "Work email",
+    "emailPlaceholder": "you@company.com",
+    "websiteLabel": "Website",
+    "websitePlaceholder": "yourbrand.com",
+    "budgetLabel": "Monthly ad budget",
+    "goalsLabel": "Your goals",
+    "goalsPlaceholder": "Tell us a little about your goals…",
+    "required": "Required",
+    "sending": "Sending…"
+  },
+  "LegalPage": {
+    "eyebrow": "Information",
+    "heading": "Legal & Privacy",
+    "copy": "How {legalName} handles your data, your ad accounts, and our working agreement.",
+    "sections": {
+      "privacy": {
+        "title": "1. Privacy",
+        "body": "Adocial collects only the business contact details you choose to send through our strategy request and contact forms. We never sell, rent, or share client contact records or advertising performance data with third parties."
+      },
+      "ownership": {
+        "title": "2. Account Ownership & Data Security",
+        "body": "You retain full root access to your ad accounts, pixels, and creative assets at all times. Access is granted through official platform partner permissions — zero passwords shared."
+      },
+      "terms": {
+        "title": "3. Terms of Engagement",
+        "body": "No 12-month handcuffs. We operate on rolling 30-day agreements with transparent deliverables and earn your trust each month."
+      },
+      "contact": {
+        "title": "4. Contact",
+        "body": "For privacy questions, data deletion requests, or partnership terms, email {email}."
+      }
+    }
+  }
+}

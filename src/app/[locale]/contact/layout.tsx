@@ -1,11 +1,20 @@
 import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/i18n/metadata";
 
-export const metadata: Metadata = {
-  title: "Book a Free Strategy Call",
-  description:
-    "Tell us about your business and goals. Free 15-minute strategy review for Meta Ads, Google Ads, and conversion tracking.",
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return pageMetadata(locale, "contact", "/contact");
+}
 
-export default function ContactLayout({ children }: { children: React.ReactNode }) {
+export default async function ContactLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return children;
 }

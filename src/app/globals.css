@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Dark mode is class-driven (html.dark), set before paint by the inline script in layout.tsx. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   /* ==========================================================================
      Adocial Light Theme — brand blue sampled from logo (#275FEB)
@@ -32,6 +35,18 @@
 
   --line: #e3e6eb;
   --line-strong: #cdd2da;
+
+  /* Theme-aware helpers (see .dark below)
+       paper       card / pill surface that used to be hardcoded white
+       night       always-dark band, dark button and scrim (stays dark in both themes)
+       night-tint  light blue text that sits on a night band
+       brand-ink   blue for accent TEXT; fills keep --brand / --brand-strong so white text on them stays readable */
+  --paper: #ffffff;
+  --night: #0b1633;
+  --night-tint: #dbe5fd;
+  --brand-ink: #1a45b8;
+  --brand-ink-large: #275feb;
+  color-scheme: light;
 
   /* shadcn/ui semantic mapping */
   --background: #ffffff;
@@ -106,6 +121,52 @@
   --tracking-normal: 0em;
 }
 
+/* ==========================================================================
+   Adocial Dark Theme — deep slate surfaces, same blue fills, lifted blue text
+   WCAG (page #0A0F1C):
+     ink            #E8EDF7 16.6:1 · ink-secondary #B4BDD0 10.4:1 · ink-muted #8E98AD 6.6:1
+     brand-ink      #8FB0FF  8.9:1 on page · 7.8:1 on paper #131D33
+     brand-ink-large #6F97FF 6.6:1 on page
+     #FFF on brand #275FEB 5.35 · #FFF on brand-strong #1A45B8 8.12 (fills unchanged)
+   ========================================================================== */
+.dark {
+  color-scheme: dark;
+  --bg-page: #0a0f1c;
+  --bg-surface: #10182b;
+  --bg-surface-strong: #18223a;
+  --bg-canvas: #0e1527;
+
+  --ink-primary: #e8edf7;
+  --ink-secondary: #b4bdd0;
+  --ink-muted: #8e98ad;
+  --brand-tint-soft: #111d3b;
+
+  --brand-tint: #1a2b57;
+  --line: #222d45;
+  --line-strong: #33405c;
+
+  --paper: #131d33;
+  --night: #16224a;
+  --brand-ink: #8fb0ff;
+  --brand-ink-large: #6f97ff;
+
+  --background: #0a0f1c;
+  --foreground: #e8edf7;
+  --card: #131d33;
+  --card-foreground: #e8edf7;
+  --popover: #131d33;
+  --popover-foreground: #e8edf7;
+  --secondary: #131d33;
+  --secondary-foreground: #e8edf7;
+  --muted: #10182b;
+  --muted-foreground: #b4bdd0;
+  --accent: #1a2b57;
+  --accent-foreground: #8fb0ff;
+  --border: #222d45;
+  --input: #131d33;
+  --ring: #6f97ff;
+}
+
 @theme inline {
   --breakpoint-2xl: 90rem;
   --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -170,6 +231,10 @@
   --color-brand-tint: var(--brand-tint);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
+  --color-paper: var(--paper);
+  --color-night: var(--night);
+  --color-night-tint: var(--night-tint);
+  --color-brand-ink: var(--brand-ink);
 }
 
 /* ============================================================================
@@ -520,6 +585,18 @@ html {
   text-size-adjust: 100%;
 }
 
+html:lang(ar) {
+  --font-sans: var(--font-arabic), var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display-family: var(--font-arabic), var(--font-host-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-arabic), var(--font-host-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html:lang(fa) {
+  --font-sans: var(--font-persian), var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display-family: var(--font-persian), var(--font-host-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-persian), var(--font-host-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
 body {
   background-color: var(--bg-page);
   color: var(--ink-primary);
@@ -531,7 +608,7 @@ body {
 
 /* Brand accent for large headings (>=24px; #275FEB is 5.35:1 on white, AAA-large) */
 .text-accent-large {
-  color: var(--brand);
+  color: var(--brand-ink-large);
 }
 
 ::selection {
@@ -747,7 +824,13 @@ html.lenis body {
 /* Card surfaces. Flat on purpose: the site uses no gradient backgrounds
    outside the hero. Kept as classes so every card shares one definition. */
 .surface-glow {
-  background: #fff;
+  background: var(--paper);
+}
+/* Wells that hold white-background illustrations (blended with multiply).
+   On dark they turn into a soft light card so the art stays legible. */
+.dark .art-well {
+  background-color: #dfe5f0;
+  background-image: none;
 }
 .surface-brand-soft {
   background: var(--brand-tint);
@@ -761,19 +844,23 @@ html.lenis body {
   opacity: 0.35;
 }
 
-/* ROI calculator range input: filled track is set inline; this styles the rail and thumb. */
+/* ROI calculator range input: filled track is driven by --pct; this styles the rail and thumb. */
 .roi-range {
   appearance: none;
   height: 6px;
   border-radius: 999px;
   cursor: pointer;
+  background-image: linear-gradient(to right, var(--brand) var(--pct, 0%), var(--line) var(--pct, 0%));
+}
+[dir="rtl"] .roi-range {
+  background-image: linear-gradient(to left, var(--brand) var(--pct, 0%), var(--line) var(--pct, 0%));
 }
 .roi-range::-webkit-slider-thumb {
   appearance: none;
   width: 22px;
   height: 22px;
   border-radius: 999px;
-  background: #fff;
+  background: var(--paper);
   border: 2px solid var(--brand);
   box-shadow: 0 4px 12px -4px rgba(26, 69, 184, 0.5);
 }
@@ -781,7 +868,7 @@ html.lenis body {
   width: 22px;
   height: 22px;
   border-radius: 999px;
-  background: #fff;
+  background: var(--paper);
   border: 2px solid var(--brand);
   box-shadow: 0 4px 12px -4px rgba(26, 69, 184, 0.5);
 }
@@ -835,8 +922,13 @@ html.lenis body {
   width: 0.7em;
   height: 0.7em;
 }
-/* Top bar edges line up with the link columns (14% on desktop). */
-@container (min-width: 621px) {
+/* Top bar edges line up with the link columns (8% under 1440px, 14% at 1440px+). */
+@container (min-width: 621px) and (max-width: 1439px) {
+  .adocial-tear .tpf-top {
+    padding: 0 8%;
+  }
+}
+@container (min-width: 1440px) {
   .adocial-tear .tpf-top {
     padding: 0 14%;
   }
@@ -944,3 +1036,22 @@ html.lenis body {
   caret-color: var(--brand);
   transition: background-color 9999s;
 }
+
+/* Locale switcher pill inside PushpinTearFooter: unlayered so it overrides `:where(.tpf) button`. */
+.adocial-tear .adocial-tear-lang {
+  font-size: var(--font-body, 1rem);
+  font-weight: var(--font-medium, 500);
+  line-height: 1.25;
+  padding: 0.45rem 0.95rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, currentColor 12%, transparent);
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.adocial-tear .adocial-tear-lang:hover,
+.adocial-tear .adocial-tear-lang[data-state="open"] {
+  border-color: color-mix(in srgb, currentColor 48%, transparent);
+  background: color-mix(in srgb, currentColor 13%, transparent);
+}
+

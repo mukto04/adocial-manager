@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — 让广告投入转化为更聪明的增长",
+      "titleTemplate": "%s | Adocial — 效果广告代理商",
+      "description": "Adocial 通过策略性的 Meta 和 Google 广告，帮助美国、英国、加拿大、澳大利亚及国际市场中志向远大的企业获取优质线索、扩大营收。",
+      "ogDescription": "为美国、英国、加拿大和澳大利亚志向远大的企业提供策略驱动、以效果为导向的广告服务。"
+    },
+    "home": {
+      "title": "Adocial — 让广告投入转化为更聪明的增长",
+      "description": "Adocial 通过策略性的 Meta 和 Google 广告，帮助美国、英国、加拿大、澳大利亚及国际市场中志向远大的企业获取优质线索、扩大营收。"
+    },
+    "services": {
+      "title": "服务",
+      "description": "为志向远大的企业提供 Meta Ads 代运营、Google Ads 代运营，以及服务端追踪与 CAPI。"
+    },
+    "approach": {
+      "title": "我们的方法",
+      "description": "先定策略再花钱、7 天创意冲刺、服务端追踪、每周透明报告：这就是 Adocial 做付费获客的方式。"
+    },
+    "results": {
+      "title": "案例成果",
+      "description": "由 Adocial 管理的 Meta 与 Google Ads 账户案例，附前后数据对比。"
+    },
+    "pricing": {
+      "title": "价格",
+      "description": "每月 $300 固定代运营费，或广告支出的 10–15%，零加价，30 天滚动合约。测算你的 ROI，并查看常见问题。"
+    },
+    "contact": {
+      "title": "预约免费策略咨询",
+      "description": "告诉我们你的业务和目标。免费 15 分钟策略评估，涵盖 Meta Ads、Google Ads 和转化追踪。"
+    },
+    "legal": {
+      "title": "法律与隐私",
+      "description": "Adocial 的隐私政策、账户所有权与合作条款。"
+    },
+    "notFound": {
+      "title": "页面未找到",
+      "description": "你访问的页面不存在或已被移动。"
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "语言"
+    },
+    "ApproachSection": {
+      "cta": "预约免费策略咨询"
+    },
+    "CaseStudies": {
+      "caseLabel": "案例 {num} · {client}",
+      "readCase": "阅读案例",
+      "caseVisual": "案例配图",
+      "caseOfTotal": "第 {index} 个案例，共 {total} 个",
+      "clientResults": "客户成果",
+      "caseStudies": "客户案例",
+      "caseCounter": "案例 {current} / {total}",
+      "fromBefore": "原为 {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "服务端追踪",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "创意测试",
+      "youtubeAds": "YouTube 广告",
+      "audienceTargeting": "受众定向",
+      "instagramAds": "Instagram 广告",
+      "clearReporting": "清晰的报告"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "请填写姓名和邮箱。",
+      "errorInvalidEmail": "请输入有效的邮箱地址。",
+      "success": "消息已收到！我们会在 24 小时内回复。",
+      "whatsappChat": "WhatsApp 聊天",
+      "fullFormLink": "想填写完整的策略表单？→",
+      "name": "姓名*",
+      "email": "邮箱*",
+      "message": "留言",
+      "termsLink": "条款与隐私政策",
+      "sending": "发送中…",
+      "consent": "提交即表示你同意我们的<link>条款与隐私政策</link>。"
+    },
+    "EngageTabs": {
+      "servicesLabel": "服务"
+    },
+    "EngineDashboard": {
+      "caption": "当前广告系列结构",
+      "campaign": "广告系列",
+      "spend": "花费"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "还有疑问？"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "支持的平台",
+      "howWeWork": "我们的工作方式"
+    },
+    "IntroHero": {
+      "introduction": "简介"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · 近 7 天",
+      "pauseVideo": "暂停视频",
+      "playVideo": "播放视频"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "你好 Adocial，我想要一份每月广告支出 {spend}、ROAS 目标 {roas}x 的方案。",
+      "monthlyAdSpend": "每月广告支出",
+      "perMonth": "{amount} / 月",
+      "targetRoas": "目标 ROAS",
+      "monthlyManagementFee": "每月代运营费",
+      "typicalAgency": "普通代理商（支出的 {rate}%）",
+      "adocialFlatFee": "Adocial 固定费用",
+      "feeSummary": "按此预算，15% 的代理费为 <strong>{agencyFee}/月</strong>。Adocial 固定收费 <strong>{flatFee}/月</strong>，每月可省下约 <brand>{saving}</brand>，再投入到效果好的广告中。",
+      "projectedMonthlyReturns": "预计月度回报",
+      "estimatedGrossSales": "预计总销售额",
+      "marginLift": "扣除广告支出后的利润提升",
+      "returnPerDollar": "每投入 $1 的回报",
+      "feeSavedVsAgency": "对比 15% 代理费节省",
+      "feeSavedPerYear": "每年节省费用"
+    },
+    "ServicesStack": {
+      "readMore": "了解更多"
+    },
+    "VideoButton": {
+      "closeVideo": "关闭视频"
+    },
+    "WhySection": {
+      "typicalAgencies": "普通代理商",
+      "typicalAgenciesSr": "普通代理商："
+    },
+    "SiteHeader": {
+      "siteNavigation": "网站导航",
+      "primaryNavigation": "主导航",
+      "home": "Adocial 首页",
+      "openMenu": "打开菜单",
+      "closeMenu": "关闭菜单",
+      "letsTalk": "聊一聊"
+    },
+    "ThemeToggle": {
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统",
+      "ariaLabel": "主题：{name}。切换到{next}",
+      "title": "主题：{name}"
+    },
+    "FooterClient": {
+      "backToTop": "返回顶部"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "邮箱",
+      "newsletterLabel": "免费广告账户诊断，留下你的邮箱。",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "正在打开表单…",
+      "mark": "$300/月起 · 无绑定",
+      "aside": "服务美国 · 英国 · 澳洲",
+      "auditCta": "诊断。",
+      "talkCta": "聊聊。",
+      "chat": "whatsapp",
+      "privacy": "隐私",
+      "terms": "条款",
+      "copyright": "© {year} Adocial",
+      "bookCall": "预约通话"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "返回顶部",
+      "home": "{name}，首页",
+      "copyAddress": "复制 {email}",
+      "copyEmail": "复制邮箱",
+      "emailCopied": "邮箱已复制",
+      "onTheList": "你已订阅成功",
+      "subscribe": "订阅",
+      "localTime": "当地时间 · {zone}",
+      "repin": "重新钉上：撕出新边",
+      "pullPin": "拔掉图钉"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "从 {hub} 出发、共 {count} 条航线的地球",
+      "noteFrom": "{hub} 的{note}",
+      "route": "{hub} 至 {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "请填写姓名和工作邮箱。",
+      "errorInvalidEmail": "请输入有效的邮箱地址。",
+      "successToast": "策略咨询申请已收到！我们会在 24 小时内回复。",
+      "successBody": "谢谢你，<strong>{name}</strong>。Adocial 的资深投放专家将评估你的业务经济模型，并在 24 小时内通过 <strong>{email}</strong> 与你联系。",
+      "chatWhatsApp": "在 WhatsApp 上聊",
+      "sendAnother": "再提交一份申请",
+      "nameLabel": "你的姓名",
+      "namePlaceholder": "Jane Smith",
+      "emailLabel": "工作邮箱",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "网站",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "每月广告预算",
+      "goalsLabel": "你的目标",
+      "goalsPlaceholder": "简单介绍一下你的目标…",
+      "required": "必填",
+      "sending": "发送中…"
+    },
+    "LegalPage": {
+      "eyebrow": "信息",
+      "heading": "法律与隐私",
+      "copy": "{legalName} 如何处理你的数据、广告账户以及我们的合作协议。",
+      "sections": {
+        "privacy": {
+          "title": "1. 隐私",
+          "body": "Adocial 仅收集你通过策略申请表和联系表单主动提交的商务联系信息。我们绝不会向第三方出售、出租或分享客户联系记录或广告效果数据。"
+        },
+        "ownership": {
+          "title": "2. 账户所有权与数据安全",
+          "body": "你始终保留对广告账户、像素和创意素材的完整管理权限。访问权限通过平台官方合作伙伴授权开通——无需共享任何密码。"
+        },
+        "terms": {
+          "title": "3. 合作条款",
+          "body": "没有 12 个月的捆绑。我们采用 30 天滚动协议，交付透明，每个月都用实力赢得你的信任。"
+        },
+        "contact": {
+          "title": "4. 联系方式",
+          "body": "如有隐私问题、数据删除请求或合作条款咨询，请发送邮件至 {email}。"
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "不包含："
+    },
+    "HeroSection": {
+      "principlesLabel": "我们的工作原则"
+    },
+    "NotFoundView": {
+      "eyebrow": "错误",
+      "heading": "页面未找到",
+      "copy": "你访问的页面不存在或已被移动。",
+      "backHome": "返回首页"
+    },
+    "ServicesSection": {
+      "bookCall": "预约免费策略咨询"
+    },
+    "StatementReveal": {
+      "label": "我们做什么",
+      "accentWords": "对的人群 优质线索 更清晰的决策"
+    },
+    "StepsSection": {
+      "eyebrow": "实时执行流程",
+      "heading": "从诊断到放量。",
+      "deliverable": "交付成果"
+    },
+    "StrategySection": {
+      "visualLabel": "Adocial 增长系统：受众、广告系列、衡量与优化",
+      "growthSystem": "增长<br></br>系统"
+    },
+    "ServiceRows": {
+      "label": "服务"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "追踪与优化"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "上一个支柱",
+      "next": "下一个支柱",
+      "listLabel": "我们如何与你合作",
+      "show": "显示{title}",
+      "learnMore": "了解更多"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "流程步骤",
+      "previous": "上一步",
+      "next": "下一步",
+      "deliverable": "交付成果",
+      "outcome": "成果"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "搜索广告与 Performance Max",
+        "tag": "高意向"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ 与放量",
+        "tag": "规模与放量"
+      },
+      {
+        "name": "Instagram 广告",
+        "spec": "Reels 与视觉创意",
+        "tag": "品牌加速"
+      },
+      {
+        "name": "YouTube 广告",
+        "spec": "视频行动广告系列",
+        "tag": "高 LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "DTC 电商",
+        "lift": "营收 +1,180%",
+        "title": "借助 Advantage+ 与 CAPI 突破每月 $50k 的瓶颈",
+        "client": "Nordic Home & Decor",
+        "challenge": "iOS 更新后信号丢失 40%，加上广告疲劳，ROAS 卡在 1.9x。",
+        "solution": "在 Cloudflare 上重建服务端 CAPI，开展 7 天 UGC 开头冲刺，放大 Advantage+ 预算。",
+        "metrics": [
+          {
+            "label": "月花费"
+          },
+          {
+            "label": "综合 ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "月销售额"
+          }
+        ],
+        "quote": "Adocial 让我们的 ROAS 从 1.9x 提升到 4.4x，同时月花费扩大了 5 倍，全部在我们自己的 Meta Business Portfolio 中完成。",
+        "author": "Marcus Vance",
+        "role": "创始人兼 CEO，Nordic Home"
+      },
+      {
+        "sector": "DTC 服饰",
+        "lift": "盈利性支出 +417%",
+        "title": "借助 9:16 Reels UGC 测试，综合净利润翻三倍",
+        "client": "Aura Apparel Co.",
+        "challenge": "通用的目录静态广告 CPC 高、转化低。",
+        "solution": "将全部创意预算转向 9:16 创作者 UGC 开头冲刺，并做 CAPI 事件去重。",
+        "metrics": [
+          {
+            "label": "月花费"
+          },
+          {
+            "label": "综合 ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "首单 AOV"
+          }
+        ],
+        "quote": "我们的 ROAS 从不稳定的 1.8x 提升到稳如磐石的 4.1x，财务状况一目了然。",
+        "author": "Elena Gomez",
+        "role": "CMO，Aura Apparel"
+      },
+      {
+        "sector": "B2B SaaS",
+        "lift": "获客成本 −64%",
+        "title": "通过高意向搜索精细化，合格 CPA 降低 64%",
+        "client": "TalentFlow Enterprise",
+        "challenge": "广泛匹配查询导致每个预约演示成本超过 $140，爽约率高达 60%。",
+        "solution": "堵住广泛匹配的浪费，搭建否定关键词体系，让智能出价对齐预约演示，并同步 HubSpot。",
+        "metrics": [
+          {
+            "label": "单个演示成本"
+          },
+          {
+            "label": "线索到场率"
+          },
+          {
+            "label": "销售管道价值",
+            "before": "$80k/月",
+            "after": "$260k/月"
+          }
+        ],
+        "quote": "合格 CPA 从 $142 降到 $49，彻底改变了我们的单位经济模型。销售日程已经连续 5 个月排满。",
+        "author": "Sarah Jenkins",
+        "role": "市场副总裁，TalentFlow"
+      },
+      {
+        "sector": "B2B 金融科技",
+        "lift": "管道 ARR +518%",
+        "title": "Google 搜索带来的预约销售电话从每月 18 个增至 94 个",
+        "client": "LedgerPulse Global",
+        "challenge": "预算浪费在信息类查询上，没有带来任何演示需求。",
+        "solution": "严格的完全匹配分层、否定意图排除，以及 CRM 线下营收事件回传。",
+        "metrics": [
+          {
+            "label": "预约演示数",
+            "before": "18/月",
+            "after": "94/月"
+          },
+          {
+            "label": "合格 CPA"
+          },
+          {
+            "label": "管道 ARR",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Adocial 搭建的 Google Ads 架构把我们的垃圾线索降到零，销售管道里全是高意向买家。",
+        "author": "Liam O'Connor",
+        "role": "增长负责人，LedgerPulse"
+      },
+      {
+        "sector": "健康与运动表现",
+        "lift": "ROAS 稳定在 4.8x",
+        "title": "用视频开头与动态创意实现高 LTV 放量",
+        "client": "VitaPeak Nutrition",
+        "challenge": "创意 5 天内就疲劳，CAC 上涨 80%。",
+        "solution": "每周模块化创意测试（3 个开头 × 2 个主体 × 2 个 CTA），并设置自动疲劳止损开关。",
+        "metrics": [
+          {
+            "label": "创意生命周期",
+            "before": "5 天",
+            "after": "28 天",
+            "change": "5.6x"
+          },
+          {
+            "label": "购买 ROAS",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "首单利润",
+            "before": "盈亏平衡",
+            "after": "净利 +32%",
+            "change": "第 1 天"
+          }
+        ],
+        "quote": "每周的 Loom 诊断太棒了，感觉就像有一位专属的效果营销副总裁在打理我们的账户。",
+        "author": "David Chen",
+        "role": "联合创始人，VitaPeak"
+      },
+      {
+        "sector": "快消与健康",
+        "lift": "客户 CAC −48%",
+        "title": "通过角度冲刺，新客 CAC 降低 48%",
+        "client": "PureBotanics Lab",
+        "challenge": "iOS 隐私政策变化让获客变得无利可图。",
+        "solution": "服务端 CAPI、基于角度的视频测试和多触点归因。",
+        "metrics": [
+          {
+            "label": "综合 CAC"
+          },
+          {
+            "label": "留存率"
+          },
+          {
+            "label": "总营收",
+            "before": "$32k/月",
+            "after": "$148k/月"
+          }
+        ],
+        "quote": "他们完全兑现了承诺：广告账户完全开放、没有花架子，营收实实在在地增长。",
+        "author": "Sophia Sterling",
+        "role": "董事总经理，PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "我们的客户",
+      "headingLines": [
+        "这些品牌",
+        "信赖 Adocial",
+        "实现更快增长"
+      ],
+      "heading": "这些品牌信赖我们",
+      "headingMuted": "实现更快增长。",
+      "segments": [
+        {
+          "title": "电商品牌",
+          "copy": "为网店打造盈利的 Meta 和 Google 广告系列，以真实利润率为核心。"
+        },
+        {
+          "title": "本地商家",
+          "copy": "在竞争激烈的本地市场，为服务型企业持续带来优质线索。"
+        },
+        {
+          "title": "快速成长的初创公司",
+          "copy": "为需要付费增长持续复利、而非停滞不前的初创公司提供策略、上线和每周优化。"
+        },
+        {
+          "title": "创作者与个人品牌",
+          "copy": "扩大覆盖、积累受众，把关注度变成销量的广告。"
+        },
+        {
+          "title": "SaaS 企业",
+          "copy": "基于你的漏斗数据获客，带来高意向流量和试用注册。"
+        },
+        {
+          "title": "全球网店",
+          "copy": "跨国放量的广告系列，搭配本地化创意和清晰报告。"
+        },
+        {
+          "title": "数字产品与课程",
+          "copy": "用发布型和常青漏斗销售课程、会员和数字产品。"
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "为什么选 Adocial",
+      "heading": "拒绝黑箱操作。",
+      "copy": "你始终清楚我们在测试什么、为什么重要，以及每一美元花在了哪里。",
+      "otherLabel": "（普通代理商）",
+      "oursLabel": "（Adocial）",
+      "other": [
+        "虚荣指标",
+        "看不懂的表格",
+        "千篇一律的广告系列",
+        "12 个月绑定合同",
+        "代理商持有广告账户"
+      ],
+      "ours": [
+        "有意义的行动与清晰报告",
+        "每周 Loom 视频讲解",
+        "先定策略再花钱",
+        "30 天滚动协议",
+        "账户 100% 归客户所有"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "美国 (EST/PST) • 英国 (GMT) • 澳洲 (AEST)",
+      "responseTime": "平均 2 小时内回复"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "联系我们",
+      "badge": "免费 15 分钟策略评估",
+      "heading": "来聊聊",
+      "headingMuted": "你的广告策略。",
+      "panelHeading": "有增长目标？我们帮你规划实现路径。",
+      "panelCopy": "告诉我们你的业务，以及你希望把它带到哪里。",
+      "reach": [
+        {
+          "title": "和我们聊聊",
+          "note": "平均 2 小时内回复。"
+        },
+        {
+          "title": "发邮件给我们",
+          "note": "需求简报、账户诊断和各类问题。"
+        },
+        {
+          "title": "服务地区",
+          "note": "服务三大地区的客户。"
+        }
+      ],
+      "helpLabel": "我们能帮你什么？",
+      "copy": "零销售压力。我们会评估你的单位利润，判断付费广告能否帮你的产品放量。",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "美国和加拿大 (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "英国 (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "澳大利亚 (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "欧洲 / 其他国际地区"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads（Facebook 和 Instagram）"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads（搜索和 PMax）"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta 与 Google 全渠道"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "追踪与 CAPI 优化"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / 月"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / 月"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / 月"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / 月（企业级）"
+        }
+      ],
+      "messagePlaceholder": "例如：降低 Meta CPA、部署服务端 CAPI，或获取高意向的 Google 搜索流量…",
+      "submit": "提交策略申请",
+      "trust": [
+        "无需共享密码",
+        "账户 100% 归客户所有"
+      ],
+      "successTitle": "策略申请已收到"
+    },
+    "CTA": {
+      "eyebrow": "开启新篇章",
+      "heading": "准备好让你的广告支出",
+      "headingAccent": "更聪明地发挥作用了吗？",
+      "copy": "告诉我们你的业务和目标。一起看看更用心的广告策略能否帮到你。",
+      "primary": "开始对话",
+      "secondary": "发邮件给 Adocial",
+      "guarantees": [
+        "15 分钟诊断，无任何义务",
+        "无长期合同（30 天条款）",
+        "账户访问权 100% 归客户所有"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial 智能引擎",
+      "badge": "CAPI 实时",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "CAPI 信号"
+      ],
+      "kpis": [
+        {
+          "label": "30 天花费",
+          "note": "保持利润的放量"
+        },
+        {
+          "label": "营收",
+          "note": "第一方数据验证"
+        },
+        {
+          "label": "综合 ROAS",
+          "value": "4.42x",
+          "delta": "对比 3.2x",
+          "note": "覆盖全漏斗"
+        },
+        {
+          "label": "匹配质量",
+          "delta": "优秀",
+          "note": "iOS 零流失"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 个最佳视频开头",
+          "roas": "4.90x"
+        },
+        {
+          "name": "UGC 角度冲刺 #12",
+          "detail": "问题-解决 vs 开箱",
+          "roas": "4.15x"
+        },
+        {
+          "name": "MOFU / BOFU 目录广告",
+          "detail": "30 天浏览 · 排除已购买用户",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "你拥有广告账户 100% 的数据。广告支出零加价。"
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "常见问答",
+      "heading": "你可能想了解的",
+      "headingAccent": "几件事。",
+      "copy": "每家企业都不一样。下面介绍一下我们如何开始合作。"
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "你们管理哪些广告平台？",
+        "answer": "Adocial 专注于 Meta Ads（Facebook 和 Instagram）和 Google Ads，并将广告系列追踪与优化纳入整体效果策略。"
+      },
+      {
+        "question": "你们和什么样的企业合作？",
+        "answer": "我们乐于服务有雄心的中小企业、电商品牌和服务型企业。第一次沟通能帮我们判断双方是否合适。"
+      },
+      {
+        "question": "我应该投入多少广告预算？",
+        "answer": "这取决于你的市场、目标、产品和经济模型。我们会根据你的实际情况讨论一个现实的起步预算，而不是给出一个通用数字。"
+      },
+      {
+        "question": "多久能看到效果？",
+        "answer": "时间因平台、产品、受众、预算和追踪质量而异。我们专注于建立有用的基准，从早期信号中学习，并如实沟通进展。"
+      },
+      {
+        "question": "我们如何给你们开通广告账户权限？",
+        "answer": "你无需分享任何密码。只需将我们的代理商合作伙伴 ID 邀请到你的 Meta Business Portfolio 或 Google Ads 经理账户，并授予投放人员权限，账户和预算的所有权完全归你。"
+      },
+      {
+        "question": "每月 $300 固定服务费是如何运作的？",
+        "answer": "你聘请 Adocial 作为远程广告经理。我们负责搭建、监控、测试和优化你的广告系列。Meta 或 Google 直接从你的银行卡扣取广告费，代理商零加价，采用 30 天滚动合约。"
+      },
+      {
+        "question": "服务端 CAPI 和标准像素有什么不同？",
+        "answer": "受 iOS 14.5+、广告拦截器和 Cookie 限制影响，浏览器像素会丢失 30–45% 的转化数据。服务端 CAPI 从你的服务器向 Meta 和 Google 发送第一方事件，恢复归因并降低综合 CAC。"
+      },
+      {
+        "question": "广告系列多快能上线？",
+        "answer": "完成初步沟通和账户诊断后，我们会验证追踪，新的广告系列结构将在 3 到 5 个工作日内上线。"
+      },
+      {
+        "question": "如何开始合作？",
+        "answer": "给我们留言或预约一次初步通话。我们会了解你的业务、讨论你的目标，并规划合理的下一步。"
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "聊一聊",
+      "bio": "用心打造的效果广告，以清晰、严谨的测试和可预测的营收，助力有雄心的品牌规模化增长。",
+      "navigation": [
+        {
+          "label": "服务"
+        },
+        {
+          "label": "方法"
+        },
+        {
+          "label": "案例成果"
+        },
+        {
+          "label": "价格"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads（Facebook 和 IG）"
+        },
+        {
+          "label": "Google 搜索与 PMax"
+        },
+        {
+          "label": "YouTube 行动广告"
+        },
+        {
+          "label": "转化追踪与 CAPI"
+        }
+      ],
+      "tagline": "效果广告代理商",
+      "ctaHeading": "让你的广告支出变成可衡量的增长。",
+      "ctaLabel": "预约策略通话",
+      "statement": "借助 Meta 和 Google 广告实现增长的最清晰方式。",
+      "columns": [
+        {
+          "title": "服务",
+          "links": [
+            {
+              "label": "Meta Ads（Facebook 和 IG）"
+            },
+            {
+              "label": "Google 搜索与 PMax"
+            },
+            {
+              "label": "YouTube 行动广告"
+            },
+            {
+              "label": "转化追踪与 CAPI"
+            }
+          ]
+        },
+        {
+          "title": "公司",
+          "links": [
+            {
+              "label": "我们的方法"
+            },
+            {
+              "label": "案例成果"
+            },
+            {
+              "label": "价格与 ROI"
+            },
+            {
+              "label": "FAQ"
+            },
+            {
+              "label": "我们的观点"
+            },
+            {
+              "label": "联系我们"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "服务"
+      },
+      {
+        "label": "方法"
+      },
+      {
+        "label": "案例成果"
+      },
+      {
+        "label": "价格"
+      }
+    ],
+    "HERO": {
+      "badge": "效果广告",
+      "headingLead": "让广告支出变成",
+      "rotatingWords": [
+        {
+          "prefix": "更聪明的",
+          "accent": "增长。"
+        },
+        {
+          "prefix": "真实的",
+          "accent": "营收。"
+        },
+        {
+          "prefix": "规模与",
+          "accent": "利润。"
+        },
+        {
+          "prefix": "可衡量的",
+          "accent": "ROI。"
+        }
+      ],
+      "copy": "我们通过策略驱动、以效果为导向的广告，帮助有雄心的企业触达对的人群、获取优质线索，并做出更清晰的决策。",
+      "primaryCta": {
+        "label": "预约免费策略咨询"
+      },
+      "secondaryCta": {
+        "label": "了解我们的服务"
+      },
+      "video": {
+        "label": "观看视频"
+      },
+      "note": "清晰的策略。用心的测试。透明的报告。",
+      "principles": [
+        "信号驱动",
+        "测试驱动",
+        "以人为本的清晰"
+      ],
+      "trust": [
+        "Meta 认证媒体采买",
+        "Google 高级合作伙伴",
+        "$3.4M+ 已审计支出"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "深受全球成长型品牌信赖"
+      },
+      "intro": {
+        "greeting": "Meta 与 Google Ads",
+        "lede": "带来优质线索而不只是点击的效果广告。"
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram 广告",
+          "YouTube 广告",
+          "TikTok 广告",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "优质线索",
+          "服务端 CAPI",
+          "Shopify 与 CRM 同步",
+          "创意测试",
+          "归因",
+          "ROAS",
+          "放量"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "集成",
+        "heading": "覆盖你的广告",
+        "headingMuted": "投放与报告的每个平台",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "写进条款的承诺，",
+        "headingMuted": "你可以随时问责。",
+        "promiseLabel": "Adocial 的承诺",
+        "headline": {
+          "label": "广告账户、像素和创意都归客户所有，永远属于你。"
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "服务端追踪",
+            "tag": "实时"
+          },
+          {
+            "value": "每周",
+            "label": "Loom 讲解",
+            "tag": "通俗易懂"
+          },
+          {
+            "value": "零",
+            "label": "共享密码",
+            "tag": "安全"
+          },
+          {
+            "value": "你的卡",
+            "label": "预算由你掌控",
+            "tag": "直付"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 天",
+            "label": "创意冲刺"
+          },
+          {
+            "value": "30 天",
+            "label": "滚动协议"
+          },
+          {
+            "value": "<2 小时",
+            "label": "平均响应时间"
+          }
+        ],
+        "terms": [
+          {
+            "label": "广告账户、像素和创意归客户所有"
+          },
+          {
+            "value": "7 天",
+            "label": "每轮创意冲刺都有新角度、新开头"
+          },
+          {
+            "value": "30 天",
+            "label": "滚动协议，无长期绑定"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "渠道",
+        "heading": "我们每天",
+        "headingMuted": "运营的渠道。"
+      },
+      "why": {
+        "eyebrow": "为什么选 Adocial",
+        "heading": "为什么品牌选择我们",
+        "headingMuted": "并长期合作？",
+        "sub": "你需要的一切，尽在一处。"
+      },
+      "offer": {
+        "eyebrow": "我们提供什么",
+        "heading": "三项服务。",
+        "headingMuted": "一套增长系统。"
+      },
+      "process": {
+        "eyebrow": "合作流程",
+        "heading": "从诊断",
+        "headingMuted": "到放量。",
+        "tags": [
+          "诊断",
+          "策略",
+          "上线",
+          "放量"
+        ],
+        "stat": {
+          "label": "信号准确度",
+          "text": "已通过服务端 CAPI 验证。"
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "四个阶段",
+            "title": "一个团队，从诊断到放量"
+          },
+          "toolkit": {
+            "eyebrow": "02 · 第 4-5 天",
+            "title": "策略与架构"
+          },
+          "audit": {
+            "eyebrow": "01 · 第 1-3 天",
+            "title": "诊断与发现",
+            "note": "第一周就找出漏洞"
+          },
+          "signal": {
+            "eyebrow": "03 · 每周冲刺",
+            "title": "上线与信号验证"
+          },
+          "report": {
+            "eyebrow": "04 · 持续进行",
+            "title": "放量、优化与报告",
+            "badge": "每周 Loom"
+          },
+          "video": {
+            "eyebrow": "实况",
+            "title": "正在投放的广告系列"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "合作方式",
+        "heading": "简单",
+        "headingMuted": "透明的合作方式。",
+        "priceLead": "固定代运营费",
+        "priceStrong": "$300/月起",
+        "priceUnit": "/ 30 天滚动合约 · 广告支出零加价",
+        "included": "服务内容：",
+        "note": "预算取决于你的市场、产品和经济模型。我们会在通话中建议一个现实的起点。",
+        "cta": "预约通话"
+      },
+      "insights": {
+        "cta": "联系我们"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "你需要了解的",
+        "headingMuted": "一切。",
+        "asideTitle": "在找具体的内容？",
+        "asideCopy": "好的广告系列都始于清晰的策略。来聊聊你的。",
+        "asideCta": "预约通话",
+        "emailLead": "更喜欢邮件？我们的邮箱是",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "联系我们",
+        "heading": "我们能",
+        "headingMuted": "帮你做什么？",
+        "interestLabel": "我感兴趣的是",
+        "submit": "发送消息",
+        "consent": "提交即表示你同意我们的"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "查看所有案例"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "我们做什么",
+      "heading": "三项服务。",
+      "headingMuted": "一套增长系统。",
+      "cta": {
+        "label": "查看所有服务"
+      },
+      "short": {
+        "meta": "围绕你的目标打造 Facebook 和 Instagram 广告系列。",
+        "google": "用更聪明的出价抓住高意向搜索。",
+        "tracking": "值得信赖的服务端 CAPI 与报告。"
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "有意义的衡量",
+        "title": "让数字讲出更清晰的故事。",
+        "text": "好的报告应该帮你理解发生了什么、可能意味着什么，以及下一步该测试什么。",
+        "chips": [
+          "发生了什么",
+          "意味着什么",
+          "下一步测什么"
+        ]
+      },
+      {
+        "label": "有目的地测试",
+        "title": "创意是一场对话，而不是猜测。",
+        "text": "测试清晰的假设，了解用户的反应，并用这些洞察让下一轮迭代更出色。",
+        "chips": [
+          "信息",
+          "受众",
+          "收获"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "我们的思考",
+      "heading": "超越点击。",
+      "headingAccent": "更接近真正重要的事。",
+      "copy": "我们把广告系列的细节与全局联系起来：客户意图、有用的创意，以及推动业务前进的决策。"
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "让广告支出转化为更聪明的增长。",
+        "cta": "预约策略通话"
+      },
+      "/services": {
+        "title": "Meta、Google 与服务端追踪，全程托管。",
+        "cta": "了解服务"
+      },
+      "/approach": {
+        "title": "诊断、搭建、上线、放量。专为 ROAS 打造的流程。",
+        "cta": "了解我们的方法"
+      },
+      "/results": {
+        "title": "六个账户，真实的前后数据。",
+        "cta": "查看成果"
+      },
+      "/pricing": {
+        "title": "固定 $300/月，或支出的 10-15%。零加价。",
+        "cta": "查看价格与 ROI"
+      },
+      "/contact": {
+        "title": "告诉我们你的目标，我们 2 小时内回复。",
+        "cta": "开始对话"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "首页"
+      },
+      {
+        "label": "服务"
+      },
+      {
+        "label": "方法"
+      },
+      {
+        "label": "案例成果"
+      },
+      {
+        "label": "价格"
+      },
+      {
+        "label": "联系我们"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "广告总被一划而过。",
+        "你的不会。"
+      ],
+      "copy": "免费诊断你的 Meta 和 Google 广告。不推销。",
+      "primary": {
+        "label": "预约免费通话"
+      },
+      "secondary": {
+        "label": "先看看我们的成果"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "官方广告网络",
+      "copy": "在高转化渠道上执行一套统一、数据驱动的策略"
+    },
+    "PLATFORM_TRUST": [
+      "服务端 CAPI 与第一方信号",
+      "Meta 认证与 Google 高级合作伙伴投放团队",
+      "多触点归因，零重复计数"
+    ],
+    "PRICING": {
+      "eyebrow": "透明定价",
+      "heading": "可预测的投入。",
+      "headingMuted": "广告支出零加价。",
+      "copy": "邀请我们的投放专家加入你的 Meta 或 Google Ads 账户。我们直接在账户内搭建、测试和优化，广告费始终从你的卡上支付。",
+      "plans": [
+        {
+          "kicker": "按月固定",
+          "name": "专属广告经理",
+          "unit": "/ 月",
+          "blurb": "你的远程广告经理，直接在你的 Meta 或 Google Ads 账户内工作。",
+          "features": [
+            "以管理员身份加入你的 Meta（FB 和 IG）或 Google Ads",
+            "任意广告系列类型：线索、销售、WhatsApp 聊天、电话、流量",
+            "100% 广告费由你的卡支付，零加价",
+            "定向、文案、创意设置与 CAPI 追踪",
+            "每日监控、调整预算并暂停表现差的广告",
+            "通过 WhatsApp 或 Loom 提供每周报告和视频诊断",
+            "30 天滚动，随时取消或暂停"
+          ],
+          "cta": "聘请专属经理"
+        },
+        {
+          "kicker": "按效果分成",
+          "name": "效果合作伙伴",
+          "unit": "/ 广告支出",
+          "blurb": "按你的支出规模灵活收费的兼职代运营。",
+          "features": [
+            "按每月实际广告支出支付 10–15%",
+            "在你的 Meta 或 Google 账户内全面代运营",
+            "广告费直接从你的支付方式扣取",
+            "全漏斗：拓新、再营销与类似受众",
+            "持续测试创意、开头与角度",
+            "每日将预算向表现好的广告组倾斜",
+            "WhatsApp 优先直连"
+          ],
+          "cta": "开启效果合作",
+          "badge": "推荐"
+        }
+      ],
+      "guarantees": [
+        "广告账户 100% 归你所有",
+        "预算始终在你的卡上",
+        "30 天滚动协议",
+        "每周透明报告"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Adocial 运营体系",
+      "heading": "用心做事。",
+      "headingAccent": "步步精心设计。",
+      "copy": "你始终清楚我们在测试什么、为什么重要，以及每一美元花在了哪里。没有虚荣指标，没有看不懂的表格，更没有黑箱操作。",
+      "cta": {
+        "label": "聊聊你的目标"
+      },
+      "capacity": "本月仅接受 2 位新合作伙伴"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "账户 100% 归你所有",
+        "unit": "归你所有",
+        "note": "完整管理权限",
+        "value": "始终",
+        "text": "你始终保留对广告账户、像素和创意素材的完整管理权限。"
+      },
+      {
+        "title": "每周 Loom 视频简报",
+        "unit": "每周一个视频",
+        "note": "Loom 讲解",
+        "value": "每周",
+        "text": "每周，你的投放专家都会录制一段坦诚的视频，讲解各项指标和下一步测试。"
+      },
+      {
+        "title": "7 天创意冲刺",
+        "unit": "每轮冲刺天数",
+        "note": "新创意频率：每",
+        "value": "7 天",
+        "text": "持续迭代创意，每 7 天上线新的角度、开头和形式。"
+      },
+      {
+        "title": "专属资深投放专家",
+        "unit": "位资深投放专家负责你的账户",
+        "note": "不转手给新人",
+        "value": "一对一",
+        "text": "由一位资深投放专家全程负责你的账户。不转手给新人，也没有客户经理当中间人。"
+      },
+      {
+        "title": "零长期绑定",
+        "unit": "个月绑定期",
+        "note": "滚动协议",
+        "value": "30 天",
+        "text": "没有 12 个月的捆绑。我们采用 30 天滚动协议，每个月都用实力赢得你的信任。"
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "第 1-3 天",
+        "title": "诊断与发现",
+        "summary": "找出预算漏在哪里、放量空间藏在哪里。",
+        "deliverable": "24 项诊断与增长路线图",
+        "outcome": "找出 20–35% 被浪费的广告支出",
+        "points": [
+          "浪费支出与像素健康诊断",
+          "综合 CAC 与盈亏平衡 ROAS 模型",
+          "竞品创意拆解",
+          "通过邀请开通权限，绝不索要密码"
+        ],
+        "description": "我们分析你过去的支出、像素健康度、CAC 基准和创意历史，精准找出预算浪费在哪里，以及哪里有立即放量的潜力。"
+      },
+      {
+        "timing": "第 4-5 天",
+        "title": "策略与架构",
+        "summary": "围绕你的单位经济模型搭建全漏斗结构。",
+        "deliverable": "多平台增长地图",
+        "outcome": "3–5 个工作日内上线广告系列",
+        "points": [
+          "覆盖 Meta 与 Google 的全漏斗结构",
+          "受众排除与产品卖点角度",
+          "按你的利润率设定测试预算",
+          "规划 Shopify、HubSpot 与 CRM 同步"
+        ],
+        "description": "我们在 Meta 和 Google 上搭建全漏斗广告系列结构，配置受众排除、定制卖点角度，以及根据你的单位经济模型量身设定的测试预算。"
+      },
+      {
+        "timing": "每周冲刺",
+        "title": "上线与信号验证",
+        "summary": "配合值得信赖的服务端追踪正式上线。",
+        "deliverable": "Cloudflare CAPI + GTM 服务端容器",
+        "outcome": "99.4% 事件匹配率",
+        "points": [
+          "面向 Meta 与 Google 的服务端 CAPI",
+          "事件去重，EMQ 9.0+",
+          "7 天冲刺：3 个开头 × 2 个主体 × 2 个 CTA",
+          "开头为 3 秒停留而设计"
+        ],
+        "description": "所有广告系列上线时都配备经过验证的第一方 CAPI 服务端追踪，确保 100% 信号准确。我们投放高转化的创意角度，并积累算法数据。"
+      },
+      {
+        "timing": "持续进行",
+        "title": "放量、优化与报告",
+        "summary": "砍掉差的，放大好的，每周用大白话汇报。",
+        "deliverable": "每周 Loom 诊断 + Slack 门户",
+        "outcome": "创意生命周期延长 3 倍",
+        "points": [
+          "预算按 15–20% 逐步放量",
+          "疲劳止损开关及早砍掉差广告",
+          "Google 出价上限与否定关键词",
+          "10 分钟 Loom 讲解原始数据"
+        ],
+        "description": "我们迅速砍掉不赚钱的广告组，加码表现好的开头，并每周提供 Loom 视频讲解，指标透明、零术语。"
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "经审计的效果",
+      "heading": "有据可查的成果",
+      "headingMuted": "来自真实客户账户。",
+      "copy": "每个广告系列都在客户自己的广告账户中运行，因此下面的每个数字客户都能看到。",
+      "challengeLabel": "挑战",
+      "solutionLabel": "解决方案",
+      "filters": [
+        "全部",
+        "DTC 电商",
+        "B2B 获客",
+        "消费品牌"
+      ],
+      "cta": "免费诊断我的广告账户",
+      "ownership": "所有数据、像素、转化和创意始终归你所有。"
+    },
+    "ROI": {
+      "eyebrow": "ROI 模拟器",
+      "heading": "预估你的回报",
+      "headingMuted": "零隐藏加价。",
+      "copy": "设置月预算和目标 ROAS，查看预计销售额、利润提升，以及 $300/月固定费用相比 15% 代理费能省多少。",
+      "roas": {
+        "marks": [
+          "2.5x 盈亏平衡",
+          "4.2x Adocial 平均",
+          "6.0x 大规模放量"
+        ]
+      },
+      "cta": "在 WhatsApp 上制定此方案",
+      "note": "预测仅供参考，不构成效果保证。"
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Meta Ads 代运营",
+        "description": "通过精心的定向、创意实验和围绕业务目标打造的广告系列，在 Facebook 和 Instagram 上触达对的人群。",
+        "summary": "全漏斗广告系列规划、动态创意测试、高意向受众细分，以及在 Meta 生态中的算法放量。",
+        "linkLabel": "了解 Meta Ads",
+        "tags": [
+          "全漏斗规划",
+          "动态创意测试",
+          "受众细分"
+        ],
+        "points": [
+          "全漏斗受众细分",
+          "对开头、主体和 CTA 做动态创意测试",
+          "疲劳止损开关与预算节奏控制",
+          "原生 9:16 Reels 与 UGC 框架"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "平均 ROAS"
+          },
+          {
+            "label": "每轮冲刺的开头 × 角度"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Google Ads 代运营",
+        "description": "在客户意向最强时出现：精准的搜索广告系列、更明智的关键词决策，以及持续的出价和落地页优化。",
+        "summary": "高意向搜索获客、否定关键词精细化、智能出价对齐，以及专为线索获取打造的商业受众数据源。",
+        "linkLabel": "了解 Google Ads",
+        "tags": [
+          "高意向搜索",
+          "否定关键词精细化",
+          "智能出价"
+        ],
+        "points": [
+          "否定关键词精细化，杜绝广泛匹配浪费",
+          "完全匹配分层，过滤垃圾查询",
+          "Performance Max 覆盖搜索、地图和 YouTube",
+          "基于目标 CPA 与目标 ROAS 的智能出价"
+        ],
+        "stats": [
+          {
+            "label": "完全匹配质量得分"
+          },
+          {
+            "label": "花在垃圾查询上的支出"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "追踪与优化",
+        "description": "通过清晰的衡量、有用的报告、结构化测试和基于数据的务实下一步，弄清什么在起作用。",
+        "summary": "部署服务端转化 API、多触点事件验证、iOS 零数据丢失，以及支持数据驱动预算决策的结构化测试。",
+        "linkLabel": "了解优化服务",
+        "tags": [
+          "服务端 CAPI",
+          "多触点验证",
+          "结构化测试"
+        ],
+        "points": [
+          "第一方服务端令牌，不受广告拦截器和 iOS 影响",
+          "多触点去重，零重复计数",
+          "Shopify、HubSpot 与 CRM 线下事件",
+          "在你的账户内录制每周 Loom 诊断"
+        ],
+        "stats": [
+          {
+            "label": "事件匹配质量"
+          },
+          {
+            "value": "38ms",
+            "label": "服务端 CAPI 延迟"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "开始合作",
+      "headingLead": "准备好",
+      "headingAccent": "放量",
+      "headingTail": "你的广告支出了吗？",
+      "copy": "如果你想要可衡量的增长、一个完全属于你的账户，以及每周汇报的团队，那你来对地方了。",
+      "cta": {
+        "label": "预约 30 分钟通话"
+      },
+      "kicker": [
+        "30 天滚动合约",
+        "广告支出零加价",
+        "广告账户归你所有"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "我们做什么",
+      "heading": "好广告不靠运气。",
+      "headingAccent": "而是精心打造。",
+      "copy": "从第一次点击到有意义的行动，我们把策略、创意测试和衡量结合起来，让每个决策都更加周全。"
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "服务",
+      "heading": "三项服务。",
+      "headingMuted": "一套增长系统。",
+      "copy": "Meta、Google 与服务端追踪，由同一团队作为一套方案执行。",
+      "cta": "预约通话",
+      "clientsCta": {
+        "title": "不确定哪种适合你？",
+        "text": "告诉我们你的业务，我们会如实告诉你付费广告是否值得投。"
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "一套 Advantage+ 方案"
+      },
+      "google": {
+        "badge": "演示 +422%",
+        "source": "LedgerPulse Global · Google 搜索"
+      },
+      "tracking": {
+        "badge": "综合 ROAS 4.4x",
+        "source": "Nordic Home & Decor · 服务端 CAPI"
+      },
+      "reporting": {
+        "title": "报告与放量",
+        "description": "每项服务最终都落到同一处：一份五分钟就能读完的周报，以及下一美元该投向哪里的明确判断。",
+        "tags": [
+          "每周透明报告",
+          "预算重新分配建议",
+          "只放量已验证的部分"
+        ],
+        "rows": [
+          {
+            "label": "月花费"
+          },
+          {
+            "label": "综合 ROAS"
+          },
+          {
+            "label": "月销售额"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 天"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — 让广告投入转化为更聪明的增长",
+      "tagline": "为有雄心的企业提供效果广告",
+      "description": "Adocial 通过策略性的 Meta 和 Google 广告，帮助美国、英国、加拿大、澳大利亚及国际市场中志向远大的企业获取优质线索、扩大营收。",
+      "ogDescription": "为美国、英国、加拿大和澳大利亚志向远大的企业提供策略驱动、以效果为导向的广告服务。",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "效果广告代理商",
+        "Meta Ads 代运营",
+        "Google Ads 代运营",
+        "美国付费广告代理商",
+        "Facebook 广告 英国 加拿大 澳大利亚",
+        "转化率优化",
+        "服务端 CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Adocial 的不同之处",
+      "heading": "每一次点击都有故事。",
+      "headingAccent": "让我们读懂它。",
+      "copy": "当每个环节都衔接起来，广告效果才最好：清晰的产品、对的受众、有用的落地体验，以及帮你持续学习的衡量体系。",
+      "coreLabel": "增长系统",
+      "nodes": [
+        {
+          "title": "受众",
+          "text": "有目的地触达"
+        },
+        {
+          "title": "广告系列",
+          "text": "测试与学习"
+        },
+        {
+          "title": "衡量",
+          "text": "追踪关键指标"
+        },
+        {
+          "title": "优化",
+          "text": "以洞察驱动改进"
+        }
+      ],
+      "features": [
+        {
+          "title": "先定策略再花钱",
+          "text": "从业务目标和客户意图出发，而不是千篇一律的广告系列。"
+        },
+        {
+          "title": "衡量真正重要的",
+          "text": "关注有意义的行动和清晰的报告，而不只是虚荣指标。"
+        },
+        {
+          "title": "持续学习，持续改进",
+          "text": "通过结构化测试和定期复盘，做出更明智的决策。"
+        }
+      ]
+    }
+  }
+}

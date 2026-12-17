@@ -1,6 +1,8 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { BarChart3, Search, MessageCircle } from "lucide-react";
-import { FAQ_ITEMS, SERVICES, SERVICES_INTRO, type ServiceItem } from "@/data/siteData";
+import type { ServiceItem } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { Button, ArrowIcon } from "@/components/ui/button";
@@ -14,15 +16,17 @@ function MetaMark({ className }: { className?: string }) {
 }
 
 const ICONS = { meta: MetaMark, google: Search, tracking: BarChart3 } as const;
-const GET_STARTED = FAQ_ITEMS.find((f) => f.id === "faq-5")!;
 
 export function ServicesSection() {
+  const { FAQ_ITEMS, SERVICES, SERVICES_INTRO } = useSiteData();
+  const t = useTranslations("ui.ServicesSection");
+  const GET_STARTED = FAQ_ITEMS.find((f) => f.id === "faq-5")!;
   const [meta, google, tracking] = SERVICES;
 
   return (
     <section
       id="services"
-      className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0 overflow-x-clip scroll-mt-12"
+      className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0 overflow-x-clip scroll-mt-12"
     >
       <div className="mx-auto max-w-[1320px]">
         <Reveal yOffset={30} className="mb-14 md:mb-16">
@@ -64,7 +68,7 @@ export function ServicesSection() {
                   className="relative mt-6"
                 >
                   <Link href="/contact">
-                    <span>Book a free strategy call</span>
+                    <span>{t("bookCall")}</span>
                     <ArrowIcon />
                   </Link>
                 </Button>
@@ -90,10 +94,10 @@ function ServiceBentoCard({ item }: { item: ServiceItem }) {
         }}
       />
       <div className="relative z-10 flex flex-col items-center">
-        <div className="mb-6 flex h-[68px] w-[68px] items-center justify-center text-brand-strong transition-transform duration-300 group-hover:scale-105">
+        <div className="mb-6 flex h-[68px] w-[68px] items-center justify-center text-brand-ink transition-transform duration-300 group-hover:scale-105">
           <Icon className="h-[56px] w-[56px]" />
         </div>
-        <p className="type-caption font-semibold uppercase tracking-[0.08em] text-brand-strong">{item.number}</p>
+        <p className="type-caption font-semibold uppercase tracking-[0.08em] text-brand-ink">{item.number}</p>
         <h3 className="mt-2 type-h3 text-ink">{item.title}</h3>
         <p className="mt-2 max-w-[420px] type-body text-ink-secondary">{item.description}</p>
       </div>

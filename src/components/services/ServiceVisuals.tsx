@@ -5,7 +5,7 @@ import Image from "next/image";
 import { m, useInView, useReducedMotion, type Transition } from "framer-motion";
 import { Check, TrendingUp } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { SERVICE_SHOWCASE } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * Animated data visuals for the /services rows. Motion measured from the
@@ -43,7 +43,7 @@ const drift = (duration: number, delay = 0): Transition => ({
 
 function Source({ children }: { children: React.ReactNode }) {
   return (
-    <p className="absolute bottom-4 left-4 z-10 rounded-full bg-white/85 px-2.5 py-1 type-small text-ink-muted backdrop-blur-sm md:bottom-5 md:left-5">{children}</p>
+    <p className="absolute bottom-4 left-4 z-10 rounded-full bg-paper/85 px-2.5 py-1 type-small text-ink-muted backdrop-blur-sm md:bottom-5 md:left-5">{children}</p>
   );
 }
 
@@ -62,6 +62,7 @@ const PULSE_CYCLE = 2.4; // seconds, one pulse per line per cycle
 
 export function MergeVisual() {
   const { ref, show, reduce, loop } = useEntrance<HTMLDivElement>();
+  const { SERVICE_SHOWCASE } = useSiteData();
   const data = SERVICE_SHOWCASE.meta;
   const t = (d: number): Transition => (reduce ? { duration: 0 } : { ...SPRING_FAST, delay: d });
 
@@ -81,7 +82,7 @@ export function MergeVisual() {
             <m.div
               animate={loop ? { y: [0, -5] } : { y: 0 }}
               transition={loop ? drift(1.6, i * 0.35) : { duration: 0.3 }}
-              className="relative flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full border border-line bg-white shadow-[0_6px_16px_-8px_rgba(11,22,51,0.18)]"
+              className="relative flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full border border-line bg-paper shadow-[0_6px_16px_-8px_rgba(11,22,51,0.18)]"
             >
               <Image src={PLACEMENT_IMAGES[i]} alt="" fill sizes="60px" className={cn("object-contain", i < 2 ? "scale-[1.12]" : "p-[9px]")} />
             </m.div>
@@ -142,7 +143,7 @@ export function MergeVisual() {
           transition={loop ? { duration: PULSE_CYCLE, times: [0, 0.48, 0.6, 0.8], repeat: Infinity, ease: "easeOut" } : { duration: 0.3 }}
           className="flex h-[46px] items-center gap-2 rounded-full bg-gradient-to-r from-brand-tint via-brand to-brand-strong pr-5 pl-2 whitespace-nowrap text-white shadow-[0_14px_30px_-14px_rgba(39,95,235,0.7)]"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/90 text-brand">
+          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-paper/90 text-brand">
             <Check className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
           </span>
           <span className="type-label-medium">{data.result}</span>
@@ -162,6 +163,7 @@ const BAR_LOW = [0.62, 0.78, 0.55, 0.85, 0.6, 0.72, 1, 0.66, 0.8];
 
 export function BarsVisual() {
   const { ref, show, reduce, loop } = useEntrance<HTMLDivElement>();
+  const { SERVICE_SHOWCASE } = useSiteData();
   const data = SERVICE_SHOWCASE.google;
 
   return (
@@ -218,6 +220,7 @@ const LINE = "M0 190 C60 190 90 160 140 126 S220 94 268 92 S390 46 470 12";
 
 export function GraphVisual() {
   const { ref, show, reduce, loop } = useEntrance<HTMLDivElement>();
+  const { SERVICE_SHOWCASE } = useSiteData();
   const data = SERVICE_SHOWCASE.tracking;
   const pop = (d: number): Transition => (reduce ? { duration: 0 } : { ...SPRING_POP, delay: d });
 
@@ -272,7 +275,7 @@ export function GraphVisual() {
             initial={{ opacity: 0, scale: 2 }}
             animate={show ? { opacity: 1, scale: 1 } : undefined}
             transition={pop(0.3)}
-            className="absolute top-0 left-0 block h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-white bg-brand shadow-[0_0_0_6px_rgba(39,95,235,0.15)]"
+            className="absolute top-0 left-0 block h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-paper bg-brand shadow-[0_0_0_6px_rgba(39,95,235,0.15)]"
           />
           <m.span
             initial={{ opacity: 0, scale: 2 }}
@@ -312,7 +315,7 @@ function MetricRow({ label, value, active, index }: { label: string; value: stri
       style={{ height: ROW_H }}
       className={cn(
         "relative flex w-full items-center justify-between rounded-[14px] border px-4 transition-colors duration-500",
-        active ? "border-transparent bg-transparent text-white" : "border-line bg-white text-ink-muted",
+        active ? "border-transparent bg-transparent text-white" : "border-line bg-paper text-ink-muted",
       )}
     >
       <span className="type-body-medium">{label}</span>
@@ -325,6 +328,7 @@ function MetricRow({ label, value, active, index }: { label: string; value: stri
 }
 
 export function MetricsVisual() {
+  const { SERVICE_SHOWCASE } = useSiteData();
   const data = SERVICE_SHOWCASE.reporting;
   const { ref, show, reduce, loop } = useEntrance<HTMLDivElement>();
   const start = Math.max(0, data.rows.findIndex((r) => r.highlight));

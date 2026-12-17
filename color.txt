@@ -1,0 +1,13 @@
+Background: #090d16
+
+Surface / Card: #111827
+
+Border: #1f2937
+
+Primary Brand: #265fec
+
+Hover / Highlight: #3b82f6
+
+Text Primary: #f9fafb
+
+Text Muted: #9ca3af

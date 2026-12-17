@@ -1,14 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { m, useMotionValue, useReducedMotion, useScroll, useTransform, type MotionValue } from "framer-motion";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { Button, ArrowBadge } from "@/components/ui/button";
 import { SOFT_REVEAL } from "@/components/motion/MotionPrimitives";
-import { HOME, SERVICES, type ServiceItem } from "@/data/siteData";
+import type { ServiceItem } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * Stacking cards: each card pins a little lower than the previous one, and
@@ -48,7 +49,7 @@ function StackCard({
           "w-full origin-top rounded-[28px] border p-6 shadow-[0_12px_28px_-20px_rgba(11,22,51,0.18)] will-change-transform md:p-10 motion-reduce:!transform-none",
           featured
             ? "bg-brand-tint border-brand-tint text-ink"
-            : "bg-white border-line text-ink"
+            : "bg-paper border-line text-ink"
         )}
       >
         <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-8 lg:gap-12">
@@ -57,7 +58,7 @@ function StackCard({
               <span
                 className={cn(
                   "font-display text-figure-lg leading-none tracking-[-0.06em]",
-                  "text-brand-strong"
+                  "text-brand-ink"
                 )}
               >
                 0{index + 1}
@@ -65,7 +66,7 @@ function StackCard({
               <span
                 className={cn(
                   "type-label-medium",
-                  "rounded-full bg-white px-3 py-1 text-ink-secondary"
+                  "rounded-full bg-paper px-3 py-1 text-ink-secondary"
                 )}
               >
                 {service.platform}
@@ -93,7 +94,7 @@ function StackCard({
           <div
             className={cn(
               "self-start rounded-[20px] p-6 md:p-8",
-              featured ? "bg-white" : "bg-canvas"
+              featured ? "bg-paper" : "bg-canvas"
             )}
           >
             <ul className="space-y-3">
@@ -125,6 +126,7 @@ function StackCard({
 }
 
 export function OfferStack({ headingLevel = "h2" }: { headingLevel?: "h2" | "h1" }) {
+  const { HOME, SERVICES } = useSiteData();
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
   // Cards only stack on desktop; below lg they sit in flow at full scale.
@@ -140,7 +142,7 @@ export function OfferStack({ headingLevel = "h2" }: { headingLevel?: "h2" | "h1"
   const progress = isDesktop ? scrollYProgress : still;
 
   return (
-    <section id="services" className="overflow-x-clip bg-white pt-28 pb-10 md:pt-36">
+    <section id="services" className="overflow-x-clip bg-paper pt-28 pb-10 md:pt-36">
       <Container>
         <div className="max-w-[760px]">
           <SplitHeading soft as={headingLevel} label={HOME.offer.eyebrow} lead={HOME.offer.heading} muted={HOME.offer.headingMuted} />

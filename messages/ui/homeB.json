@@ -1,0 +1,36 @@
+{
+  "IntroHero": {
+    "introduction": "Introduction"
+  },
+  "ProcessBoard": {
+    "roasLast7Days": "ROAS · last 7 days",
+    "pauseVideo": "Pause video",
+    "playVideo": "Play video"
+  },
+  "RoiCalculator": {
+    "whatsappMessage": "Hi Adocial, I'd like a plan for {spend}/mo ad spend at a {roas}x ROAS target.",
+    "monthlyAdSpend": "Monthly ad spend",
+    "perMonth": "{amount} / mo",
+    "targetRoas": "Target ROAS",
+    "monthlyManagementFee": "Monthly management fee",
+    "typicalAgency": "Typical agency ({rate}% of spend)",
+    "adocialFlatFee": "Adocial flat fee",
+    "feeSummary": "A 15% agency fee on this budget is <strong>{agencyFee}/mo</strong>. Adocial is a flat <strong>{flatFee}/mo</strong>, so you keep about <brand>{saving}</brand> a month to reinvest in winning ads.",
+    "projectedMonthlyReturns": "Projected monthly returns",
+    "estimatedGrossSales": "Estimated gross sales",
+    "marginLift": "Margin lift after ad spend",
+    "returnPerDollar": "Return per $1 spent",
+    "feeSavedVsAgency": "Fee saved vs 15% agency",
+    "feeSavedPerYear": "Fee saved per year"
+  },
+  "ServicesStack": {
+    "readMore": "Read more"
+  },
+  "VideoButton": {
+    "closeVideo": "Close video"
+  },
+  "WhySection": {
+    "typicalAgencies": "Typical agencies",
+    "typicalAgenciesSr": "Typical agencies:"
+  }
+}

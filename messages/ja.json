@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — 広告費を、より賢い成長へ",
+      "titleTemplate": "%s | Adocial — パフォーマンス広告エージェンシー",
+      "description": "Adocial は、米国・英国・カナダ・オーストラリアをはじめとする各国の成長志向の企業に向けて、戦略的な Meta・Google 広告で質の高いリードを獲得し、売上の拡大を支援します。",
+      "ogDescription": "米国・英国・カナダ・オーストラリアの成長志向の企業に向けた、成果重視の戦略的な広告運用。"
+    },
+    "home": {
+      "title": "Adocial — 広告費を、より賢い成長へ",
+      "description": "Adocial は、米国・英国・カナダ・オーストラリアをはじめとする各国の成長志向の企業に向けて、戦略的な Meta・Google 広告で質の高いリードを獲得し、売上の拡大を支援します。"
+    },
+    "services": {
+      "title": "サービス",
+      "description": "成長志向の企業のための Meta 広告運用、Google 広告運用、サーバーサイドトラッキングと CAPI。"
+    },
+    "approach": {
+      "title": "私たちのアプローチ",
+      "description": "出稿前の戦略設計、7日間のクリエイティブスプリント、サーバーサイドトラッキング、毎週の透明なレポート。Adocial の広告集客の進め方をご紹介します。"
+    },
+    "results": {
+      "title": "実績",
+      "description": "Adocial が運用する Meta・Google 広告アカウントの導入前後の数値を示した事例集です。"
+    },
+    "pricing": {
+      "title": "料金",
+      "description": "広告運用は月額 $300 の定額、または広告費の 10–15%。上乗せ手数料なし、30日ごとの自動更新契約です。ROI のシミュレーションとよくある質問もご覧ください。"
+    },
+    "contact": {
+      "title": "無料の戦略相談を予約",
+      "description": "貴社のビジネスと目標をお聞かせください。Meta 広告、Google 広告、コンバージョン計測について、15分間の無料戦略レビューを行います。"
+    },
+    "legal": {
+      "title": "法的情報とプライバシー",
+      "description": "Adocial のプライバシー、アカウントの所有権、契約条件について。"
+    },
+    "notFound": {
+      "title": "ページが見つかりません",
+      "description": "お探しのページは存在しないか、移動した可能性があります。"
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "言語"
+    },
+    "ApproachSection": {
+      "cta": "無料の戦略相談を予約"
+    },
+    "CaseStudies": {
+      "caseLabel": "事例 {num} · {client}",
+      "readCase": "事例を読む",
+      "caseVisual": "事例イメージ",
+      "caseOfTotal": "事例 {index} / {total}",
+      "clientResults": "クライアントの成果",
+      "caseStudies": "導入事例",
+      "caseCounter": "事例 {current} / {total}",
+      "fromBefore": "改善前 {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google 広告",
+      "serverSideTracking": "サーバーサイド計測",
+      "metaAds": "Meta 広告",
+      "creativeTesting": "クリエイティブテスト",
+      "youtubeAds": "YouTube 広告",
+      "audienceTargeting": "オーディエンス設計",
+      "instagramAds": "Instagram 広告",
+      "clearReporting": "明快なレポート"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "お名前とメールアドレスを入力してください。",
+      "errorInvalidEmail": "有効なメールアドレスを入力してください。",
+      "success": "メッセージを受け付けました。24時間以内にご返信します。",
+      "whatsappChat": "WhatsApp で相談",
+      "fullFormLink": "詳しい戦略フォームはこちら →",
+      "name": "お名前*",
+      "email": "メール*",
+      "message": "メッセージ",
+      "termsLink": "利用規約とプライバシーポリシー",
+      "sending": "送信中…",
+      "consent": "送信すると、<link>利用規約とプライバシーポリシー</link>に同意したものとみなされます。"
+    },
+    "EngageTabs": {
+      "servicesLabel": "サービス"
+    },
+    "EngineDashboard": {
+      "caption": "稼働中のキャンペーン構成",
+      "campaign": "キャンペーン",
+      "spend": "広告費"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "ほかにご質問はありますか？"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "対応プラットフォーム",
+      "howWeWork": "進め方"
+    },
+    "IntroHero": {
+      "introduction": "はじめに"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · 過去7日間",
+      "pauseVideo": "動画を一時停止",
+      "playVideo": "動画を再生"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Adocial ご担当者様、月額広告費 {spend}・目標 ROAS {roas}x でのプランを相談したいです。",
+      "monthlyAdSpend": "月間広告費",
+      "perMonth": "{amount} / 月",
+      "targetRoas": "目標 ROAS",
+      "monthlyManagementFee": "月額運用手数料",
+      "typicalAgency": "一般的な代理店（広告費の {rate}%）",
+      "adocialFlatFee": "Adocial の定額料金",
+      "feeSummary": "この予算で代理店手数料 15% の場合は <strong>{agencyFee}/月</strong>。Adocial は定額 <strong>{flatFee}/月</strong> なので、毎月約 <brand>{saving}</brand> を成果の出ている広告に再投資できます。",
+      "projectedMonthlyReturns": "月間リターン予測",
+      "estimatedGrossSales": "推定総売上",
+      "marginLift": "広告費差引後の利益増",
+      "returnPerDollar": "広告費 $1 あたりのリターン",
+      "feeSavedVsAgency": "15% 代理店比の削減額",
+      "feeSavedPerYear": "年間の手数料削減額"
+    },
+    "ServicesStack": {
+      "readMore": "詳しく見る"
+    },
+    "VideoButton": {
+      "closeVideo": "動画を閉じる"
+    },
+    "WhySection": {
+      "typicalAgencies": "一般的な代理店",
+      "typicalAgenciesSr": "一般的な代理店："
+    },
+    "SiteHeader": {
+      "siteNavigation": "サイトナビゲーション",
+      "primaryNavigation": "メインナビゲーション",
+      "home": "Adocial ホーム",
+      "openMenu": "メニューを開く",
+      "closeMenu": "メニューを閉じる",
+      "letsTalk": "相談する"
+    },
+    "ThemeToggle": {
+      "light": "ライト",
+      "dark": "ダーク",
+      "system": "システム",
+      "ariaLabel": "テーマ：{name}。{next} に切り替え",
+      "title": "テーマ：{name}"
+    },
+    "FooterClient": {
+      "backToTop": "ページの先頭へ"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google 広告",
+      "email": "メール",
+      "newsletterLabel": "広告アカウント無料診断。メールアドレスをご入力ください。",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "フォームを開いています…",
+      "mark": "月額 $300 から · 縛りなし",
+      "aside": "対応地域 US · UK · AU",
+      "auditCta": "無料診断。",
+      "talkCta": "相談する。",
+      "chat": "whatsapp",
+      "privacy": "プライバシー",
+      "terms": "利用規約",
+      "copyright": "© {year} Adocial",
+      "bookCall": "相談を予約"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "ページの先頭へ",
+      "home": "{name} ホーム",
+      "copyAddress": "{email} をコピー",
+      "copyEmail": "メールをコピー",
+      "emailCopied": "メールをコピーしました",
+      "onTheList": "登録が完了しました",
+      "subscribe": "登録する",
+      "localTime": "現地時間 · {zone}",
+      "repin": "ピンを留め直す：新しい切り口に",
+      "pullPin": "ピンを外す"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "{hub} から {count} 本のルートが伸びる地球儀",
+      "noteFrom": "{hub} から {note}",
+      "route": "{hub} から {place} へ"
+    },
+    "ContactPage": {
+      "errorMissing": "お名前と勤務先メールアドレスを入力してください。",
+      "errorInvalidEmail": "有効なメールアドレスを入力してください。",
+      "successToast": "戦略相談のお申し込みを受け付けました。24時間以内にご返信します。",
+      "successBody": "<strong>{name}</strong> 様、ありがとうございます。Adocial のシニアメディアバイヤーが貴社の収益構造を確認し、24時間以内に <strong>{email}</strong> 宛てにご連絡いたします。",
+      "chatWhatsApp": "WhatsApp でチャット",
+      "sendAnother": "別の申し込みを送信",
+      "nameLabel": "お名前",
+      "namePlaceholder": "山田 花子",
+      "emailLabel": "勤務先メールアドレス",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "ウェブサイト",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "月間広告予算",
+      "goalsLabel": "目標",
+      "goalsPlaceholder": "目標について簡単にお聞かせください…",
+      "required": "必須",
+      "sending": "送信中…"
+    },
+    "LegalPage": {
+      "eyebrow": "インフォメーション",
+      "heading": "法的情報とプライバシー",
+      "copy": "{legalName} がお客様のデータ、広告アカウント、契約をどのように取り扱うかについて。",
+      "sections": {
+        "privacy": {
+          "title": "1. プライバシー",
+          "body": "Adocial が収集するのは、戦略相談フォームやお問い合わせフォームからお客様が任意で送信されたビジネス上の連絡先情報のみです。クライアントの連絡先情報や広告パフォーマンスデータを第三者に販売・貸与・共有することは一切ありません。"
+        },
+        "ownership": {
+          "title": "2. アカウントの所有権とデータセキュリティ",
+          "body": "広告アカウント、ピクセル、クリエイティブ素材への完全な管理者権限は、常にお客様が保持します。アクセスは各プラットフォーム公式のパートナー権限で付与され、パスワードを共有することはありません。"
+        },
+        "terms": {
+          "title": "3. 契約条件",
+          "body": "12か月の長期縛りはありません。透明性のある成果物とともに 30日ごとの自動更新契約で運用し、毎月信頼にお応えします。"
+        },
+        "contact": {
+          "title": "4. お問い合わせ",
+          "body": "プライバシーに関するご質問、データ削除のご依頼、パートナー条件については {email} までご連絡ください。"
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "含まれないもの："
+    },
+    "HeroSection": {
+      "principlesLabel": "私たちの運用原則"
+    },
+    "NotFoundView": {
+      "eyebrow": "エラー",
+      "heading": "ページが見つかりません",
+      "copy": "お探しのページは存在しないか、移動した可能性があります。",
+      "backHome": "ホームに戻る"
+    },
+    "ServicesSection": {
+      "bookCall": "無料の戦略相談を予約"
+    },
+    "StatementReveal": {
+      "label": "私たちの仕事",
+      "accentWords": "適切な人 質の高いリード 明確な意思決定"
+    },
+    "StepsSection": {
+      "eyebrow": "リアルタイム実行パイプライン",
+      "heading": "診断から拡大まで。",
+      "deliverable": "成果物"
+    },
+    "StrategySection": {
+      "visualLabel": "Adocial の成長システム：オーディエンス、キャンペーン、計測、最適化",
+      "growthSystem": "成長<br></br>システム"
+    },
+    "ServiceRows": {
+      "label": "サービス"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta 広告",
+        "google": "Google 広告",
+        "tracking": "計測と最適化"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "前の柱",
+      "next": "次の柱",
+      "listLabel": "私たちの支援体制",
+      "show": "{title} を表示",
+      "learnMore": "詳しく見る"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "プロセスのステップ",
+      "previous": "前のステップ",
+      "next": "次のステップ",
+      "deliverable": "成果物",
+      "outcome": "成果"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google 広告",
+        "spec": "検索広告と Performance Max",
+        "tag": "購買意欲が高い"
+      },
+      {
+        "name": "Meta 広告",
+        "spec": "Advantage+ と拡大",
+        "tag": "ボリュームと拡大"
+      },
+      {
+        "name": "Instagram 広告",
+        "spec": "リールとビジュアル",
+        "tag": "ブランドの勢い"
+      },
+      {
+        "name": "YouTube 広告",
+        "spec": "動画アクションキャンペーン",
+        "tag": "高 LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "D2C EC",
+        "lift": "売上 +1,180%",
+        "title": "Advantage+ と CAPI で月 $50k の壁を突破",
+        "client": "Nordic Home & Decor",
+        "challenge": "iOS アップデート後のシグナル損失 40% と広告疲れで、ROAS 1.9x から伸び悩んでいました。",
+        "solution": "Cloudflare 上でサーバーサイド CAPI を再構築し、7日間の UGC フックスプリントを実施、Advantage+ の予算を拡大しました。",
+        "metrics": [
+          {
+            "label": "月間広告費"
+          },
+          {
+            "label": "全体 ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "月間売上"
+          }
+        ],
+        "quote": "Adocial のおかげで、月間広告費を5倍にしながら ROAS が 1.9x から 4.4x に。しかもすべて自社の Meta Business Portfolio 内での運用です。",
+        "author": "Marcus Vance",
+        "role": "Nordic Home 創業者兼 CEO"
+      },
+      {
+        "sector": "D2C アパレル",
+        "lift": "黒字広告費 +417%",
+        "title": "9:16 リール UGC テストで全体純利益が3倍に",
+        "client": "Aura Apparel Co.",
+        "challenge": "汎用的なカタログ静止画広告で CPC が高く、コンバージョンも低迷。",
+        "solution": "クリエイティブ予算をすべて 9:16 のクリエイター UGC フックスプリントに移し、CAPI のイベント重複排除を導入。",
+        "metrics": [
+          {
+            "label": "月間広告費"
+          },
+          {
+            "label": "全体 ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "初回注文 AOV"
+          }
+        ],
+        "quote": "不安定だった ROAS 1.8x が、揺るぎない 4.1x に。財務面も完全に見える化されました。",
+        "author": "Elena Gomez",
+        "role": "Aura Apparel CMO"
+      },
+      {
+        "sector": "B2B SaaS",
+        "lift": "獲得単価 −64%",
+        "title": "購買意欲の高い検索に絞り込み、有効 CPA を 64% 削減",
+        "client": "TalentFlow Enterprise",
+        "challenge": "部分一致のクエリにより、デモ予約1件に $140 以上かかり、無断欠席率は 60%。",
+        "solution": "部分一致による無駄を排除し、除外キーワードを整備。スマート自動入札をデモ予約に最適化し、HubSpot と連携しました。",
+        "metrics": [
+          {
+            "label": "デモ単価"
+          },
+          {
+            "label": "リード出席率"
+          },
+          {
+            "label": "パイプライン価値",
+            "before": "$80k/月",
+            "after": "$260k/月"
+          }
+        ],
+        "quote": "有効 CPA が $142 から $49 に下がり、ユニットエコノミクスが一変しました。営業カレンダーは5か月間ずっと埋まっています。",
+        "author": "Sarah Jenkins",
+        "role": "TalentFlow マーケティング担当 VP"
+      },
+      {
+        "sector": "B2B フィンテック",
+        "lift": "パイプライン ARR +518%",
+        "title": "Google 検索で商談予約が月18件から94件に",
+        "client": "LedgerPulse Global",
+        "challenge": "情報収集目的のクエリに予算が流れ、デモにつながっていませんでした。",
+        "solution": "完全一致の厳格な階層設計、意図の低い検索の除外、CRM のオフライン売上イベント連携。",
+        "metrics": [
+          {
+            "label": "デモ予約数",
+            "before": "18/月",
+            "after": "94/月"
+          },
+          {
+            "label": "有効 CPA"
+          },
+          {
+            "label": "パイプライン ARR",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Adocial の Google 広告設計で質の低いリードがゼロになり、購買意欲の高い見込み客でパイプラインが埋まりました。",
+        "author": "Liam O'Connor",
+        "role": "LedgerPulse グロース責任者"
+      },
+      {
+        "sector": "ヘルス＆パフォーマンス",
+        "lift": "ROAS 4.8x を維持",
+        "title": "動画フックとダイナミッククリエイティブで高 LTV を拡大",
+        "client": "VitaPeak Nutrition",
+        "challenge": "クリエイティブが5日で疲弊し、CAC は 80% 上昇。",
+        "solution": "毎週のモジュール型クリエイティブテスト（フック3 × 本編2 × CTA 2）と、自動の疲弊ストップ。",
+        "metrics": [
+          {
+            "label": "クリエイティブ寿命",
+            "before": "5日",
+            "after": "28日",
+            "change": "5.6x"
+          },
+          {
+            "label": "購入 ROAS",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "初回注文の利益",
+            "before": "損益分岐",
+            "after": "純利益 +32%",
+            "change": "初日から"
+          }
+        ],
+        "quote": "毎週の Loom 診断は素晴らしいです。専任のパフォーマンスマーケティング VP がついているようです。",
+        "author": "David Chen",
+        "role": "VitaPeak 共同創業者"
+      },
+      {
+        "sector": "消費財・ウェルネス",
+        "lift": "顧客 CAC −48%",
+        "title": "訴求軸スプリントで新規顧客 CAC を 48% 削減",
+        "client": "PureBotanics Lab",
+        "challenge": "iOS のプライバシー変更で、新規顧客獲得が赤字に。",
+        "solution": "サーバーサイド CAPI、訴求軸別の動画テスト、マルチタッチアトリビューション。",
+        "metrics": [
+          {
+            "label": "全体 CAC"
+          },
+          {
+            "label": "継続率"
+          },
+          {
+            "label": "総売上",
+            "before": "$32k/月",
+            "after": "$148k/月"
+          }
+        ],
+        "quote": "約束どおりのものを届けてくれました。広告アカウントへのフルアクセス、無駄のない運用、そして本物の売上成長です。",
+        "author": "Sophia Sterling",
+        "role": "PureBotanics 代表取締役"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "クライアント",
+      "headingLines": [
+        "Adocial を信頼し",
+        "より速く成長する",
+        "ブランドたち"
+      ],
+      "heading": "私たちを信頼するブランドが",
+      "headingMuted": "より速く成長しています。",
+      "segments": [
+        {
+          "title": "EC ブランド",
+          "copy": "実際の利益率をもとに設計した、オンラインストア向けの収益性の高い Meta・Google キャンペーン。"
+        },
+        {
+          "title": "地域ビジネス",
+          "copy": "競争の激しい地域市場で、サービス業に質の高いリードを安定してお届けします。"
+        },
+        {
+          "title": "急成長スタートアップ",
+          "copy": "広告による成長を停滞させず積み上げたいスタートアップに、戦略・ローンチ・毎週の最適化を提供。"
+        },
+        {
+          "title": "クリエイター・個人ブランド",
+          "copy": "リーチを広げ、ファンを育て、注目を売上に変える広告。"
+        },
+        {
+          "title": "SaaS 企業",
+          "copy": "ファネルデータに基づく集客で、購買意欲の高いトラフィックとトライアル登録を獲得。"
+        },
+        {
+          "title": "グローバル EC",
+          "copy": "現地向けクリエイティブと明快なレポートで、国をまたいで拡大するキャンペーン。"
+        },
+        {
+          "title": "デジタル商品・講座",
+          "copy": "講座、会員制サービス、デジタル商品を販売するローンチ型・常設型ファネル。"
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Adocial が選ばれる理由",
+      "heading": "ブラックボックスはゼロ。",
+      "copy": "何をテストしているのか、なぜ重要なのか、1ドルがどこに使われているのかを常に把握できます。",
+      "otherLabel": "（一般的な代理店）",
+      "oursLabel": "（Adocial）",
+      "other": [
+        "見せかけの指標",
+        "中身が見えない表計算",
+        "画一的なキャンペーン",
+        "12か月の長期契約",
+        "代理店が保有する広告アカウント"
+      ],
+      "ours": [
+        "意味のある成果と明快なレポート",
+        "毎週の Loom 動画解説",
+        "出稿前に戦略",
+        "30日ごとの自動更新契約",
+        "アカウントは100%お客様所有"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "平均2時間以内に返信"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "お問い合わせ",
+      "badge": "15分間の無料戦略レビュー",
+      "heading": "広告戦略について",
+      "headingMuted": "話しましょう。",
+      "panelHeading": "成長目標はありますか？達成までのプランを描きます。",
+      "panelCopy": "貴社のビジネスと、目指す姿をお聞かせください。",
+      "reach": [
+        {
+          "title": "チャットで相談",
+          "note": "平均2時間以内に返信。"
+        },
+        {
+          "title": "メールで相談",
+          "note": "ブリーフ、診断、ご質問はこちら。"
+        },
+        {
+          "title": "対応地域",
+          "note": "3つの地域のお客様に対応しています。"
+        }
+      ],
+      "helpLabel": "どのようなご相談ですか？",
+      "copy": "売り込みは一切ありません。単位あたりの利益を評価し、広告で貴社の商品を拡大できるかを判断します。",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "米国・カナダ (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "英国 (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "オーストラリア (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "ヨーロッパ・その他の地域"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta 広告（Facebook・Instagram）"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google 広告（検索・PMax）"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta と Google の両方"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "計測と CAPI の最適化"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / 月"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / 月"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / 月"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / 月（エンタープライズ）"
+        }
+      ],
+      "messagePlaceholder": "例：Meta の CPA を改善しつつ拡大したい、サーバーサイド CAPI を導入したい、購買意欲の高い Google 検索流入を獲得したい…",
+      "submit": "戦略相談を申し込む",
+      "trust": [
+        "パスワード共有なし",
+        "アカウントは100%お客様所有"
+      ],
+      "successTitle": "戦略相談のお申し込みを受け付けました"
+    },
+    "CTA": {
+      "eyebrow": "次のステージへ",
+      "heading": "広告費を",
+      "headingAccent": "もっと賢く使いませんか？",
+      "copy": "貴社のビジネスと目指していることをお聞かせください。より考え抜かれた広告アプローチがお役に立てるか、一緒に検討しましょう。",
+      "primary": "相談を始める",
+      "secondary": "Adocial にメール",
+      "guarantees": [
+        "15分の無料診断・義務なし",
+        "長期契約なし（30日単位）",
+        "アカウントは100%お客様所有"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial インテリジェンスエンジン",
+      "badge": "CAPI 稼働中",
+      "channels": [
+        "Meta 広告",
+        "Google 広告",
+        "CAPI シグナル"
+      ],
+      "kpis": [
+        {
+          "label": "30日間の広告費",
+          "note": "利益を確保して拡大"
+        },
+        {
+          "label": "売上",
+          "note": "ファーストパーティで検証"
+        },
+        {
+          "label": "全体 ROAS",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "ファネル全体"
+        },
+        {
+          "label": "マッチ品質",
+          "delta": "良好",
+          "note": "iOS による欠損ゼロ"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ ショッピング",
+          "detail": "上位動画フック8本",
+          "roas": "4.90x"
+        },
+        {
+          "name": "UGC 訴求スプリント #12",
+          "detail": "課題解決型 vs 開封型",
+          "roas": "4.15x"
+        },
+        {
+          "name": "MOFU / BOFU カタログ",
+          "detail": "30日閲覧 · 購入者除外",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "広告アカウントのデータは100%お客様のものです。広告費への上乗せはありません。"
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "よくある質問",
+      "heading": "こんな疑問を",
+      "headingAccent": "お持ちかもしれません。",
+      "copy": "ビジネスは一社一社異なります。ご一緒する際の始め方について、もう少し詳しくご紹介します。"
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "どの広告プラットフォームに対応していますか？",
+        "answer": "Adocial は Meta 広告（Facebook・Instagram）と Google 広告に特化し、成果を重視したアプローチの一環として、キャンペーンの計測と最適化も行います。"
+      },
+      {
+        "question": "どのような企業と取引していますか？",
+        "answer": "成長意欲のある中小企業、EC ブランド、サービス業の企業を主に支援しています。最初のご相談で、相性が合うかを確認します。"
+      },
+      {
+        "question": "広告費はどのくらいかけるべきですか？",
+        "answer": "市場、目標、商品、収益構造によって異なります。一律の数字ではなく、貴社の状況に合った現実的な初期予算をご提案します。"
+      },
+      {
+        "question": "成果はどのくらいで出ますか？",
+        "answer": "プラットフォーム、商品、オーディエンス、予算、計測の精度によって異なります。まず有用な基準値を確立し、初期のシグナルから学び、進捗を誠実にご報告します。"
+      },
+      {
+        "question": "広告アカウントへのアクセスはどう付与すればよいですか？",
+        "answer": "パスワードを共有する必要はありません。Meta Business Portfolio または Google 広告の MCC に、当社のパートナー ID をメディアバイヤー権限で招待していただくだけです。アカウントと予算の所有権はすべてお客様に残ります。"
+      },
+      {
+        "question": "月額 $300 の定額プランはどのような仕組みですか？",
+        "answer": "Adocial をリモートの広告運用担当として起用していただく形です。キャンペーンの構築、監視、テスト、最適化を行います。広告費は Meta または Google からお客様のカードに直接請求され、代理店の上乗せはなく、30日ごとの自動更新です。"
+      },
+      {
+        "question": "サーバーサイド CAPI は通常のピクセルと何が違いますか？",
+        "answer": "ブラウザのピクセルは、iOS 14.5 以降の仕様、広告ブロッカー、Cookie 制限により、コンバージョンデータの 30–45% を失います。サーバーサイド CAPI はお客様のサーバーから Meta と Google にファーストパーティのイベントを送信し、アトリビューションを回復させて全体の CAC を下げます。"
+      },
+      {
+        "question": "キャンペーンはどのくらいで開始できますか？",
+        "answer": "ヒアリングとアカウント診断の後、計測を検証し、3〜5営業日以内に新しいキャンペーン構成を公開します。"
+      },
+      {
+        "question": "どのように始めればよいですか？",
+        "answer": "メッセージを送るか、初回相談をご予約ください。貴社のビジネスを理解し、目標を話し合い、適切な次のステップをご提案します。"
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "ご相談はこちら",
+      "bio": "明快さ、徹底したテスト、予測可能な売上で成長志向のブランドを拡大する、考え抜かれたパフォーマンス広告。",
+      "navigation": [
+        {
+          "label": "サービス"
+        },
+        {
+          "label": "アプローチ"
+        },
+        {
+          "label": "実績"
+        },
+        {
+          "label": "料金"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta 広告（Facebook・IG）"
+        },
+        {
+          "label": "Google 検索・PMax"
+        },
+        {
+          "label": "YouTube アクション広告"
+        },
+        {
+          "label": "コンバージョン計測と CAPI"
+        }
+      ],
+      "tagline": "パフォーマンス広告エージェンシー",
+      "ctaHeading": "広告費を、測れる成長に変えましょう。",
+      "ctaLabel": "戦略相談を予約",
+      "statement": "Meta・Google 広告で成長する、いちばん明快な方法。",
+      "columns": [
+        {
+          "title": "サービス",
+          "links": [
+            {
+              "label": "Meta 広告（Facebook・IG）"
+            },
+            {
+              "label": "Google 検索・PMax"
+            },
+            {
+              "label": "YouTube アクション広告"
+            },
+            {
+              "label": "コンバージョン計測と CAPI"
+            }
+          ]
+        },
+        {
+          "title": "会社情報",
+          "links": [
+            {
+              "label": "私たちのアプローチ"
+            },
+            {
+              "label": "実績"
+            },
+            {
+              "label": "料金と ROI"
+            },
+            {
+              "label": "よくある質問"
+            },
+            {
+              "label": "私たちの考え方"
+            },
+            {
+              "label": "お問い合わせ"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "サービス"
+      },
+      {
+        "label": "アプローチ"
+      },
+      {
+        "label": "実績"
+      },
+      {
+        "label": "料金"
+      }
+    ],
+    "HERO": {
+      "badge": "パフォーマンス広告",
+      "headingLead": "広告費を",
+      "rotatingWords": [
+        {
+          "prefix": "より賢い",
+          "accent": "成長へ。"
+        },
+        {
+          "prefix": "本物の",
+          "accent": "売上へ。"
+        },
+        {
+          "prefix": "拡大と",
+          "accent": "利益へ。"
+        },
+        {
+          "prefix": "測れる",
+          "accent": "ROI へ。"
+        }
+      ],
+      "copy": "戦略的で成果重視の広告を通じて、成長志向の企業が適切な人に届き、質の高いリードを獲得し、より明確な意思決定ができるよう支援します。",
+      "primaryCta": {
+        "label": "無料の戦略相談を予約"
+      },
+      "secondaryCta": {
+        "label": "サービスを見る"
+      },
+      "video": {
+        "label": "動画を見る"
+      },
+      "note": "明快な戦略。考え抜かれたテスト。透明なレポート。",
+      "principles": [
+        "シグナル主導",
+        "テスト重視",
+        "人にわかりやすく"
+      ],
+      "trust": [
+        "Meta 認定メディアバイイング",
+        "Google Premier Partner",
+        "監査済み広告費 $3.4M 以上"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "世界中の成長ブランドに選ばれています"
+      },
+      "intro": {
+        "greeting": "Meta・Google 広告",
+        "lede": "クリックだけでなく、質の高いリードをもたらすパフォーマンス広告。"
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram Ads",
+          "YouTube Ads",
+          "TikTok Ads",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "質の高いリード",
+          "サーバーサイド CAPI",
+          "Shopify・CRM 連携",
+          "クリエイティブテスト",
+          "アトリビューション",
+          "ROAS",
+          "拡大"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "連携",
+        "heading": "広告を配信・計測する",
+        "headingMuted": "あらゆるプラットフォームに対応",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "約束を守る",
+        "headingMuted": "明確な契約条件。",
+        "promiseLabel": "Adocial の約束",
+        "headline": {
+          "label": "広告アカウント、ピクセル、クリエイティブはお客様のもの。すべて、ずっとお客様の手元に。"
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "サーバーサイド計測",
+            "tag": "稼働中"
+          },
+          {
+            "value": "毎週",
+            "label": "Loom で解説",
+            "tag": "わかりやすく"
+          },
+          {
+            "value": "ゼロ",
+            "label": "パスワード共有",
+            "tag": "安全"
+          },
+          {
+            "value": "お客様のカード",
+            "label": "予算は手元に",
+            "tag": "直接払い"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7日間",
+            "label": "クリエイティブスプリント"
+          },
+          {
+            "value": "30日",
+            "label": "自動更新契約"
+          },
+          {
+            "value": "2時間以内",
+            "label": "平均返信時間"
+          }
+        ],
+        "terms": [
+          {
+            "label": "広告アカウント、ピクセル、クリエイティブはお客様所有"
+          },
+          {
+            "value": "7日間",
+            "label": "新しい訴求とフックで回すクリエイティブスプリント"
+          },
+          {
+            "value": "30日",
+            "label": "自動更新契約。長期の縛りなし"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "チャネル",
+        "heading": "毎日運用している",
+        "headingMuted": "チャネル。"
+      },
+      "why": {
+        "eyebrow": "Adocial が選ばれる理由",
+        "heading": "ブランドが私たちを選び、",
+        "headingMuted": "続けてくれる理由とは？",
+        "sub": "必要なものすべてを、ひとつの場所に。"
+      },
+      "offer": {
+        "eyebrow": "提供サービス",
+        "heading": "3つのサービス。",
+        "headingMuted": "ひとつの成長システム。"
+      },
+      "process": {
+        "eyebrow": "進め方",
+        "heading": "診断から",
+        "headingMuted": "拡大まで。",
+        "tags": [
+          "診断",
+          "戦略",
+          "ローンチ",
+          "拡大"
+        ],
+        "stat": {
+          "label": "シグナル精度",
+          "text": "サーバーサイド CAPI で検証済み。"
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "4つのステージ",
+            "title": "診断から拡大まで、ひとつのチームで"
+          },
+          "toolkit": {
+            "eyebrow": "02 · 4〜5日目",
+            "title": "戦略と設計"
+          },
+          "audit": {
+            "eyebrow": "01 · 1〜3日目",
+            "title": "診断と分析",
+            "note": "初週で無駄を特定"
+          },
+          "signal": {
+            "eyebrow": "03 · 毎週のスプリント",
+            "title": "ローンチとシグナル検証"
+          },
+          "report": {
+            "eyebrow": "04 · 継続",
+            "title": "拡大・最適化・レポート",
+            "badge": "毎週 Loom"
+          },
+          "video": {
+            "eyebrow": "実際の動き",
+            "title": "稼働中のキャンペーン"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "ご契約",
+        "heading": "シンプルで",
+        "headingMuted": "透明な契約。",
+        "priceLead": "定額運用",
+        "priceStrong": "$300/月〜",
+        "priceUnit": "/ 30日ごとの自動更新 · 広告費への上乗せなし",
+        "included": "含まれるもの：",
+        "note": "予算は市場、商品、収益構造によって異なります。ご相談時に現実的なスタート地点をご提案します。",
+        "cta": "相談を予約"
+      },
+      "insights": {
+        "cta": "相談する"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "知っておきたい",
+        "headingMuted": "すべてのこと。",
+        "asideTitle": "お探しの情報がありますか？",
+        "asideCopy": "良いキャンペーンは明確な戦略から始まります。貴社の戦略について話しましょう。",
+        "asideCta": "相談を予約",
+        "emailLead": "メールをご希望の方はこちら：",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "お問い合わせ",
+        "heading": "どのようなことで",
+        "headingMuted": "お手伝いできますか？",
+        "interestLabel": "興味のあるサービス",
+        "submit": "メッセージを送信",
+        "consent": "送信すると、以下に同意したものとみなされます："
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "すべての事例を見る"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "私たちの仕事",
+      "heading": "3つのサービス。",
+      "headingMuted": "ひとつの成長システム。",
+      "cta": {
+        "label": "すべてのサービスを見る"
+      },
+      "short": {
+        "meta": "目標に合わせて設計する Facebook・Instagram キャンペーン。",
+        "google": "賢い入札で、購買意欲の高い検索を獲得。",
+        "tracking": "信頼できるサーバーサイド CAPI とレポート。"
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "意味のある計測",
+        "title": "数字に、もっと明快なストーリーを語らせる。",
+        "text": "良いレポートは、何が起きたのか、それが何を意味するのか、次に何をテストすべきかを理解する助けになります。",
+        "chips": [
+          "何が起きたか",
+          "何を意味するか",
+          "次に何を試すか"
+        ]
+      },
+      {
+        "label": "目的のあるテスト",
+        "title": "クリエイティブは当て推量ではなく、対話です。",
+        "text": "明確な仮説を検証し、人々の反応から学び、その知見で次の改善をより強くします。",
+        "chips": [
+          "メッセージ",
+          "オーディエンス",
+          "学び"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "私たちの考え方",
+      "heading": "クリックの先へ。",
+      "headingAccent": "本当に大切なものに近づく。",
+      "copy": "キャンペーンの細部を全体像につなげます。顧客の意図、役立つクリエイティブ、そしてビジネスを前進させる意思決定です。"
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "広告費を、より賢い成長へ。",
+        "cta": "戦略相談を予約"
+      },
+      "/services": {
+        "title": "Meta、Google、サーバーサイド計測をまとめて一貫運用。",
+        "cta": "サービスを見る"
+      },
+      "/approach": {
+        "title": "診断、構築、ローンチ、拡大。ROAS のためのプロセス。",
+        "cta": "アプローチを見る"
+      },
+      "/results": {
+        "title": "6つのアカウント。導入前後のリアルな数値。",
+        "cta": "実績を見る"
+      },
+      "/pricing": {
+        "title": "月額 $300 の定額、または広告費の 10-15%。上乗せなし。",
+        "cta": "料金と ROI を見る"
+      },
+      "/contact": {
+        "title": "目標をお聞かせください。2時間以内に返信します。",
+        "cta": "相談を始める"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "ホーム"
+      },
+      {
+        "label": "サービス"
+      },
+      {
+        "label": "アプローチ"
+      },
+      {
+        "label": "実績"
+      },
+      {
+        "label": "料金"
+      },
+      {
+        "label": "お問い合わせ"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "広告はスクロールで流される。",
+        "あなたの広告は違う。"
+      ],
+      "copy": "Meta・Google 広告を無料で診断します。売り込みはありません。",
+      "primary": {
+        "label": "無料相談を予約"
+      },
+      "secondary": {
+        "label": "まずは実績を見る"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "公式広告ネットワーク",
+      "copy": "成果の出るチャネル全体で、一貫したデータドリブンな戦略を"
+    },
+    "PLATFORM_TRUST": [
+      "サーバーサイド CAPI とファーストパーティシグナル",
+      "Meta 認定・Google Premier のバイヤー",
+      "マルチタッチアトリビューションで二重計上ゼロ"
+    ],
+    "PRICING": {
+      "eyebrow": "明瞭な料金",
+      "heading": "予測できる投資。",
+      "headingMuted": "広告費への上乗せゼロ。",
+      "copy": "当社のメディアバイヤーを Meta または Google 広告アカウントに招待してください。アカウント内で構築・テスト・最適化を行い、広告費はお客様のカードから直接支払われます。",
+      "plans": [
+        {
+          "kicker": "月額定額",
+          "name": "専任広告マネージャー",
+          "unit": "/ 月",
+          "blurb": "Meta または Google 広告アカウント内で直接作業する、リモートの広告運用担当者。",
+          "features": [
+            "Meta（FB・IG）または Google 広告に管理者として追加",
+            "あらゆるキャンペーン：リード、販売、WhatsApp チャット、電話、トラフィック",
+            "広告費は100%お客様のカードに請求、上乗せなし",
+            "ターゲティング、広告文、クリエイティブ設定、CAPI 計測",
+            "毎日の監視、予算調整、成果の低い広告の停止",
+            "WhatsApp または Loom での週次レポートと動画診断",
+            "30日ごとの自動更新。いつでも解約・一時停止可能"
+          ],
+          "cta": "専任マネージャーに依頼"
+        },
+        {
+          "kicker": "成果連動",
+          "name": "パフォーマンスパートナー",
+          "unit": "/ 広告費",
+          "blurb": "広告費の規模に連動した、柔軟なパートタイム運用。",
+          "features": [
+            "実際の月間広告費に応じて 10–15% をお支払い",
+            "Meta または Google アカウント内でフル運用",
+            "広告費はお客様の支払い方法に直接請求",
+            "フルファネル：新規開拓、リターゲティング、類似オーディエンス",
+            "クリエイティブ、フック、訴求軸の継続テスト",
+            "成果の出ている広告セットへ毎日予算を配分",
+            "WhatsApp での優先ダイレクトサポート"
+          ],
+          "cta": "パフォーマンス契約を始める",
+          "badge": "おすすめ"
+        }
+      ],
+      "guarantees": [
+        "広告アカウントは100%お客様所有",
+        "予算はお客様のカードで管理",
+        "30日ごとの自動更新契約",
+        "毎週の透明なレポート"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Adocial のオペレーティングシステム",
+      "heading": "考え抜かれた仕事を。",
+      "headingAccent": "一歩ずつ、緻密に。",
+      "copy": "何をテストしているのか、なぜ重要なのか、1ドルがどこに使われているのかを常に把握できます。見せかけの指標も、中身の見えない表計算も、ブラックボックスもありません。",
+      "cta": {
+        "label": "目標について相談する"
+      },
+      "capacity": "今月は新規パートナーを2社まで受付中"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "アカウント所有権100%",
+        "unit": "パーセントがお客様のもの",
+        "note": "完全な管理者権限",
+        "value": "常に",
+        "text": "広告アカウント、ピクセル、クリエイティブ素材への完全な管理者権限を、常にお客様が保持します。"
+      },
+      {
+        "title": "毎週の Loom 動画ブリーフ",
+        "unit": "毎週の動画",
+        "note": "Loom で解説",
+        "value": "毎週",
+        "text": "毎週、担当メディアバイヤーが指標と次のテストについて率直に解説する動画を収録します。"
+      },
+      {
+        "title": "7日間のクリエイティブスプリント",
+        "unit": "日 / スプリント",
+        "note": "新しいクリエイティブを毎",
+        "value": "7日",
+        "text": "新しい訴求、フック、フォーマットを7日ごとに投入し、クリエイティブを改善し続けます。"
+      },
+      {
+        "title": "専任シニアバイヤー",
+        "unit": "シニアバイヤーが担当",
+        "note": "若手への丸投げなし",
+        "value": "1対1",
+        "text": "シニアメディアバイヤー1名がアカウントを一貫して担当します。若手への丸投げも、窓口担当を挟むこともありません。"
+      },
+      {
+        "title": "長期の縛りなし",
+        "unit": "か月の契約縛り",
+        "note": "自動更新契約",
+        "value": "30日",
+        "text": "12か月の長期縛りはありません。30日ごとの自動更新契約で運用し、毎月信頼にお応えします。"
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "1〜3日目",
+        "title": "診断と分析",
+        "summary": "予算の無駄と、隠れた拡大余地を見つけます。",
+        "deliverable": "24項目の診断と成長ロードマップ",
+        "outcome": "広告費の 20–35% の無駄を特定",
+        "points": [
+          "無駄な広告費とピクセルの状態を診断",
+          "全体 CAC と損益分岐 ROAS のモデル化",
+          "競合クリエイティブの徹底分析",
+          "アクセスは招待制、パスワード不要"
+        ],
+        "description": "過去の広告費、ピクセルの状態、CAC のベンチマーク、クリエイティブの履歴を分析し、どこで予算が無駄になっているか、どこにすぐ拡大できる余地があるかを正確に特定します。"
+      },
+      {
+        "timing": "4〜5日目",
+        "title": "戦略と設計",
+        "summary": "ユニットエコノミクスに基づくフルファネル構成。",
+        "deliverable": "マルチプラットフォーム成長マップ",
+        "outcome": "3〜5営業日でキャンペーン公開",
+        "points": [
+          "Meta と Google にまたがるフルファネル構成",
+          "オーディエンス除外と訴求軸の設計",
+          "利益率に合わせたテスト予算",
+          "Shopify、HubSpot、CRM との連携を計画"
+        ],
+        "description": "Meta と Google にまたがるフルファネルのキャンペーン構成を設計し、オーディエンス除外、独自の訴求軸、ユニットエコノミクスに合わせたテスト予算を設定します。"
+      },
+      {
+        "timing": "毎週のスプリント",
+        "title": "ローンチとシグナル検証",
+        "summary": "信頼できるサーバーサイド計測で公開します。",
+        "deliverable": "Cloudflare CAPI + GTM サーバーコンテナ",
+        "outcome": "イベントマッチ率 99.4%",
+        "points": [
+          "Meta と Google のサーバーサイド CAPI",
+          "イベント重複排除、EMQ 9.0 以上",
+          "7日間スプリント：フック3 × 本編2 × CTA 2",
+          "3秒で惹きつけるフック設計"
+        ],
+        "description": "すべてのキャンペーンは、シグナル精度100%を検証したファーストパーティの CAPI サーバー計測とともに開始します。コンバージョンにつながる訴求を投入し、アルゴリズムの学習データを蓄積します。"
+      },
+      {
+        "timing": "継続",
+        "title": "拡大・最適化・レポート",
+        "summary": "負けを止め、勝ちを伸ばし、毎週わかりやすく報告。",
+        "deliverable": "毎週の Loom 診断 + Slack ポータル",
+        "outcome": "クリエイティブ寿命が3倍に",
+        "points": [
+          "予算は 15–20% ずつ段階的に拡大",
+          "疲弊ストップで成果の低い広告を早期停止",
+          "Google での入札上限と除外キーワード",
+          "実数値を解説する10分間の Loom"
+        ],
+        "description": "利益の出ない広告セットはすぐに停止し、成果の出ているフックに集中投資。専門用語を使わない透明な指標で、毎週 Loom の動画解説をお届けします。"
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "検証済みの成果",
+      "heading": "クライアントアカウントで",
+      "headingMuted": "記録された実績。",
+      "copy": "すべてのキャンペーンはクライアント自身の広告アカウント内で運用しているため、以下の数値はすべてクライアントが確認できます。",
+      "challengeLabel": "課題",
+      "solutionLabel": "解決策",
+      "filters": [
+        "すべて",
+        "D2C EC",
+        "B2B リード獲得",
+        "消費者ブランド"
+      ],
+      "cta": "広告アカウントを無料診断",
+      "ownership": "データ、ピクセル、コンバージョン、クリエイティブはすべてお客様の資産です。"
+    },
+    "ROI": {
+      "eyebrow": "ROI シミュレーター",
+      "heading": "リターンを予測",
+      "headingMuted": "隠れた上乗せなしで。",
+      "copy": "月間予算と目標 ROAS を設定すると、予測売上、利益の増加、そして月額 $300 の定額が 15% の代理店手数料と比べてどれだけ節約になるかがわかります。",
+      "roas": {
+        "marks": [
+          "2.5x 損益分岐",
+          "4.2x Adocial 平均",
+          "6.0x 大規模拡大"
+        ]
+      },
+      "cta": "WhatsApp でこのプランを作成",
+      "note": "予測値はあくまで参考であり、成果を保証するものではありません。"
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Meta 広告運用",
+        "description": "考え抜かれたターゲティング、クリエイティブの検証、ビジネス目標に沿ったキャンペーンで、Facebook と Instagram の適切な人に届けます。",
+        "summary": "フルファネルのキャンペーン設計、ダイナミッククリエイティブのテスト、購買意欲の高いオーディエンスのセグメント化、Meta エコシステム全体でのアルゴリズムを活用した拡大。",
+        "linkLabel": "Meta 広告を見る",
+        "tags": [
+          "フルファネル設計",
+          "ダイナミッククリエイティブ",
+          "オーディエンス分析"
+        ],
+        "points": [
+          "フルファネルのオーディエンスセグメント",
+          "フック・本編・CTA のダイナミックテスト",
+          "疲弊ストップと予算ペース管理",
+          "ネイティブ 9:16 リールと UGC の型"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "平均 ROAS"
+          },
+          {
+            "label": "スプリントごとのフック × 訴求"
+          }
+        ]
+      },
+      {
+        "number": "02 / 検索",
+        "title": "Google 広告運用",
+        "description": "的を絞った検索キャンペーン、賢いキーワード判断、入札とランディングページの継続的な最適化で、購買意欲が高まった瞬間の顧客に届けます。",
+        "summary": "購買意欲の高い検索の獲得、除外キーワードの精緻化、スマート自動入札の最適化、リード獲得のための商用オーディエンス設計。",
+        "linkLabel": "Google 広告を見る",
+        "tags": [
+          "購買意欲の高い検索",
+          "除外キーワード設計",
+          "スマート自動入札"
+        ],
+        "points": [
+          "除外キーワードで部分一致の無駄をカット",
+          "完全一致の階層で質の低いクエリを除外",
+          "検索・マップ・YouTube の Performance Max",
+          "目標 CPA・目標 ROAS でのスマート自動入札"
+        ],
+        "stats": [
+          {
+            "label": "完全一致の品質スコア"
+          },
+          {
+            "label": "低品質クエリへの支出"
+          }
+        ]
+      },
+      {
+        "number": "03 / インテリジェンス",
+        "title": "計測と最適化",
+        "description": "明快な計測、役立つレポート、構造化されたテスト、データに基づく具体的な次の一手で、何が効いているかを把握できます。",
+        "summary": "サーバーサイド コンバージョン API の導入、マルチタッチのイベント検証、iOS によるデータ欠損ゼロ、データに基づく予算判断のための構造化テスト。",
+        "linkLabel": "最適化を見る",
+        "tags": [
+          "サーバーサイド CAPI",
+          "マルチタッチ検証",
+          "構造化テスト"
+        ],
+        "points": [
+          "広告ブロッカーや iOS に左右されないファーストパーティのサーバートークン",
+          "マルチタッチの重複排除で二重計上なし",
+          "Shopify、HubSpot、CRM のオフラインイベント",
+          "お客様のアカウント内からの毎週の Loom 診断"
+        ],
+        "stats": [
+          {
+            "label": "イベントマッチ品質"
+          },
+          {
+            "value": "38ms",
+            "label": "サーバー CAPI のレイテンシ"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "はじめましょう",
+      "headingLead": "広告費を",
+      "headingAccent": "拡大する",
+      "headingTail": "準備はできていますか？",
+      "copy": "自社所有のアカウントで、毎週報告するチームとともに、測れる成長を目指すなら、ここが最適な場所です。",
+      "cta": {
+        "label": "30分の相談を予約"
+      },
+      "kicker": [
+        "30日ごとの自動更新",
+        "広告費への上乗せなし",
+        "広告アカウントはお客様所有"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "私たちの仕事",
+      "heading": "良い広告は偶然ではありません。",
+      "headingAccent": "意図をもって作られます。",
+      "copy": "最初のクリックから意味のあるアクションまで、戦略、クリエイティブテスト、計測をひとつにし、すべての判断をより確かなものにします。"
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "サービス",
+      "heading": "3つのサービス。",
+      "headingMuted": "ひとつの成長システム。",
+      "copy": "Meta、Google、サーバーサイド計測を、同じチームがひとつのプランとして運用します。",
+      "cta": "相談を予約",
+      "clientsCta": {
+        "title": "自社に合うかわからない方へ",
+        "text": "貴社のビジネスについてお聞かせください。広告が有効かどうか、正直にお伝えします。"
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "ひとつの Advantage+ プラン"
+      },
+      "google": {
+        "badge": "デモ +422%",
+        "source": "LedgerPulse Global · Google 検索"
+      },
+      "tracking": {
+        "badge": "全体 ROAS 4.4x",
+        "source": "Nordic Home & Decor · サーバーサイド CAPI"
+      },
+      "reporting": {
+        "title": "レポートと拡大",
+        "description": "どのサービスも行き着く先は同じです。5分で読める週次レポートと、次の1ドルをどこに使うかの明確な判断。",
+        "tags": [
+          "毎週の透明なレポート",
+          "予算再配分の判断",
+          "実証済みのものだけ拡大"
+        ],
+        "rows": [
+          {
+            "label": "月間広告費"
+          },
+          {
+            "label": "全体 ROAS"
+          },
+          {
+            "label": "月間売上"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90日間"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — 広告費を、より賢い成長へ",
+      "tagline": "成長志向の企業のためのパフォーマンス広告",
+      "description": "Adocial は、米国・英国・カナダ・オーストラリアをはじめとする各国の成長志向の企業に向けて、戦略的な Meta・Google 広告で質の高いリードを獲得し、売上の拡大を支援します。",
+      "ogDescription": "米国・英国・カナダ・オーストラリアの成長志向の企業に向けた、成果重視の戦略的な広告運用。",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "パフォーマンス広告代理店",
+        "Meta 広告運用",
+        "Google 広告運用",
+        "米国 運用型広告代理店",
+        "Facebook 広告 英国 カナダ オーストラリア",
+        "コンバージョン率最適化",
+        "サーバーサイド CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Adocial の違い",
+      "heading": "すべてのクリックに、物語がある。",
+      "headingAccent": "それを理解しましょう。",
+      "copy": "広告は、すべての要素がつながったときに最も効果を発揮します。明確なオファー、適切なオーディエンス、役立つランディング体験、そして学びにつながる計測です。",
+      "coreLabel": "成長システム",
+      "nodes": [
+        {
+          "title": "オーディエンス",
+          "text": "目的をもって届ける"
+        },
+        {
+          "title": "キャンペーン",
+          "text": "テストして学ぶ"
+        },
+        {
+          "title": "計測",
+          "text": "大切なものを測る"
+        },
+        {
+          "title": "最適化",
+          "text": "知見で改善する"
+        }
+      ],
+      "features": [
+        {
+          "title": "出稿前に戦略",
+          "text": "画一的なキャンペーンではなく、ビジネス目標と顧客の意図から始めます。"
+        },
+        {
+          "title": "大切なものを測る",
+          "text": "見せかけの指標だけでなく、意味のある成果と明快なレポートに注目します。"
+        },
+        {
+          "title": "学び続け、改善し続ける",
+          "text": "構造化されたテストと定期的なレビューで、より根拠のある判断を。"
+        }
+      ]
+    }
+  }
+}

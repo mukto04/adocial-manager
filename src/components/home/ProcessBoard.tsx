@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { useTheme } from "@/components/providers/ThemeProvider";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { m, useReducedMotion } from "framer-motion";
 import {
@@ -33,7 +35,7 @@ import { Button, ArrowBadge } from "@/components/ui/button";
 import { RouteGlobe, type GlobeTheme, type Place } from "@/components/ui/route-globe";
 import { Container, SectionLabel } from "@/components/home/primitives";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
-import { HOME, PROCESS_INTRO } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * "How it works" bento (ScaleLab-style, measured from scalelab.framer.website
@@ -41,8 +43,6 @@ import { HOME, PROCESS_INTRO } from "@/data/siteData";
  * live visual over a caption bar (small uppercase eyebrow + title). Cards fade
  * in on view (0.9s); every visual then loops on its own clock.
  */
-
-const B = HOME.process.bento;
 
 /* ─── Card shell ─────────────────────────────────────────────────────── */
 
@@ -68,7 +68,7 @@ function BentoCard({
       whileInView={{ opacity: 1 }}
       viewport={{ once: true, margin: "0px 0px -80px 0px" }}
       transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: (index % 3) * 0.06 }}
-      className={cn("flex flex-col overflow-hidden rounded-[20px] border border-line bg-white", className)}
+      className={cn("flex flex-col overflow-hidden rounded-[20px] border border-line bg-paper", className)}
     >
       <div className="relative h-[260px] overflow-hidden bg-canvas bg-[radial-gradient(70%_80%_at_50%_45%,var(--brand-tint-soft)_0%,transparent_70%)] md:h-[300px]">
         {children}
@@ -87,6 +87,7 @@ function BentoCard({
 /* ─── 1 · Signal ring: arc spins once every 10s ─────────────────────── */
 
 function SignalRing() {
+  const { HOME } = useSiteData();
   const { value, label } = HOME.process.stat;
   const R = 74;
   const C = 2 * Math.PI * R;
@@ -95,9 +96,27 @@ function SignalRing() {
       {/* Speed-line burst behind the ring (white centre keeps the figure clean). */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-white bg-[url('/images/patterns/speed-lines.svg')] bg-cover bg-center"
+        className="absolute inset-0 bg-paper bg-[url('/images/patterns/speed-lines.svg')] bg-cover bg-center dark:hidden"
       />
-      <div className="relative h-[166px] w-[166px] rounded-full bg-white">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 hidden bg-canvas bg-[radial-gradient(70%_80%_at_50%_45%,var(--brand-tint-soft)_0%,transparent_72%)] dark:block"
+      >
+        <div
+          className="absolute inset-0 bg-brand-tint opacity-55"
+          style={{
+            maskImage: "url('/images/patterns/speed-lines.svg')",
+            WebkitMaskImage: "url('/images/patterns/speed-lines.svg')",
+            maskSize: "cover",
+            WebkitMaskSize: "cover",
+            maskPosition: "center",
+            WebkitMaskPosition: "center",
+            maskRepeat: "no-repeat",
+            WebkitMaskRepeat: "no-repeat",
+          }}
+        />
+      </div>
+      <div className="relative h-[166px] w-[166px] rounded-full bg-paper dark:shadow-[0_0_44px_-14px_rgba(39,95,235,0.3)]">
 
         <svg viewBox="0 0 166 166" className="absolute inset-0" aria-hidden="true">
           <circle cx="83" cy="83" r={R} fill="none" stroke="var(--line)" strokeWidth="8" />
@@ -131,10 +150,10 @@ function SignalRing() {
 
 /* ─── 2 · Stage avatars: name tooltip follows the hovered stage ─────── */
 
-/* Same order as HOME.process.tags. Cut-out art (white ground) sits inset so it isn't clipped by the circle. */
+/* Same order as HOME.process.tags. Transparent 3D cutouts sit inset inside circular stage medallions. */
 const STAGE_IMAGES: { src: string; cutout?: boolean }[] = [
   { src: "/images/process/stage-audit-report.webp", cutout: true },
-  { src: "/images/process/stage-strategy.webp", cutout: true },
+  { src: "/images/process/stage-strategy-idea.webp", cutout: true },
   { src: "/images/process/stage-launch.webp", cutout: true },
   { src: "/images/process/stage-scale-growth.webp", cutout: true },
 ];
@@ -142,6 +161,7 @@ const AVATAR = 96;
 const OVERLAP = 22;
 
 function StageAvatars() {
+  const { HOME } = useSiteData();
   const tags = HOME.process.tags;
   const [active, setActive] = useState(0);
   const step = AVATAR - OVERLAP;
@@ -173,8 +193,10 @@ function StageAvatars() {
               transition={{ type: "spring", stiffness: 380, damping: 28 }}
               style={{ left: i * step, width: AVATAR, height: AVATAR, zIndex: on ? 20 : 10 - Math.abs(i - active) }}
               className={cn(
-                "absolute top-0 overflow-hidden rounded-full border-4 border-white bg-white transition-shadow duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand",
-                on ? "shadow-[0_18px_36px_-14px_rgba(11,22,51,0.5)]" : "shadow-[0_12px_28px_-16px_rgba(11,22,51,0.45)]"
+                "absolute top-0 overflow-hidden rounded-full border-4 border-paper bg-paper transition-shadow duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:bg-[radial-gradient(circle_at_35%_28%,#1f3059_0%,#121c33_82%)]",
+                on
+                  ? "shadow-[0_18px_36px_-14px_rgba(11,22,51,0.5)] dark:shadow-[0_20px_38px_-12px_rgba(4,9,22,0.9)] dark:ring-1 dark:ring-brand/45"
+                  : "shadow-[0_12px_28px_-16px_rgba(11,22,51,0.45)] dark:shadow-[0_12px_28px_-14px_rgba(4,9,22,0.75)] dark:ring-1 dark:ring-white/10"
               )}
             >
               <span className="sr-only">{tag}</span>
@@ -183,7 +205,11 @@ function StageAvatars() {
                 alt=""
                 fill
                 sizes="120px"
-                className={cn(img.cutout ? "object-contain p-3" : "object-cover", "transition-[filter] duration-300", !on && "saturate-[0.65]")}
+                className={cn(
+                  img.cutout ? "object-contain p-3.5" : "object-cover",
+                  "transition-[filter,opacity] duration-300 dark:drop-shadow-[0_6px_12px_rgba(0,0,0,0.45)]",
+                  !on && "opacity-85 saturate-[0.75]"
+                )}
               />
             </m.button>
           );
@@ -219,7 +245,7 @@ function ToolkitMarquee() {
             aria-hidden="true"
           >
             {[...row, ...row, ...row].map((Icon, i) => (
-              <li key={i} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-ink-muted">
+              <li key={i} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-paper text-ink-muted">
                 <Icon className="h-[18px] w-[18px]" strokeWidth={1.7} />
               </li>
             ))}
@@ -244,6 +270,14 @@ const GLOBE_THEME: GlobeTheme = {
   text: "#275feb",
   muted: "#5b6478",
 };
+const GLOBE_THEME_DARK: GlobeTheme = {
+  ground: "transparent",
+  land: "#b4bdd0",
+  arc: "#6f97ff",
+  glow: "rgb(111 151 255 / 0.14)",
+  text: "#8fb0ff",
+  muted: "#8e98ad",
+};
 const GLOBE_HUB: Place = { name: "London", lon: -0.13, lat: 51.5 };
 const GLOBE_MARKETS: Place[] = [
   { name: "New York", lon: -74.0, lat: 40.71, note: "EST" },
@@ -258,19 +292,21 @@ const GLOBE_MARKETS: Place[] = [
 ];
 
 function AuditGlobe() {
+  const B = useSiteData().HOME.process.bento;
+  const dark = useTheme().resolved === "dark";
   return (
     <>
       <RouteGlobe
         hub={GLOBE_HUB}
         places={GLOBE_MARKETS}
-        theme={GLOBE_THEME}
+        theme={dark ? GLOBE_THEME_DARK : GLOBE_THEME}
         scale={0.6}
         offsetY={0.2}
         showFrom={false}
         startLon={-42}
         className="absolute inset-0"
       />
-      <span className="pointer-events-none absolute top-5 left-5 flex items-center gap-2 rounded-full border border-line bg-white/85 px-3 py-1 type-label-medium text-ink-secondary backdrop-blur-sm">
+      <span className="pointer-events-none absolute top-5 left-5 flex items-center gap-2 rounded-full border border-line bg-paper/85 px-3 py-1 type-label-medium text-ink-secondary backdrop-blur-sm">
         <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
         {B.audit.note}
       </span>
@@ -281,13 +317,15 @@ function AuditGlobe() {
 /* ─── 5 · Weekly report: line redraws every cycle, badge pops ───────── */
 
 function WeeklyReport() {
+  const B = useSiteData().HOME.process.bento;
+  const t = useTranslations("ui.ProcessBoard");
   const line = "M8 118 C40 112 52 96 78 92 S124 100 150 74 S200 54 228 40 S262 22 284 14";
   return (
     <div className="absolute inset-0 flex items-center justify-center px-8">
-      <div className="relative w-full max-w-[300px] rounded-2xl border border-line bg-white p-4 shadow-[0_18px_40px_-28px_rgba(11,22,51,0.4)]">
+      <div className="relative w-full max-w-[300px] rounded-2xl border border-line bg-paper p-4 shadow-[0_18px_40px_-28px_rgba(11,22,51,0.4)]">
         <div className="flex items-center justify-between">
-          <span className="type-label-medium text-ink-secondary">ROAS · last 7 days</span>
-          <span className="rounded-full bg-brand-tint px-2 py-0.5 type-label-medium text-brand-strong">{B.report.badge}</span>
+          <span className="type-label-medium text-ink-secondary">{t("roasLast7Days")}</span>
+          <span className="rounded-full bg-brand-tint px-2 py-0.5 type-label-medium text-brand-ink">{B.report.badge}</span>
         </div>
         <svg viewBox="0 0 292 128" className="mt-3 h-[110px] w-full" aria-hidden="true">
           {[32, 64, 96].map((y) => (
@@ -323,6 +361,8 @@ function WeeklyReport() {
 /* ─── 6 · Video card with a pause / play control ────────────────────── */
 
 function VideoCard({ index }: { index: number }) {
+  const B = useSiteData().HOME.process.bento;
+  const t = useTranslations("ui.ProcessBoard");
   const ref = useRef<HTMLVideoElement>(null);
   const reduce = useReducedMotion();
   const [playing, setPlaying] = useState(!reduce);
@@ -353,8 +393,8 @@ function VideoCard({ index }: { index: number }) {
         <button
           type="button"
           onClick={() => setPlaying((p) => !p)}
-          aria-label={playing ? "Pause video" : "Play video"}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ink text-white transition-colors hover:bg-brand-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          aria-label={playing ? t("pauseVideo") : t("playVideo")}
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-night text-white transition-colors hover:bg-brand-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
         >
           {playing ? <Pause className="h-4 w-4" fill="currentColor" /> : <Play className="h-4 w-4" fill="currentColor" />}
         </button>
@@ -380,8 +420,10 @@ function VideoCard({ index }: { index: number }) {
 /* ─── Section ───────────────────────────────────────────────────────── */
 
 export function ProcessBoard() {
+  const { HOME, PROCESS_INTRO } = useSiteData();
+  const B = HOME.process.bento;
   return (
-    <section className="relative bg-white py-20 md:py-28">
+    <section className="relative bg-paper py-20 md:py-28">
       <Container className="relative">
         <Reveal {...softReveal}>
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">

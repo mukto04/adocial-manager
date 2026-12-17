@@ -1,7 +1,7 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { ArrowIcon } from "@/components/ui/button";
-import { MENU_PREVIEWS } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { cn } from "@/lib/utils";
 
 /*
@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 
 const TONE = {
   deep: "bg-brand-deep",
-  ink: "bg-ink",
+  ink: "bg-night",
   strong: "bg-brand-strong",
 } as const;
 
@@ -25,6 +25,7 @@ export function MenuPreview({
   activeHref: string;
   onNavigate: () => void;
 }) {
+  const { MENU_PREVIEWS } = useSiteData();
   const entries = Object.entries(MENU_PREVIEWS);
   const current = MENU_PREVIEWS[activeHref] ? activeHref : "/";
 
@@ -76,7 +77,7 @@ export function MenuPreview({
                 <span className="block type-body-medium text-white">{p.title}</span>
                 <span className="mt-0.5 block type-label text-white/80">{p.cta}</span>
               </span>
-              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-ink transition-transform duration-300 group-hover:translate-x-0.5">
+              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-paper text-ink transition-transform duration-300 group-hover:translate-x-0.5">
                 <ArrowIcon />
               </span>
             </span>

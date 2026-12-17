@@ -1,7 +1,8 @@
 "use client"
 
 import * as React from "react"
-import Link from "next/link"
+import { useTranslations } from "next-intl"
+import { Link } from "@/i18n/navigation"
 
 /**
  * Pushpin Tear Footer — a site footer made as a torn poster. An electric-blue
@@ -57,9 +58,9 @@ export const XS: number[] = (() => {
 /** The lowest the ridge may climb at x, so it never crosses the poster's content. */
 export function ridgeFloor(x: number) {
   const d = Math.abs(x - 0.5)
-  if (d < 0.13) return 0.39
-  if (d < 0.25) return 0.43
-  return 0.5
+  if (d < 0.13) return 0.47
+  if (d < 0.25) return 0.51
+  return 0.57
 }
 
 export function makeTear(seed: number, n = RIDGE_N): Tear {
@@ -72,11 +73,11 @@ export function makeTear(seed: number, n = RIDGE_N): Tear {
     const x = XS[Math.min(i, XS.length - 1)]
     const d = Math.min(1, Math.abs(x - 0.5) * 2)
     // a mountain: lowest under the pin, falling away to both edges
-    const base = 0.43 + 0.3 * Math.pow(d, 1.35)
+    const base = 0.5 + 0.28 * Math.pow(d, 1.35)
     const wander = (0.022 * Math.sin(x * 7 + ph[0]) + 0.016 * Math.sin(x * 13 + ph[1]) + 0.01 * Math.sin(x * 29 + ph[2])) * (0.45 + 0.55 * d)
     const spike = r() < 0.16 ? 2.3 : 1
     const jag = (r() - 0.5) * 0.022 * spike
-    ys.push(Math.min(0.8, Math.max(ridgeFloor(x), base + wander + jag)))
+    ys.push(Math.min(0.84, Math.max(ridgeFloor(x), base + wander + jag)))
     rim.push(1.2 + r() * 3.6)
     // rips from the pin outwards
     lag.push(Math.min(0.48, d * 0.4 + 0.04 + 0.03 * Math.sin(x * 23 + ph[1]) + r() * 0.012))
@@ -216,6 +217,8 @@ export type PushpinTearFooterProps = {
   /** Two links either side of the wordmark. */
   sideLinks?: IconLink[]
   copyright?: string
+  /** Extra control shown after the copyright (e.g. a language switcher). */
+  footExtra?: React.ReactNode
   credit?: string
   handle?: TearLink
   sheet?: string
@@ -233,14 +236,14 @@ export type PushpinTearFooterProps = {
 const P = { fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" } as const
 
 function Icon({ name }: { name: IconName | "chevL" | "copy" | "squiggle" | "arrow" | "check" }) {
-  const svg = (children: React.ReactNode, filled?: boolean) => (
-    <svg viewBox="0 0 24 24" className="tpf-ico" aria-hidden="true" {...(filled ? { fill: "currentColor" } : P)}>
+  const svg = (children: React.ReactNode, filled?: boolean, dir?: boolean) => (
+    <svg viewBox="0 0 24 24" className={dir ? "tpf-ico tpf-dir" : "tpf-ico"} aria-hidden="true" {...(filled ? { fill: "currentColor" } : P)}>
       {children}
     </svg>
   )
   switch (name) {
     case "chevL": return svg(<path d="M14.5 5.5 8 12l6.5 6.5" />)
-    case "arrow": return svg(<path d="M5 12h13M13 6.5 18.5 12 13 17.5" />)
+    case "arrow": return svg(<path d="M5 12h13M13 6.5 18.5 12 13 17.5" />, false, true)
     case "check": return svg(<path d="m5.5 12.5 4 4 9-9.5" />)
     case "copy": return svg(<><rect x="8.5" y="8.5" width="12" height="12" rx="2.5" /><path d="M15.5 8.5V6A2.5 2.5 0 0 0 13 3.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5" /></>)
     case "squiggle": return svg(<path d="M3.5 15c1.8-3.2 3.6-3.2 5.4 0s3.6 3.2 5.4 0 3.6-3.2 5.4 0" />)
@@ -423,17 +426,19 @@ const CSS =
   ".tpf-toast.on{opacity:1;transform:none}" +
   // newsletter: a white pill whose submit is the blue knob from the poster's switches
   ".tpf-news{left:50%;top:15%;width:max-content;transform:translateX(-50%);display:grid;justify-items:center;gap:max(10px,1.6cqmin);font-size:var(--fs)}" +
-  ".tpf-pill{position:relative;display:flex;align-items:center;width:max(260px,40cqmin);height:max(40px,5.6cqmin);padding:0 .35em 0 1.2em;border-radius:99px;background:var(--tpf-on-sheet);color:var(--tpf-sheet);transition:box-shadow .3s var(--ease)}" +
+  ".tpf-pill{position:relative;display:flex;align-items:center;width:max(260px,40cqmin);height:max(40px,5.6cqmin);padding-block:0;padding-inline:1.2em .35em;border-radius:99px;background:var(--tpf-on-sheet);color:var(--tpf-sheet);transition:box-shadow .3s var(--ease)}" +
   ".tpf-pill:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--tpf-on-sheet) 35%,transparent)}" +
   ".tpf-pill input{flex:1;min-width:0;height:100%;font-size:var(--font-body,1rem);transition:opacity .3s}" +
   ".tpf-pill input::placeholder{color:currentColor;opacity:.55}" +
   ".tpf-knob{display:grid;place-items:center;flex:none;height:calc(100% - .6em);aspect-ratio:1;border-radius:50%;background:var(--tpf-sheet);color:var(--tpf-on-sheet);box-shadow:inset 0 0 0 .22em color-mix(in srgb,var(--tpf-on-sheet) 30%,var(--tpf-sheet));transition:transform .45s cubic-bezier(.5,1.7,.4,1)}" +
   ".tpf-knob:hover{transform:translateX(2px) scale(1.06)}" +
+  "[dir=rtl] .tpf-knob:hover{transform:translateX(-2px) scale(1.06)}" +
+  "[dir=rtl] .tpf-dir{transform:scaleX(-1)}" +
   ".tpf-knob .tpf-ico{width:52%;height:52%}" +
   ".tpf-pill[data-sent=true] input{opacity:0}" +
   ".tpf-sent{position:absolute;left:1.2em;right:3em;top:0;bottom:0;display:flex;align-items:center;gap:.4em;font-size:var(--font-body,1rem);pointer-events:none;opacity:0;transition:opacity .4s}" +
   ".tpf-pill[data-sent=true] .tpf-sent{opacity:1}" +
-  ".tpf-flank{top:22.4%;transform:translate(-50%,-50%);font-size:var(--fs);letter-spacing:.04em;white-space:nowrap;text-transform:uppercase}" +
+  ".tpf-flank{top:22.4%;transform:translate(-50%,-50%);max-width:calc(2 * (26cqw - max(130px,20cqmin)) - 2em);font-size:var(--fs);letter-spacing:.04em;text-align:center;text-wrap:balance;text-transform:uppercase}" +
   ".tpf-clock{font-variant-numeric:tabular-nums}.tpf-clock i{font-style:normal;animation:tpf-blink 2s steps(1) infinite}" +
   ".tpf-status{left:50%;top:30.6%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.6em;font-size:var(--font-lead,1.25rem);white-space:nowrap;letter-spacing:.01em}" +
   ".tpf-live{position:relative;width:.5em;height:.5em;border-radius:50%;background:currentColor}" +
@@ -495,22 +500,38 @@ const CSS =
   ".tpf-side:hover .tpf-side-img{transform:translateY(-4px) rotate(-6deg)}" +
   ".tpf-side span{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}" +
   ".tpf-side:hover span{background-size:100% 1px}" +
-  ".tpf-foot{left:0;right:0;bottom:5%;display:flex;align-items:center;justify-content:space-between;gap:1.5em;padding:0 15%;font-size:var(--font-body,1rem)}" +
-  ".tpf-credit{position:absolute;left:50%;transform:translateX(-50%);font-size:var(--font-caption,.75rem);letter-spacing:.08em;text-transform:uppercase;opacity:.62;white-space:nowrap}" +
+  // bottom row: [copyright + extra] · credit · handle — a grid so nothing overlaps when the extra (language) is wide
+  ".tpf-foot{left:0;right:0;bottom:5%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:1.5em;row-gap:.7em;padding:0 15%;font-size:var(--font-body,1rem)}" +
+  ".tpf-left{display:flex;align-items:center;gap:1.5em;min-width:0;grid-column:1;grid-row:1}" +
+  ".tpf-copy{white-space:nowrap}.tpf-extra{display:flex}" +
+  ".tpf-credit{grid-column:2;grid-row:1;font-size:var(--font-caption,.75rem);letter-spacing:.08em;text-transform:uppercase;opacity:.62;white-space:nowrap;text-align:center}" +
+  ".tpf-handle{grid-column:3;grid-row:1;justify-self:end;white-space:nowrap}" +
+  // mid widths (< 1440px): keep link columns clear of the tear slope, tighten bottom rows cleanly
+  "@container (max-width: 1480px){.tpf-foot{grid-template-columns:1fr auto}.tpf-credit{grid-column:1/-1;grid-row:1}.tpf-left{grid-row:2}.tpf-handle{grid-column:2;grid-row:2}}" +
+  "@container (max-width: 1439px) and (min-width: 621px){" +
+  ".tpf-col{top:24.5%;gap:max(4px,.65cqmin)}.tpf-col.l{left:8%}.tpf-col.r{right:8%}.tpf-col ul{gap:max(3px,.45cqmin)}" +
+  ".tpf-pin{top:66%}.tpf-brand{top:64%}.tpf-side:has(.tpf-side-img){top:73.5%}.tpf-foot{padding:0 8%;bottom:4%;row-gap:10px}" +
+  "}" +
+  "@container (max-width: 1100px){.tpf-flank{display:none}}" +
+  "@media (max-width: 1439px){.tpf{min-height:700px}}" +
+  "@media (max-width: 640px){.tpf{min-height:800px}}" +
   ".tpf-handle:hover{text-decoration:underline;text-underline-offset:.2em}" +
-  // phone column
+  // phone column: rearranged vertical rhythm & scaled typography for mobile legibility
   "@container (max-width: 620px){" +
-  ".tpf-z{--fs:var(--font-small,.8125rem)}" +
-  ".tpf-top{font-size:var(--font-body-sm,.9375rem)}.tpf-status{font-size:var(--font-label,.875rem)}" +
-  ".tpf-big{font-size:var(--type-h5,1.5rem)}.tpf-eye{font-size:var(--font-body-sm,.9375rem)}" +
-  ".tpf-side{font-size:var(--font-small,.8125rem)}.tpf-foot{font-size:var(--font-caption,.75rem)}.tpf-credit{font-size:var(--font-micro,.625rem)}" +
-  ".tpf-top{padding:0 7%}.tpf-flank,.tpf-mail span{display:none}" +
-  ".tpf-news{top:16%}.tpf-pill{width:min(80cqw,320px)}" +
-  ".tpf-status{top:29%}.tpf-badge{top:33%}" +
-  ".tpf-col{top:36.5%}.tpf-col.l{left:7%}.tpf-col.r{right:7%}.tpf-col li:nth-child(n+3){display:none}" +
-  ".tpf-side{top:86%}.tpf-side.l{left:14%!important}.tpf-side.r{left:86%!important}" +
-  ".tpf-side:has(.tpf-side-img){top:78.5%;gap:max(6px,1.2cqmin)}.tpf-side-img{height:2.4em}" +
-  ".tpf-foot{padding:0 7%;bottom:3.5%}.tpf-credit{bottom:2.4em}" +
+  ".tpf-z{--fs:var(--font-label,.875rem)}" +
+  ".tpf-top{top:6.8%;padding:0 6%;font-size:var(--font-body-sm,.9375rem)}.tpf-flank,.tpf-mail span{display:none}" +
+  ".tpf-news{top:13.5%;gap:10px;font-size:var(--font-body-sm,.9375rem);font-weight:var(--font-medium,500)}.tpf-pill{width:min(86cqw,340px);height:46px}" +
+  ".tpf-status{top:25.8%;font-size:var(--font-body-sm,.9375rem)}.tpf-badge{top:29.8%}" +
+  ".tpf-col{top:33.5%;gap:6px;font-size:var(--font-body-sm,.9375rem)}.tpf-col h3{gap:.6em}.tpf-col.l{left:6%;max-width:52%}.tpf-col.r{right:6%;max-width:38%}.tpf-col ul{gap:5px}.tpf-col li:nth-child(n+3){display:none}" +
+  ".tpf-big{margin-top:6px;font-size:var(--type-h5,1.5rem)}.tpf-eye{font-size:var(--font-body-sm,.9375rem)}" +
+  ".tpf-pin{top:65%}" +
+  ".tpf-brand{top:63.5%;gap:8px}.tpf-brand-top{order:1;padding:0 .15em}" +
+  ".tpf-side{top:85%;font-size:var(--font-label,.875rem)}.tpf-side.l{left:14%!important}.tpf-side.r{left:86%!important}" +
+  ".tpf-side:has(.tpf-side-img){top:73%;gap:max(6px,1.2cqmin)}.tpf-side-img{height:2.4em}" +
+  // Narrow: stack credit, then the extra control (language), then copyright ↔ handle.
+  ".tpf-foot{display:flex;justify-content:space-between;padding:0 6%;bottom:3.5%;flex-wrap:wrap;row-gap:12px;font-size:var(--font-small,.8125rem)}.tpf-left{display:contents}" +
+  ".tpf-credit{position:static;transform:none;order:-2;flex-basis:100%;text-align:center;font-size:var(--font-caption,.75rem)}" +
+  ".tpf-extra{order:-1;flex-basis:100%;justify-content:center;margin:0}" +
   "}" +
   "@keyframes tpf-hit{0%{transform:translateY(0)}30%{transform:translateY(2px)}60%{transform:translateY(-.5px)}100%{transform:translateY(0)}}" +
   "@keyframes tpf-drop{0%{transform:translateY(-62cqh) rotate(-28deg) scale(1.5);opacity:0}25%{opacity:1}80%{transform:translateY(0) rotate(3deg) scale(1)}90%{transform:scale(1.04,.95)}100%{transform:none;opacity:1}}" +
@@ -555,7 +576,7 @@ const DEFAULT_SIDES: IconLink[] = [
   { icon: "doc", label: "terms", href: "#" },
 ]
 
-/** Internal paths ("/services") go through next/link for client-side navigation. */
+/** Internal paths ("/services") go through the locale-aware Link for client-side navigation. */
 function A({ href, className, label, children, style }: { href?: string; className?: string; label?: string; children: React.ReactNode; style?: React.CSSProperties }) {
   if (href && href.startsWith("/") && !href.startsWith("//")) {
     return (
@@ -593,6 +614,7 @@ export default function PushpinTearFooter({
   chat = { label: "say hi" },
   sideLinks = DEFAULT_SIDES,
   copyright = "© 2026 Kedhareswer",
+  footExtra,
   credit = "designed & built by hand",
   handle = { label: "@" + ME, href: HOME },
   sheet = "#1a7ff0",
@@ -606,6 +628,7 @@ export default function PushpinTearFooter({
   onRepin,
   className = "",
 }: PushpinTearFooterProps) {
+  const tr = useTranslations("ui.PushpinTearFooter")
   const uid = React.useId().replace(/[^a-zA-Z0-9]/g, "")
   const rootRef = React.useRef<HTMLElement>(null)
   const svgRef = React.useRef<SVGSVGElement>(null)
@@ -862,7 +885,7 @@ export default function PushpinTearFooter({
     later(() => setToast(""), 1600)
   }
   const copyEmail = () => {
-    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(email).then(() => flash("email copied"), () => flash(email))
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(email).then(() => flash(tr("emailCopied")), () => flash(email))
     else flash(email)
   }
   const toTop = () => window.scrollTo({ top: 0, behavior: still ? "auto" : "smooth" })
@@ -948,7 +971,7 @@ export default function PushpinTearFooter({
       {/* ---- on the sheet ---- */}
       <div className="tpf-z tpf-top">
         <div className="tpf-row tpf-h" style={H(0)}>
-          <button type="button" className="tpf-ib tpf-up" onClick={toTop} aria-label="Back to top" title="Back to top">
+          <button type="button" className="tpf-ib tpf-up" onClick={toTop} aria-label={tr("backToTop")} title={tr("backToTop")}>
             <Icon name="chevL" />
           </button>
           <span style={{ width: ".6em" }} />
@@ -958,11 +981,11 @@ export default function PushpinTearFooter({
             </A>
           ))}
         </div>
-        <A href={logoHref} className="tpf-logo tpf-h" label={name + ", home"} style={H(1)}>
+        <A href={logoHref} className="tpf-logo tpf-h" label={tr("home", { name })} style={H(1)}>
           {logo ?? <KMark />}
         </A>
         <div className="tpf-h" style={{ ...H(2), position: "relative" }}>
-          <button type="button" className="tpf-mail" onClick={copyEmail} aria-label={"Copy " + email} title="Copy email">
+          <button type="button" className="tpf-mail" onClick={copyEmail} aria-label={tr("copyAddress", { email })} title={tr("copyEmail")}>
             <span>{email}</span>
             <Icon name="copy" />
           </button>
@@ -986,9 +1009,9 @@ export default function PushpinTearFooter({
               onChange={(e) => setAddress(e.target.value)}
             />
             <span className="tpf-sent" aria-live="polite">
-              {sent ? <><Icon name="check" /> {newsletter.sentLabel ?? "you're on the list"}</> : null}
+              {sent ? <><Icon name="check" /> {newsletter.sentLabel ?? tr("onTheList")}</> : null}
             </span>
-            <button type="submit" className="tpf-knob" aria-label="Subscribe" disabled={sent}>
+            <button type="submit" className="tpf-knob" aria-label={tr("subscribe")} disabled={sent}>
               <Icon name={sent ? "check" : "arrow"} />
             </button>
           </div>
@@ -999,7 +1022,7 @@ export default function PushpinTearFooter({
       {aside ? (
         <span className="tpf-z tpf-flank tpf-h" style={{ ...H(4), left: "76%" }}>{aside}</span>
       ) : timeZone && (
-        <span className="tpf-z tpf-flank tpf-h" style={{ ...H(4), left: "76%" }} title={"Local time · " + timeZone}>
+        <span className="tpf-z tpf-flank tpf-h" style={{ ...H(4), left: "76%" }} title={tr("localTime", { zone: timeZone })}>
           <Clock zone={timeZone} label={timeLabel} />
         </span>
       )}
@@ -1039,7 +1062,7 @@ export default function PushpinTearFooter({
       ))}
 
       {/* ---- the pin ---- */}
-      <button ref={pinRef} type="button" className="tpf-pin" data-pin={pin} onClick={repin} aria-label="Re-pin: tear a new edge" title="Pull the pin">
+      <button ref={pinRef} type="button" className="tpf-pin" data-pin={pin} onClick={repin} aria-label={tr("repin")} title={tr("pullPin")}>
         <span className="tpf-shadow" aria-hidden="true" />
         <span className="tpf-tilt">
           <span className="tpf-drop">
@@ -1079,7 +1102,10 @@ export default function PushpinTearFooter({
       ))}
 
       <div className="tpf-z tpf-foot tpf-ink">
-        <span className="tpf-p" style={H(3)}>{copyright}</span>
+        <span className="tpf-left">
+          <span className="tpf-copy tpf-p" style={H(3)}>{copyright}</span>
+          {footExtra && <span className="tpf-extra tpf-p" style={H(3)}>{footExtra}</span>}
+        </span>
         {credit && <span className="tpf-credit tpf-p" style={H(4)}>{credit}</span>}
         <A href={handle.href} className="tpf-handle tpf-p" style={H(5)}>{handle.label}</A>
       </div>

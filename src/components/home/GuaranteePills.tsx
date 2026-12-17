@@ -45,19 +45,19 @@ export function GuaranteePills({ items }: { items: readonly string[] }) {
             onMouseEnter={() => setHovered(i)}
             style={{ zIndex: i + 1 }}
             className={cn(
-              "relative flex min-h-[84px] flex-1 items-center xl:flex-auto gap-4 rounded-full border py-4 pl-4 pr-6 xl:pl-3",
+              "relative flex min-h-[84px] flex-1 items-center xl:flex-auto gap-4 rounded-full border py-4 ps-4 pe-6 xl:ps-3",
               "transition-colors duration-300 motion-reduce:transition-none",
-              // Overlap: every pill after the first slides under-left of the previous one's end.
-              i > 0 && "xl:-ml-10 xl:pl-14",
-              !last && "xl:pr-12",
-              i > 0 && "xl:shadow-[-14px_0_24px_-16px_rgba(11,22,51,0.28)]",
-              on ? "border-brand bg-brand text-white" : "border-line bg-white text-ink"
+              // Overlap: every pill after the first slides under-start of the previous one's end.
+              i > 0 && "xl:-ms-10 xl:ps-14",
+              !last && "xl:pe-12",
+              i > 0 && "xl:shadow-[-14px_0_24px_-16px_rgba(11,22,51,0.28)] rtl:xl:shadow-[14px_0_24px_-16px_rgba(11,22,51,0.28)]",
+              on ? "border-brand bg-brand text-white" : "border-line bg-paper text-ink"
             )}
           >
             <span
               className={cn(
                 "flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-colors duration-300 motion-reduce:transition-none",
-                on ? "bg-white text-brand-strong" : "bg-brand-tint-soft text-brand-strong"
+                on ? "bg-paper text-brand-ink" : "bg-brand-tint-soft text-brand-ink"
               )}
             >
               <Icon className="h-5 w-5" aria-hidden="true" />

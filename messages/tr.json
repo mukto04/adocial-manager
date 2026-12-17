@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Reklam bütçenizi akıllı büyümeye dönüştürün",
+      "titleTemplate": "%s | Adocial — Performans Reklam Ajansı",
+      "description": "Adocial; ABD, Birleşik Krallık, Kanada, Avustralya ve uluslararası pazarlardaki iddialı işletmelerin stratejik Meta ve Google reklamlarıyla nitelikli talep toplamasına ve gelirini büyütmesine yardımcı olur.",
+      "ogDescription": "ABD, Birleşik Krallık, Kanada ve Avustralya'daki iddialı işletmeler için stratejik, performans odaklı reklamcılık."
+    },
+    "home": {
+      "title": "Adocial — Reklam bütçenizi akıllı büyümeye dönüştürün",
+      "description": "Adocial; ABD, Birleşik Krallık, Kanada, Avustralya ve uluslararası pazarlardaki iddialı işletmelerin stratejik Meta ve Google reklamlarıyla nitelikli talep toplamasına ve gelirini büyütmesine yardımcı olur."
+    },
+    "services": {
+      "title": "Hizmetler",
+      "description": "İddialı işletmeler için Meta Ads yönetimi, Google Ads yönetimi ve sunucu taraflı izleme ile CAPI."
+    },
+    "approach": {
+      "title": "Yaklaşımımız",
+      "description": "Önce strateji, sonra bütçe: 7 günlük kreatif sprintler, sunucu taraflı izleme ve haftalık şeffaf raporlama. Adocial ücretli müşteri kazanımını böyle yönetir."
+    },
+    "results": {
+      "title": "Sonuçlar",
+      "description": "Adocial'ın yönettiği Meta ve Google Ads hesaplarından önce-sonra rakamlarıyla vaka çalışmaları."
+    },
+    "pricing": {
+      "title": "Fiyatlar",
+      "description": "Aylık $300 sabit reklam yönetimi veya reklam harcamasının %10–15'i, sıfır komisyon farkı, 30 günlük yenilenen sözleşmeler. ROI'nizi hesaplayın ve sık sorulan soruları okuyun."
+    },
+    "contact": {
+      "title": "Ücretsiz strateji görüşmesi planlayın",
+      "description": "İşletmenizi ve hedeflerinizi anlatın. Meta Ads, Google Ads ve dönüşüm izleme için 15 dakikalık ücretsiz strateji değerlendirmesi."
+    },
+    "legal": {
+      "title": "Yasal Bilgiler ve Gizlilik",
+      "description": "Adocial gizlilik, hesap sahipliği ve iş birliği koşulları."
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "description": "Aradığınız sayfa mevcut değil veya taşınmış."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Dil"
+    },
+    "ApproachSection": {
+      "cta": "Ücretsiz strateji görüşmesi"
+    },
+    "CaseStudies": {
+      "caseLabel": "Vaka {num} · {client}",
+      "readCase": "Vakayı okuyun",
+      "caseVisual": "Vaka görseli",
+      "caseOfTotal": "Vaka {index} / {total}",
+      "clientResults": "Müşteri sonuçları",
+      "caseStudies": "Vaka çalışmaları",
+      "caseCounter": "Vaka {current} / {total}",
+      "fromBefore": "önce {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Sunucu taraflı izleme",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Kreatif testleri",
+      "youtubeAds": "YouTube Ads",
+      "audienceTargeting": "Kitle hedefleme",
+      "instagramAds": "Instagram Ads",
+      "clearReporting": "Net raporlama"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Lütfen adınızı ve e-postanızı girin.",
+      "errorInvalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+      "success": "Mesajınız alındı! 24 saat içinde dönüş yapacağız.",
+      "whatsappChat": "WhatsApp sohbeti",
+      "fullFormLink": "Tam strateji formunu mu tercih edersiniz? →",
+      "name": "Ad*",
+      "email": "E-posta*",
+      "message": "Mesaj",
+      "termsLink": "şartları ve gizlilik politikasını",
+      "sending": "Gönderiliyor…",
+      "consent": "Göndererek <link>şartları ve gizlilik politikasını</link> kabul etmiş olursunuz."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Hizmetler"
+    },
+    "EngineDashboard": {
+      "caption": "Aktif kampanya yapısı",
+      "campaign": "Kampanya",
+      "spend": "Harcama"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Hâlâ sorunuz mu var?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Desteklenen platformlar",
+      "howWeWork": "Nasıl çalışıyoruz"
+    },
+    "IntroHero": {
+      "introduction": "Tanışma"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · son 7 gün",
+      "pauseVideo": "Videoyu duraklat",
+      "playVideo": "Videoyu oynat"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Merhaba Adocial, aylık {spend} reklam harcaması ve {roas}x ROAS hedefi için bir plan istiyorum.",
+      "monthlyAdSpend": "Aylık reklam harcaması",
+      "perMonth": "{amount} / ay",
+      "targetRoas": "Hedef ROAS",
+      "monthlyManagementFee": "Aylık yönetim ücreti",
+      "typicalAgency": "Tipik ajans (harcamanın %{rate}'i)",
+      "adocialFlatFee": "Adocial sabit ücreti",
+      "feeSummary": "Bu bütçede %15 ajans ücreti <strong>{agencyFee}/ay</strong> eder. Adocial sabit <strong>{flatFee}/ay</strong> alır; böylece kazanan reklamlara yeniden yatırmak için ayda yaklaşık <brand>{saving}</brand> cebinizde kalır.",
+      "projectedMonthlyReturns": "Tahmini aylık getiri",
+      "estimatedGrossSales": "Tahmini brüt satış",
+      "marginLift": "Reklam harcaması sonrası marj artışı",
+      "returnPerDollar": "Harcanan $1 başına getiri",
+      "feeSavedVsAgency": "%15 ajansa göre tasarruf",
+      "feeSavedPerYear": "Yıllık tasarruf"
+    },
+    "ServicesStack": {
+      "readMore": "Devamını okuyun"
+    },
+    "VideoButton": {
+      "closeVideo": "Videoyu kapat"
+    },
+    "WhySection": {
+      "typicalAgencies": "Tipik ajanslar",
+      "typicalAgenciesSr": "Tipik ajanslar:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Site gezinmesi",
+      "primaryNavigation": "Ana gezinme",
+      "home": "Adocial ana sayfa",
+      "openMenu": "Menüyü aç",
+      "closeMenu": "Menüyü kapat",
+      "letsTalk": "Konuşalım"
+    },
+    "ThemeToggle": {
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem",
+      "ariaLabel": "Tema: {name}. {next} temaya geç",
+      "title": "Tema: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Başa dön"
+    },
+    "TearFooter": {
+      "eyebrow": "meta ve google reklamları",
+      "email": "E-posta",
+      "newsletterLabel": "Ücretsiz reklam hesabı denetimi. E-postanızı bırakın.",
+      "newsletterPlaceholder": "siz@sirketiniz.com",
+      "newsletterSent": "form açılıyor…",
+      "mark": "$300/ay'dan başlayan · Taahhüt yok",
+      "aside": "US · UK · AU'da hizmet",
+      "auditCta": "denetim.",
+      "talkCta": "konuşalım.",
+      "chat": "whatsapp",
+      "privacy": "gizlilik",
+      "terms": "şartlar",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Görüşme planlayın"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Başa dön",
+      "home": "{name}, ana sayfa",
+      "copyAddress": "{email} adresini kopyala",
+      "copyEmail": "E-postayı kopyala",
+      "emailCopied": "e-posta kopyalandı",
+      "onTheList": "listedesiniz",
+      "subscribe": "Abone olun",
+      "localTime": "Yerel saat · {zone}",
+      "repin": "Yeniden iğnele: yeni bir kenar yırt",
+      "pullPin": "İğneyi çek"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "{hub} merkezli {count} rotalı bir küre",
+      "noteFrom": "{hub} çıkışlı {note}",
+      "route": "{hub} → {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Lütfen adınızı ve iş e-postanızı girin.",
+      "errorInvalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+      "successToast": "Strateji talebiniz alındı! 24 saat içinde dönüş yapacağız.",
+      "successBody": "Teşekkürler, <strong>{name}</strong>. Adocial'dan kıdemli bir medya satın alma uzmanı işletmenizin ekonomisini inceleyip 24 saat içinde <strong>{email}</strong> adresinden sizinle iletişime geçecek.",
+      "chatWhatsApp": "WhatsApp'tan yazın",
+      "sendAnother": "Yeni talep gönder",
+      "nameLabel": "Adınız",
+      "namePlaceholder": "Ayşe Yılmaz",
+      "emailLabel": "İş e-postası",
+      "emailPlaceholder": "siz@sirketiniz.com",
+      "websiteLabel": "Web sitesi",
+      "websitePlaceholder": "markaniz.com",
+      "budgetLabel": "Aylık reklam bütçesi",
+      "goalsLabel": "Hedefleriniz",
+      "goalsPlaceholder": "Hedeflerinizden biraz bahsedin…",
+      "required": "Zorunlu",
+      "sending": "Gönderiliyor…"
+    },
+    "LegalPage": {
+      "eyebrow": "Bilgi",
+      "heading": "Yasal Bilgiler ve Gizlilik",
+      "copy": "{legalName}, verilerinizi, reklam hesaplarınızı ve iş birliği sözleşmemizi nasıl ele alır.",
+      "sections": {
+        "privacy": {
+          "title": "1. Gizlilik",
+          "body": "Adocial yalnızca strateji talep ve iletişim formlarımız aracılığıyla göndermeyi seçtiğiniz kurumsal iletişim bilgilerini toplar. Müşteri iletişim kayıtlarını veya reklam performans verilerini asla satmaz, kiralamaz ya da üçüncü taraflarla paylaşmayız."
+        },
+        "ownership": {
+          "title": "2. Hesap Sahipliği ve Veri Güvenliği",
+          "body": "Reklam hesaplarınıza, piksellerinize ve kreatif varlıklarınıza her zaman tam yönetici erişiminiz olur. Erişim, platformların resmi iş ortağı izinleriyle verilir — hiçbir şifre paylaşılmaz."
+        },
+        "terms": {
+          "title": "3. İş Birliği Koşulları",
+          "body": "12 aylık bağlayıcı sözleşme yok. Şeffaf teslimatlarla 30 günlük yenilenen sözleşmelerle çalışır, güveninizi her ay yeniden kazanırız."
+        },
+        "contact": {
+          "title": "4. İletişim",
+          "body": "Gizlilik soruları, veri silme talepleri veya iş ortaklığı koşulları için {email} adresine yazın."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Dahil değil: "
+    },
+    "HeroSection": {
+      "principlesLabel": "Çalışma ilkelerimiz"
+    },
+    "NotFoundView": {
+      "eyebrow": "Hata",
+      "heading": "Sayfa bulunamadı",
+      "copy": "Aradığınız sayfa mevcut değil veya taşınmış.",
+      "backHome": "Ana sayfaya dön"
+    },
+    "ServicesSection": {
+      "bookCall": "Ücretsiz strateji görüşmesi"
+    },
+    "StatementReveal": {
+      "label": "Ne yapıyoruz",
+      "accentWords": "doğru kişilere nitelikli talepler net kararlar"
+    },
+    "StepsSection": {
+      "eyebrow": "Canlı uygulama akışı",
+      "heading": "Denetimden ölçeklemeye.",
+      "deliverable": "Teslimat"
+    },
+    "StrategySection": {
+      "visualLabel": "Adocial büyüme sistemi: kitle, kampanyalar, ölçümleme ve optimizasyon",
+      "growthSystem": "Büyüme<br></br>sistemi"
+    },
+    "ServiceRows": {
+      "label": "Hizmetler"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "İzleme ve Optimizasyon"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Önceki ilke",
+      "next": "Sonraki ilke",
+      "listLabel": "Sizinle nasıl çalışıyoruz",
+      "show": "{title} göster",
+      "learnMore": "Daha fazla bilgi"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Süreç adımları",
+      "previous": "Önceki adım",
+      "next": "Sonraki adım",
+      "deliverable": "Teslimat",
+      "outcome": "Sonuç"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Arama ve Performance Max",
+        "tag": "Yüksek niyet"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ ve ölçek",
+        "tag": "Hacim ve ölçek"
+      },
+      {
+        "name": "Instagram Ads",
+        "spec": "Reels ve görsel kreatif",
+        "tag": "Marka ivmesi"
+      },
+      {
+        "name": "YouTube Ads",
+        "spec": "Aksiyon odaklı video kampanyaları",
+        "tag": "Yüksek LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "DTC e-ticaret",
+        "lift": "+%1.180 gelir",
+        "title": "Advantage+ ve CAPI ile aylık $50k tavanını aşmak",
+        "client": "Nordic Home & Decor",
+        "challenge": "iOS güncellemeleri sonrası %40 sinyal kaybı ve reklam yorgunluğuyla 1.9x ROAS'ta takılı kalmışlardı.",
+        "solution": "Sunucu taraflı CAPI Cloudflare üzerinde yeniden kuruldu, 7 günlük UGC hook sprintleri yapıldı, Advantage+ bütçeleri ölçeklendi.",
+        "metrics": [
+          {
+            "label": "Aylık harcama"
+          },
+          {
+            "label": "Toplam ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Aylık satış"
+          }
+        ],
+        "quote": "Adocial, aylık harcamamızı 5 katına çıkarırken ROAS'ımızı 1.9x'ten 4.4x'e taşıdı; üstelik her şey kendi Meta Business Portfolio'muz içinde.",
+        "author": "Marcus Vance",
+        "role": "Kurucu ve CEO, Nordic Home"
+      },
+      {
+        "sector": "DTC giyim",
+        "lift": "+%417 kârlı harcama",
+        "title": "9:16 Reels UGC testleriyle net kârı üçe katlamak",
+        "client": "Aura Apparel Co.",
+        "challenge": "Genel katalog statik reklamlarında yüksek CPC ve düşük dönüşüm.",
+        "solution": "Tüm kreatif harcaması, CAPI olay tekilleştirmesiyle birlikte 9:16 içerik üretici UGC hook sprintlerine taşındı.",
+        "metrics": [
+          {
+            "label": "Aylık harcama"
+          },
+          {
+            "label": "Toplam ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "İlk sipariş AOV"
+          }
+        ],
+        "quote": "ROAS'ımız dengesiz bir 1.8x'ten kaya gibi sağlam bir 4.1x'e çıktı ve finansal tablomuz tamamen netleşti.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "B2B SaaS",
+        "lift": "−%64 edinme maliyeti",
+        "title": "Yüksek niyetli arama kurgusuyla nitelikli CPA'yı %64 düşürmek",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Geniş eşlemeli sorgular yüzünden rezerve edilen demo başına $140+ ödeniyor, katılmama oranı %60'ı buluyordu.",
+        "solution": "Geniş eşleme kaybı durduruldu, negatif anahtar kelime yapıları kuruldu, Smart Bidding rezerve demolara göre ayarlandı, HubSpot senkronize edildi.",
+        "metrics": [
+          {
+            "label": "Demo başı maliyet"
+          },
+          {
+            "label": "Demoya katılım"
+          },
+          {
+            "label": "Pipeline değeri",
+            "before": "$80k/ay",
+            "after": "$260k/ay"
+          }
+        ],
+        "quote": "Nitelikli CPA'mızı $142'den $49'a düşürmek birim ekonomimizi değiştirdi. Satış takvimimiz 5 aydır dolu.",
+        "author": "Sarah Jenkins",
+        "role": "Pazarlama Başkan Yardımcısı, TalentFlow"
+      },
+      {
+        "sector": "B2B fintek",
+        "lift": "+%518 pipeline ARR",
+        "title": "Google Arama'da aylık satış görüşmeleri 18'den 94'e",
+        "client": "LedgerPulse Global",
+        "challenge": "Bütçe bilgi amaçlı sorgulara gidiyor, demo pipeline'ı oluşmuyordu.",
+        "solution": "Katı tam eşleme katmanları, negatif niyet hariç tutmaları ve CRM'den çevrimdışı gelir olayları.",
+        "metrics": [
+          {
+            "label": "Rezerve demolar",
+            "before": "18/ay",
+            "after": "94/ay"
+          },
+          {
+            "label": "Nitelikli CPA"
+          },
+          {
+            "label": "Pipeline ARR",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Adocial'ın Google Ads mimarisi değersiz talepleri sıfıra indirdi ve pipeline'ımızı yüksek niyetli alıcılarla doldurdu.",
+        "author": "Liam O'Connor",
+        "role": "Büyüme Lideri, LedgerPulse"
+      },
+      {
+        "sector": "Sağlık ve performans",
+        "lift": "Kalıcı 4.8x ROAS",
+        "title": "Video hook'ları ve dinamik kreatiflerle yüksek LTV'li ölçekleme",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Kreatifler 5 günde yıpranıyor, CAC %80 artmıştı.",
+        "solution": "Otomatik yorgunluk kapatıcılarıyla haftalık modüler kreatif testleri (3 hook × 2 gövde × 2 CTA).",
+        "metrics": [
+          {
+            "label": "Kreatif ömrü",
+            "before": "5 gün",
+            "after": "28 gün",
+            "change": "5.6x"
+          },
+          {
+            "label": "Satın alma ROAS",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "İlk sipariş kârı",
+            "before": "Başabaş",
+            "after": "+%32 net",
+            "change": "1. gün"
+          }
+        ],
+        "quote": "Haftalık Loom denetimleri inanılmaz. Hesabımızda özel bir Performans Pazarlama Başkan Yardımcısı varmış gibi hissettiriyor.",
+        "author": "David Chen",
+        "role": "Kurucu Ortak, VitaPeak"
+      },
+      {
+        "sector": "Tüketici ürünleri ve sağlıklı yaşam",
+        "lift": "−%48 müşteri CAC",
+        "title": "Açı sprintleriyle yeni müşteri CAC'ını %48 düşürmek",
+        "client": "PureBotanics Lab",
+        "challenge": "iOS gizlilik değişiklikleri müşteri edinmeyi kârsız hâle getirmişti.",
+        "solution": "Sunucu taraflı CAPI, açı bazlı video testleri ve çok temaslı atıflandırma.",
+        "metrics": [
+          {
+            "label": "Toplam CAC"
+          },
+          {
+            "label": "Elde tutma"
+          },
+          {
+            "label": "Brüt gelir",
+            "before": "$32k/ay",
+            "after": "$148k/ay"
+          }
+        ],
+        "quote": "Söz verdikleri her şeyi yaptılar: reklam hesabımıza tam erişim, sıfır laf kalabalığı ve gerçek gelir büyümesi.",
+        "author": "Sophia Sterling",
+        "role": "Genel Müdür, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "MÜŞTERİLERİMİZ",
+      "headingLines": [
+        "Daha hızlı büyümek",
+        "için Adocial'a",
+        "güvenen markalar"
+      ],
+      "heading": "Bize güvenen markalar",
+      "headingMuted": "daha hızlı büyüyor.",
+      "segments": [
+        {
+          "title": "E-ticaret Markaları",
+          "copy": "Online mağazalar için gerçek marjlara göre kurgulanmış kârlı Meta ve Google kampanyaları."
+        },
+        {
+          "title": "Yerel İşletmeler",
+          "copy": "Kalabalık yerel pazarlardaki hizmet işletmeleri için düzenli bir nitelikli talep akışı."
+        },
+        {
+          "title": "Hızlı Büyüyen Girişimler",
+          "copy": "Ücretli büyümenin durmadan katlanması gereken girişimler için strateji, lansman ve haftalık optimizasyon."
+        },
+        {
+          "title": "İçerik Üreticileri ve Kişisel Markalar",
+          "copy": "Erişimi büyüten, kitle oluşturan ve ilgiyi satışa dönüştüren reklamlar."
+        },
+        {
+          "title": "SaaS Şirketleri",
+          "copy": "Huni verilerinize dayalı müşteri edinmeyle yüksek niyetli trafik ve deneme kayıtları."
+        },
+        {
+          "title": "Global Online Mağazalar",
+          "copy": "Yerelleştirilmiş kreatif ve net raporlamayla ülkeler arasında ölçeklenen kampanyalar."
+        },
+        {
+          "title": "Dijital Ürünler ve Kurslar",
+          "copy": "Kurs, üyelik ve dijital teklif satan lansman ve evergreen hunileri."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Neden Adocial",
+      "heading": "Kara kutu yok.",
+      "copy": "Neyi test ettiğimizi, bunun neden önemli olduğunu ve her doların nereye gittiğini her zaman bilirsiniz.",
+      "otherLabel": "(Tipik ajanslar)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Göstermelik metrikler",
+        "Gizemli tablolar",
+        "Herkese aynı kampanyalar",
+        "12 aylık bağlayıcı sözleşmeler",
+        "Ajansın elindeki hesaplar"
+      ],
+      "ours": [
+        "Anlamlı aksiyonlar ve net raporlar",
+        "Haftalık Loom video anlatımları",
+        "Önce strateji, sonra bütçe",
+        "30 günlük yenilenen sözleşmeler",
+        "%100 müşteriye ait hesaplar"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Ort. yanıt süresi 2 saatin altında"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "İletişim",
+      "badge": "15 dakikalık ücretsiz strateji değerlendirmesi",
+      "heading": "Reklam stratejiniz",
+      "headingMuted": "hakkında konuşalım.",
+      "panelHeading": "Bir büyüme hedefiniz mi var? Ona ulaşmanın planını çıkaralım.",
+      "panelCopy": "İşletmenizi ve onu nereye taşımak istediğinizi anlatın.",
+      "reach": [
+        {
+          "title": "Bize yazın",
+          "note": "Ort. yanıt süresi 2 saatin altında."
+        },
+        {
+          "title": "E-posta gönderin",
+          "note": "Brief, denetim ve sorularınız için."
+        },
+        {
+          "title": "Nerede çalışıyoruz",
+          "note": "Üç bölgede müşterilere hizmet veriyoruz."
+        }
+      ],
+      "helpLabel": "Size nasıl yardımcı olabiliriz?",
+      "copy": "Satış baskısı yok. Birim marjlarınızı değerlendirir, ücretli reklamın teklifinizi ölçekleyip ölçekleyemeyeceğini belirleriz.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "ABD ve Kanada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Birleşik Krallık (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Avustralya (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Avrupa / Diğer uluslararası"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook ve Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Arama ve PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta ve Google birlikte"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "İzleme ve CAPI optimizasyonu"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2.000 – $5.000 / ay"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5.000 – $15.000 / ay"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15.000 – $50.000 / ay"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50.000+ / ay (Kurumsal)"
+        }
+      ],
+      "messagePlaceholder": "Örn. Meta CPA'sını düşürmek, sunucu taraflı CAPI kurmak veya yüksek niyetli Google arama trafiği yakalamak...",
+      "submit": "Strateji talebi gönder",
+      "trust": [
+        "Hiçbir şifre paylaşılmaz",
+        "%100 müşteriye ait hesaplar"
+      ],
+      "successTitle": "Strateji talebiniz alındı"
+    },
+    "CTA": {
+      "eyebrow": "Yeni bir sayfa açın",
+      "heading": "Reklam bütçenizi",
+      "headingAccent": "daha akıllı çalıştırmaya hazır mısınız?",
+      "copy": "İşletmenizi ve neye doğru ilerlediğinizi anlatın. Reklama daha düşünülmüş bir yaklaşımın işinize yarayıp yaramayacağını birlikte keşfedelim.",
+      "primary": "Sohbete başlayın",
+      "secondary": "Adocial'a e-posta gönderin",
+      "guarantees": [
+        "15 dakikalık taahhütsüz denetim",
+        "Uzun sözleşme yok (30 gün)",
+        "%100 müşteriye ait hesap erişimi"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial Intelligence Engine",
+      "badge": "Canlı CAPI",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "CAPI sinyali"
+      ],
+      "kpis": [
+        {
+          "label": "30 günlük harcama",
+          "note": "Marjla ölçeklendi"
+        },
+        {
+          "label": "Gelir",
+          "note": "Birinci taraf doğrulamalı"
+        },
+        {
+          "label": "Toplam ROAS",
+          "value": "4.42x",
+          "delta": "3.2x'e karşı",
+          "note": "Tüm hunide"
+        },
+        {
+          "label": "Eşleşme kalitesi",
+          "delta": "Mükemmel",
+          "note": "Sıfır iOS kaybı"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "En iyi 8 video hook",
+          "roas": "4.90x"
+        },
+        {
+          "name": "UGC Açı Sprinti #12",
+          "detail": "Sorun-çözüm vs kutu açılışı",
+          "roas": "4.15x"
+        },
+        {
+          "name": "MOFU / BOFU Kataloğu",
+          "detail": "30 gün görüntüleyen · alıcılar hariç",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Reklam hesabı verilerinizin %100'ü sizindir. Reklam harcamasına sıfır ek ücret."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Sorular ve yanıtlar",
+      "heading": "Merak ediyor olabileceğiniz",
+      "headingAccent": "birkaç konu.",
+      "copy": "Her işletme farklıdır. Birlikte çalışmaya nasıl başlayabileceğimize dair biraz daha bilgi."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Hangi reklam platformlarını yönetiyorsunuz?",
+        "answer": "Adocial, Meta Ads (Facebook ve Instagram) ile Google Ads'e odaklanır; kampanya izleme ve optimizasyon, özenli performans yaklaşımımızın bir parçasıdır."
+      },
+      {
+        "question": "Ne tür işletmelerle çalışıyorsunuz?",
+        "answer": "İddialı küçük ve orta ölçekli işletmeler, e-ticaret markaları ve hizmet işletmeleriyle çalışmak istiyoruz. İlk görüşme, birbirimize uygun olup olmadığımızı anlamamıza yardımcı olur."
+      },
+      {
+        "question": "Reklama ne kadar harcamalıyım?",
+        "answer": "Pazarınıza, hedeflerinize, teklifinize ve ekonominize bağlı. Herkese aynı rakamı önermek yerine durumunuza göre gerçekçi bir başlangıç bütçesini konuşuruz."
+      },
+      {
+        "question": "Sonuçları ne zaman görürüm?",
+        "answer": "Süre; platforma, teklife, kitleye, bütçeye ve izleme kalitesine göre değişir. Faydalı bir başlangıç noktası oluşturmaya, ilk sinyallerden öğrenmeye ve ilerlemeyi dürüstçe paylaşmaya odaklanırız."
+      },
+      {
+        "question": "Reklam hesaplarımıza size nasıl erişim veririz?",
+        "answer": "Hiçbir zaman şifre paylaşmazsınız. Ajans iş ortağı kimliğimizi Meta Business Portfolio'nuza veya Google Ads Yönetici hesabınıza medya satın alma yetkileriyle davet edersiniz; hesabın ve bütçenin tam sahipliği sizde kalır."
+      },
+      {
+        "question": "Aylık $300 sabit ücret nasıl işliyor?",
+        "answer": "Adocial'ı uzaktan reklam yöneticiniz olarak işe alırsınız. Kampanyalarınızı kurar, izler, test eder ve optimize ederiz. Meta veya Google reklam harcamasını doğrudan kartınızdan, ajans ek ücreti olmadan tahsil eder; sözleşme 30 günde bir yenilenir."
+      },
+      {
+        "question": "Sunucu taraflı CAPI standart pikselden nasıl farklı?",
+        "answer": "Tarayıcı pikselleri iOS 14.5+, reklam engelleyiciler ve çerez sınırları nedeniyle dönüşüm verilerinin %30–45'ini kaybeder. Sunucu taraflı CAPI, birinci taraf olayları sunucunuzdan Meta ve Google'a gönderir; atıflandırmayı geri getirir ve toplam CAC'ı düşürür."
+      },
+      {
+        "question": "Kampanyalar ne kadar sürede yayına girer?",
+        "answer": "Keşif görüşmesi ve hesap denetiminden sonra izleme doğrulanır ve yeni kampanya yapıları 3 ila 5 iş günü içinde yayına girer."
+      },
+      {
+        "question": "Nasıl başlarız?",
+        "answer": "Bize mesaj gönderin veya bir tanışma görüşmesi planlayın. İşletmenizi tanır, hedeflerinizi konuşur ve mantıklı sonraki adımları belirleriz."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Konuşalım",
+      "bio": "İddialı markaları netlik, titiz testler ve öngörülebilir gelirle ölçeklemek için tasarlanmış, özenli performans reklamcılığı.",
+      "navigation": [
+        {
+          "label": "Hizmetler"
+        },
+        {
+          "label": "Yaklaşım"
+        },
+        {
+          "label": "Sonuçlar"
+        },
+        {
+          "label": "Fiyatlar"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook ve IG)"
+        },
+        {
+          "label": "Google Arama ve PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Dönüşüm İzleme ve CAPI"
+        }
+      ],
+      "tagline": "Performans Reklam Ajansı",
+      "ctaHeading": "Reklam bütçenizi ölçülebilir büyümeye dönüştürelim.",
+      "ctaLabel": "Strateji görüşmesi planlayın",
+      "statement": "Meta ve Google reklamlarıyla büyümenin en net yolu.",
+      "columns": [
+        {
+          "title": "Hizmetler",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook ve IG)"
+            },
+            {
+              "label": "Google Arama ve PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Dönüşüm İzleme ve CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Şirket",
+          "links": [
+            {
+              "label": "Yaklaşımımız"
+            },
+            {
+              "label": "Sonuçlar"
+            },
+            {
+              "label": "Fiyatlar ve ROI"
+            },
+            {
+              "label": "SSS"
+            },
+            {
+              "label": "Bakış açımız"
+            },
+            {
+              "label": "İletişim"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Hizmetler"
+      },
+      {
+        "label": "Yaklaşım"
+      },
+      {
+        "label": "Sonuçlar"
+      },
+      {
+        "label": "Fiyatlar"
+      }
+    ],
+    "HERO": {
+      "badge": "Performans Reklamcılığı",
+      "headingLead": "Reklam bütçenizi dönüştürün:",
+      "rotatingWords": [
+        {
+          "prefix": "akıllı",
+          "accent": "büyüme."
+        },
+        {
+          "prefix": "gerçek",
+          "accent": "gelir."
+        },
+        {
+          "prefix": "ölçek ve",
+          "accent": "kâr."
+        },
+        {
+          "prefix": "ölçülebilir",
+          "accent": "ROI."
+        }
+      ],
+      "copy": "Stratejik ve performans odaklı reklamlarla iddialı işletmelerin doğru kişilere ulaşmasına, nitelikli talepler toplamasına ve daha net kararlar almasına yardımcı oluyoruz.",
+      "primaryCta": {
+        "label": "Ücretsiz strateji görüşmesi"
+      },
+      "secondaryCta": {
+        "label": "Hizmetlerimizi keşfedin"
+      },
+      "video": {
+        "label": "Videoyu izleyin"
+      },
+      "note": "Net strateji. Özenli testler. Şeffaf raporlama.",
+      "principles": [
+        "Sinyal odaklı",
+        "Test odaklı",
+        "İnsani netlik"
+      ],
+      "trust": [
+        "Meta Sertifikalı Medya Satın Alma",
+        "Google Premier Partner",
+        "$3.4M+ Denetlenmiş Harcama"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Dünya genelinde büyüyen markaların tercihi"
+      },
+      "intro": {
+        "greeting": "Meta ve Google Ads",
+        "lede": "Sadece tıklama değil, nitelikli talep getiren performans reklamcılığı."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram Ads",
+          "YouTube Ads",
+          "TikTok Ads",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Nitelikli talepler",
+          "Sunucu taraflı CAPI",
+          "Shopify ve CRM senkronu",
+          "Kreatif testleri",
+          "Atıflandırma",
+          "ROAS",
+          "Ölçek"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Entegrasyonlar",
+        "heading": "Reklamlarınızın yayınlandığı",
+        "headingMuted": "ve raporlandığı her platform",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Bizi sorumlu",
+        "headingMuted": "tutabileceğiniz koşullar.",
+        "promiseLabel": "Adocial sözü",
+        "headline": {
+          "label": "Reklam hesapları, pikseller ve kreatifler size aittir. Her şey her zaman sizde kalır."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Sunucu taraflı izleme",
+            "tag": "Canlı"
+          },
+          {
+            "value": "Haftalık",
+            "label": "Loom anlatımları",
+            "tag": "Sade dil"
+          },
+          {
+            "value": "Sıfır",
+            "label": "Paylaşılan şifre",
+            "tag": "Güvenli"
+          },
+          {
+            "value": "Kendi kartınız",
+            "label": "Bütçe sizde kalır",
+            "tag": "Doğrudan"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 gün",
+            "label": "Kreatif sprintler"
+          },
+          {
+            "value": "30 gün",
+            "label": "Yenilenen sözleşmeler"
+          },
+          {
+            "value": "<2 saat",
+            "label": "Ort. yanıt süresi"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Müşteriye ait reklam hesapları, pikseller ve kreatifler"
+          },
+          {
+            "value": "7 gün",
+            "label": "Yeni açı ve hook'larla kreatif sprintler"
+          },
+          {
+            "value": "30 gün",
+            "label": "Yenilenen sözleşmeler. Uzun vadeli taahhüt yok"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Kanallar",
+        "heading": "Her gün",
+        "headingMuted": "yönettiğimiz kanallar."
+      },
+      "why": {
+        "eyebrow": "Neden Adocial",
+        "heading": "Markalar neden bizi seçiyor",
+        "headingMuted": "ve bizimle kalıyor?",
+        "sub": "İhtiyacınız olan her şey. Tek bir yerde."
+      },
+      "offer": {
+        "eyebrow": "Neler sunuyoruz",
+        "heading": "Üç hizmet.",
+        "headingMuted": "Tek büyüme sistemi."
+      },
+      "process": {
+        "eyebrow": "Nasıl işler",
+        "heading": "Denetimden",
+        "headingMuted": "ölçeklemeye.",
+        "tags": [
+          "Denetim",
+          "Strateji",
+          "Lansman",
+          "Ölçek"
+        ],
+        "stat": {
+          "label": "Sinyal doğruluğu",
+          "text": "Sunucu taraflı CAPI ile doğrulandı."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Dört aşama",
+            "title": "Tek ekip, denetimden ölçeğe"
+          },
+          "toolkit": {
+            "eyebrow": "02 · 4-5. günler",
+            "title": "Strateji ve Mimari"
+          },
+          "audit": {
+            "eyebrow": "01 · 1-3. günler",
+            "title": "Denetim ve Keşif",
+            "note": "Kayıplar ilk haftada tespit edilir"
+          },
+          "signal": {
+            "eyebrow": "03 · Haftalık sprintler",
+            "title": "Lansman ve Sinyal Doğrulama"
+          },
+          "report": {
+            "eyebrow": "04 · Sürekli",
+            "title": "Ölçekleme, Optimizasyon ve Raporlama",
+            "badge": "Haftalık Loom"
+          },
+          "video": {
+            "eyebrow": "Hareket hâlinde",
+            "title": "Canlı bir kampanya"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Çalışma modeli",
+        "heading": "Basit ve",
+        "headingMuted": "şeffaf iş birliği.",
+        "priceLead": "Sabit yönetim ücreti",
+        "priceStrong": "$300/ay",
+        "priceUnit": "/ 30 günlük yenilenen sözleşme · harcamaya sıfır ek ücret",
+        "included": "Neler dahil:",
+        "note": "Bütçe; pazarınıza, teklifinize ve ekonominize bağlıdır. Görüşmede gerçekçi bir başlangıç noktası öneririz.",
+        "cta": "Görüşme planlayın"
+      },
+      "insights": {
+        "cta": "Bizimle konuşun"
+      },
+      "faq": {
+        "eyebrow": "SSS",
+        "heading": "Bilmeniz gereken",
+        "headingMuted": "her şey.",
+        "asideTitle": "Belirli bir şey mi arıyorsunuz?",
+        "asideCopy": "Her iyi kampanya net bir stratejiyle başlar. Sizinkini konuşalım.",
+        "asideCta": "Görüşme planlayın",
+        "emailLead": "E-postayı mı tercih edersiniz? Adresimiz:",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "İletişim",
+        "heading": "Size nasıl",
+        "headingMuted": "yardımcı olabiliriz?",
+        "interestLabel": "İlgilendiğim konu",
+        "submit": "Mesaj gönder",
+        "consent": "Göndererek şunları kabul etmiş olursunuz:"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Tüm vaka çalışmalarını görün"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Ne yapıyoruz",
+      "heading": "Üç hizmet.",
+      "headingMuted": "Tek büyüme sistemi.",
+      "cta": {
+        "label": "Tüm hizmetleri keşfedin"
+      },
+      "short": {
+        "meta": "Hedeflerinize göre kurgulanan Facebook ve Instagram kampanyaları.",
+        "google": "Daha akıllı teklifle yüksek niyetli aramaları yakalayın.",
+        "tracking": "Güvenebileceğiniz sunucu taraflı CAPI ve raporlama."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Anlamlı ölçüm",
+        "title": "Rakamlar daha net bir hikâye anlatsın.",
+        "text": "İyi raporlama ne olduğunu, bunun ne anlama gelebileceğini ve sırada neyin test edileceğini anlamanıza yardımcı olmalı.",
+        "chips": [
+          "Ne oldu",
+          "Ne anlama geliyor",
+          "Sırada ne test edilecek"
+        ]
+      },
+      {
+        "label": "Amaçlı test",
+        "title": "Kreatif bir tahmin değil, bir diyalogdur.",
+        "text": "Net hipotezleri test edin, insanların nasıl tepki verdiğini öğrenin ve bu içgörülerle bir sonraki versiyonu güçlendirin.",
+        "chips": [
+          "Mesaj",
+          "Kitle",
+          "Öğrenim"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Nasıl düşünüyoruz",
+      "heading": "Tıklamanın ötesinde.",
+      "headingAccent": "Önemli olana daha yakın.",
+      "copy": "Bir kampanyanın detaylarını büyük resimle birleştiriyoruz: müşteri niyeti, işe yarayan kreatif ve işi ileri taşıyan kararlar."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Reklam bütçenizi akıllı büyümeye dönüştürün.",
+        "cta": "Strateji görüşmesi planlayın"
+      },
+      "/services": {
+        "title": "Meta, Google ve sunucu taraflı izleme, uçtan uca yönetilir.",
+        "cta": "Hizmetleri keşfedin"
+      },
+      "/approach": {
+        "title": "Denetim, kurulum, lansman, ölçek. ROAS için tasarlanmış bir süreç.",
+        "cta": "Yaklaşımımızı görün"
+      },
+      "/results": {
+        "title": "Altı hesap. Gerçek önce-sonra rakamları.",
+        "cta": "Sonuçları görün"
+      },
+      "/pricing": {
+        "title": "$300/ay sabit veya harcamanın %10-15'i. Ek ücret yok.",
+        "cta": "Fiyatlar ve ROI"
+      },
+      "/contact": {
+        "title": "Hedeflerinizi anlatın. 2 saat içinde yanıt veriyoruz.",
+        "cta": "Sohbete başlayın"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Ana sayfa"
+      },
+      {
+        "label": "Hizmetler"
+      },
+      {
+        "label": "Yaklaşım"
+      },
+      {
+        "label": "Sonuçlar"
+      },
+      {
+        "label": "Fiyatlar"
+      },
+      {
+        "label": "İletişim"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Reklamlar kaydırılıp geçilir.",
+        "Sizinkiler geçilmeyecek."
+      ],
+      "copy": "Meta ve Google reklamlarınız için ücretsiz denetim. Satış konuşması yok.",
+      "primary": {
+        "label": "Ücretsiz görüşme planlayın"
+      },
+      "secondary": {
+        "label": "Önce sonuçları görün"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Resmi Reklam Ağları",
+      "copy": "Yüksek dönüşüm sağlayan kanallarda tek, tutarlı ve veriye dayalı strateji"
+    },
+    "PLATFORM_TRUST": [
+      "Sunucu taraflı CAPI ve birinci taraf sinyal",
+      "Meta Sertifikalı ve Google Premier uzmanlar",
+      "Çok temaslı atıflandırma, çift sayım yok"
+    ],
+    "PRICING": {
+      "eyebrow": "Şeffaf fiyatlandırma",
+      "heading": "Öngörülebilir yatırım.",
+      "headingMuted": "Harcamaya sıfır ek ücret.",
+      "copy": "Medya satın alma uzmanımızı Meta veya Google Ads hesabınıza davet edin. Hesabın içinden kurar, test eder ve optimize ederiz; reklam harcamanız kendi kartınızda kalır.",
+      "plans": [
+        {
+          "kicker": "Aylık sabit",
+          "name": "Özel Reklam Yöneticisi",
+          "unit": "/ ay",
+          "blurb": "Doğrudan Meta veya Google Ads hesabınızda çalışan uzaktan reklam yöneticiniz.",
+          "features": [
+            "Meta (FB ve IG) veya Google Ads hesabınıza yönetici olarak eklenir",
+            "Her kampanya türü: talep, satış, WhatsApp sohbeti, arama, trafik",
+            "Reklam harcamasının %100'ü kartınızdan, sıfır ek ücret",
+            "Hedefleme, metin, kreatif kurulumu ve CAPI izleme",
+            "Günlük takip, bütçe ayarı ve zayıf reklamları durdurma",
+            "WhatsApp veya Loom ile haftalık rapor ve video denetim",
+            "30 günde bir yenilenir. İstediğiniz zaman iptal edin veya durdurun"
+          ],
+          "cta": "Özel yönetici edinin"
+        },
+        {
+          "kicker": "Harcama payı",
+          "name": "Performans Ortağı",
+          "unit": "/ reklam harcamasının",
+          "blurb": "Harcama hacminize bağlı esnek, yarı zamanlı yönetim.",
+          "features": [
+            "Gerçek aylık reklam harcamasının %10–15'ini ödeyin",
+            "Meta veya Google hesaplarınızda tam yönetim",
+            "Reklam harcaması doğrudan ödeme yönteminizden çekilir",
+            "Tüm huni: yeni kitle, yeniden hedefleme ve benzer kitleler",
+            "Sürekli kreatif, hook ve açı testleri",
+            "Bütçenin her gün kazanan reklam setlerine yönlendirilmesi",
+            "WhatsApp'ta öncelikli doğrudan erişim"
+          ],
+          "cta": "Performans ortaklığı başlatın",
+          "badge": "Önerilen"
+        }
+      ],
+      "guarantees": [
+        "%100 reklam hesabı sahipliği",
+        "Bütçe kendi kartınızda",
+        "30 günlük yenilenen sözleşmeler",
+        "Haftalık şeffaf raporlar"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Adocial İşletim Sistemi",
+      "heading": "Özenli çalışma.",
+      "headingAccent": "Adım adım tasarlandı.",
+      "copy": "Neyi test ettiğimizi, bunun neden önemli olduğunu ve her doların nereye gittiğini her zaman bilirsiniz. Göstermelik metrik yok, gizemli tablo yok, kara kutu yok.",
+      "cta": {
+        "label": "Hedeflerinizi konuşalım"
+      },
+      "capacity": "Bu ay 2 yeni iş ortağı kabul ediyoruz"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "%100 Hesap Sahipliği",
+        "unit": "yüzde sizin",
+        "note": "Tam yönetici erişimi",
+        "value": "Her zaman",
+        "text": "Reklam hesaplarınıza, piksellerinize ve kreatif varlıklarınıza her zaman tam yönetici erişiminiz olur."
+      },
+      {
+        "title": "Haftalık Loom Video Özetleri",
+        "unit": "her hafta video",
+        "note": "Loom anlatımı",
+        "value": "Haftalık",
+        "text": "Medya satın alma uzmanınız her hafta metrikleri ve sonraki testleri anlatan dürüst bir video kaydeder."
+      },
+      {
+        "title": "7 Günlük Kreatif Sprintler",
+        "unit": "gün / sprint",
+        "note": "Yeni kreatif her",
+        "value": "7 günde",
+        "text": "Her 7 günde yeni açılar, hook'lar ve formatlarla sürekli kreatif yenileme."
+      },
+      {
+        "title": "Özel Kıdemli Uzman",
+        "unit": "kıdemli uzman hesabınızda",
+        "note": "Junior'a devir yok",
+        "value": "Bire bir",
+        "text": "Hesabınızı baştan sona tek bir kıdemli medya satın alma uzmanı yönetir. Junior'a devir yok, aracı hesap yöneticisi yok."
+      },
+      {
+        "title": "Uzun Vadeli Taahhüt Yok",
+        "unit": "ay taahhüt",
+        "note": "Yenilenen sözleşme",
+        "value": "30 gün",
+        "text": "12 aylık bağlayıcı sözleşme yok. 30 günlük yenilenen sözleşmelerle çalışır, güveninizi her ay yeniden kazanırız."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "1-3. günler",
+        "title": "Denetim ve Keşif",
+        "summary": "Bütçenin nereden sızdığını ve ölçeğin nerede saklandığını bulun.",
+        "deliverable": "24 maddelik denetim ve büyüme yol haritası",
+        "outcome": "Boşa giden %20–35 harcamayı tespit edin",
+        "points": [
+          "Boşa harcama ve piksel sağlığı denetimi",
+          "Toplam CAC ve başabaş ROAS modeli",
+          "Rakip kreatif analizi",
+          "Davetle erişim, asla şifre yok"
+        ],
+        "description": "Bütçenin tam olarak nerede boşa gittiğini ve anında ölçekleme potansiyelinin nerede olduğunu belirlemek için geçmiş harcamanızı, piksel sağlığınızı, CAC karşılaştırmalarınızı ve kreatif geçmişinizi analiz ederiz."
+      },
+      {
+        "timing": "4-5. günler",
+        "title": "Strateji ve Mimari",
+        "summary": "Birim ekonominize göre kurulan tam huni yapısı.",
+        "deliverable": "Çok platformlu büyüme haritası",
+        "outcome": "Kampanyalar 3–5 iş gününde yayında",
+        "points": [
+          "Meta ve Google'da tam huni yapısı",
+          "Kitle hariç tutmaları ve teklif açıları",
+          "Marjlarınıza göre test bütçeleri",
+          "Shopify, HubSpot ve CRM senkronu planlanır"
+        ],
+        "description": "Meta ve Google'da tam huni kampanya yapıları kurar; kitle hariç tutmalarını, özel teklif açılarını ve birim ekonominize göre test bütçelerini yapılandırırız."
+      },
+      {
+        "timing": "Haftalık sprintler",
+        "title": "Lansman ve Sinyal Doğrulama",
+        "summary": "Güvenebileceğiniz sunucu taraflı izlemeyle yayına geçin.",
+        "deliverable": "Cloudflare CAPI + GTM sunucu konteyneri",
+        "outcome": "%99.4 olay eşleşme oranı",
+        "points": [
+          "Meta ve Google için sunucu taraflı CAPI",
+          "Olay tekilleştirme, EMQ 9.0+",
+          "7 günlük sprintler: 3 hook × 2 gövde × 2 CTA",
+          "3 saniye tutmak için kurgulanan hook'lar"
+        ],
+        "description": "Tüm kampanyalar, %100 sinyal doğruluğu için doğrulanmış birinci taraf CAPI sunucu izlemesiyle başlar. Yüksek dönüşümlü kreatif açılar devreye alır ve algoritmalar için veri toplarız."
+      },
+      {
+        "timing": "Sürekli",
+        "title": "Ölçekleme, Optimizasyon ve Raporlama",
+        "summary": "Kaybedenleri kesin, kazananları ölçekleyin, her hafta sade bir dille raporlayın.",
+        "deliverable": "Haftalık Loom denetimleri + Slack portalı",
+        "outcome": "3 kat daha uzun kreatif ömrü",
+        "points": [
+          "Bütçeler %15–20'lik adımlarla ölçeklenir",
+          "Yorgunluk kapatıcılar kaybedenleri erken keser",
+          "Google'da teklif sınırları ve negatif anahtar kelimeler",
+          "Ham rakamlar üzerine 10 dakikalık Loom"
+        ],
+        "description": "Kârsız reklam setlerini hızla kapatır, kazanan hook'lara yükleniriz ve her hafta şeffaf, jargonsuz metriklerle Loom video anlatımları sunarız."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Denetlenmiş performans",
+      "heading": "Müşteri hesaplarında",
+      "headingMuted": "belgelenmiş sonuçlar.",
+      "copy": "Her kampanya müşterinin kendi reklam hesabında çalışır; bu yüzden aşağıdaki her rakamı müşteri de görebilir.",
+      "challengeLabel": "Zorluk",
+      "solutionLabel": "Çözüm",
+      "filters": [
+        "Tümü",
+        "DTC e-ticaret",
+        "B2B talep üretimi",
+        "Tüketici markaları"
+      ],
+      "cta": "Reklam hesabımı ücretsiz denetleyin",
+      "ownership": "Tüm veriler, pikseller, dönüşümler ve kreatifler sizin mülkünüz olarak kalır."
+    },
+    "ROI": {
+      "eyebrow": "ROI simülatörü",
+      "heading": "Getirinizi hesaplayın,",
+      "headingMuted": "gizli ek ücret olmadan.",
+      "copy": "Tahmini satışları, marj artışını ve $300/ay sabit ücretin %15 ajans ücretine göre ne kadar tasarruf sağladığını görmek için aylık bütçe ve hedef ROAS belirleyin.",
+      "roas": {
+        "marks": [
+          "2.5x başabaş",
+          "4.2x Adocial ort.",
+          "6.0x yüksek ölçek"
+        ]
+      },
+      "cta": "Bu planı WhatsApp'ta oluşturun",
+      "note": "Tahminler örnek amaçlıdır, sonuç garantisi değildir."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Meta Ads Yönetimi",
+        "description": "Özenli hedefleme, kreatif deneyler ve iş hedeflerinize göre kurgulanan kampanyalarla Facebook ve Instagram'da doğru kişilere ulaşın.",
+        "summary": "Tam huni kampanya planlaması, dinamik kreatif testleri, yüksek niyetli kitle segmentasyonu ve Meta ekosisteminde algoritmik ölçekleme.",
+        "linkLabel": "Meta Ads'i keşfedin",
+        "tags": [
+          "Tam huni planlama",
+          "Dinamik kreatif testleri",
+          "Kitle segmentasyonu"
+        ],
+        "points": [
+          "Tam huni kitle segmentasyonu",
+          "Hook, gövde ve CTA'larda dinamik kreatif testleri",
+          "Yorgunluk kapatıcılar ve bütçe dengeleme",
+          "Yerel 9:16 Reels ve UGC çerçeveleri"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "Ort. ROAS"
+          },
+          {
+            "label": "Sprint başına hook × açı"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Google Ads Yönetimi",
+        "description": "Odaklı arama kampanyaları, daha akıllı anahtar kelime kararları ve sürekli teklif ile açılış sayfası optimizasyonuyla müşterilere niyetin yüksek olduğu anda ulaşın.",
+        "summary": "Yüksek niyetli aramaları yakalama, negatif anahtar kelime kurgusu, Smart Bidding uyumu ve talep edinme için tasarlanmış ticari kitle feed'leri.",
+        "linkLabel": "Google Ads'i keşfedin",
+        "tags": [
+          "Yüksek niyetli arama",
+          "Negatif anahtar kelime kurgusu",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Negatif anahtar kelime kurgusu, geniş eşleme kaybı yok",
+          "Gereksiz sorguları eleyen tam eşleme katmanları",
+          "Arama, Haritalar ve YouTube'da Performance Max",
+          "Hedef CPA ve hedef ROAS ile Smart Bidding"
+        ],
+        "stats": [
+          {
+            "label": "Tam eşleme Kalite Puanı"
+          },
+          {
+            "label": "Gereksiz sorgulara harcanan"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "İzleme ve Optimizasyon",
+        "description": "Net ölçüm, faydalı raporlama, yapılandırılmış testler ve veriye dayalı pratik adımlarla neyin işe yaradığını anlayın.",
+        "summary": "Sunucu taraflı Conversion API kurulumu, çok temaslı olay doğrulama, sıfır iOS veri kaybı ve veriye dayalı bütçe kararları için yapılandırılmış testler.",
+        "linkLabel": "Optimizasyonu keşfedin",
+        "tags": [
+          "Sunucu taraflı CAPI",
+          "Çok temaslı doğrulama",
+          "Yapılandırılmış test"
+        ],
+        "points": [
+          "Reklam engelleyicileri ve iOS'u aşan birinci taraf sunucu token'ları",
+          "Çok temaslı tekilleştirme, çift sayım yok",
+          "Shopify, HubSpot ve CRM çevrimdışı olayları",
+          "Hesabınızın içinden haftalık Loom denetimleri"
+        ],
+        "stats": [
+          {
+            "label": "Olay eşleşme kalitesi"
+          },
+          {
+            "value": "38ms",
+            "label": "Sunucu CAPI gecikmesi"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Başlayın",
+      "headingLead": "Reklam harcamanızı",
+      "headingAccent": "ölçeklemeye",
+      "headingTail": "hazır mısınız?",
+      "copy": "Ölçülebilir büyüme, size ait bir hesap ve her hafta rapor veren bir ekip istiyorsanız, doğru yerdesiniz.",
+      "cta": {
+        "label": "30 dk'lık görüşme planlayın"
+      },
+      "kicker": [
+        "30 günlük yenilenen sözleşme",
+        "Harcamaya sıfır ek ücret",
+        "Reklam hesabı sizindir"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Ne yapıyoruz",
+      "heading": "İyi reklam şans değildir.",
+      "headingAccent": "Bilinçli olarak kurulur.",
+      "copy": "İlk tıklamadan anlamlı aksiyona kadar strateji, kreatif testleri ve ölçümü bir araya getirerek her kararı daha düşünülmüş hâle getiriyoruz."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Hizmetler",
+      "heading": "Üç hizmet.",
+      "headingMuted": "Tek büyüme sistemi.",
+      "copy": "Meta, Google ve sunucu taraflı izleme, aynı ekip tarafından tek bir plan olarak yürütülür.",
+      "cta": "Görüşme planlayın",
+      "clientsCta": {
+        "title": "Size uygun olup olmadığından emin değil misiniz?",
+        "text": "İşletmenizi anlatın. Ücretli reklamın mantıklı olup olmadığını dürüstçe söyleyelim."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Tek bir Advantage+ planı"
+      },
+      "google": {
+        "badge": "+%422 demo",
+        "source": "LedgerPulse Global · Google Search"
+      },
+      "tracking": {
+        "badge": "4.4x toplam ROAS",
+        "source": "Nordic Home & Decor · sunucu taraflı CAPI"
+      },
+      "reporting": {
+        "title": "Raporlama ve Ölçekleme",
+        "description": "Her hizmet aynı noktaya varır: beş dakikada okuyabileceğiniz haftalık bir rapor ve bir sonraki doların nereye gideceğine dair net bir karar.",
+        "tags": [
+          "Haftalık şeffaf raporlar",
+          "Bütçe yeniden dağıtım kararları",
+          "Yalnızca kanıtlanmışı ölçekle"
+        ],
+        "rows": [
+          {
+            "label": "Aylık harcama"
+          },
+          {
+            "label": "Toplam ROAS"
+          },
+          {
+            "label": "Aylık satış"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 gün"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Reklam bütçenizi akıllı büyümeye dönüştürün",
+      "tagline": "İddialı İşletmeler için Performans Reklamcılığı",
+      "description": "Adocial; ABD, Birleşik Krallık, Kanada, Avustralya ve uluslararası pazarlardaki iddialı işletmelerin stratejik Meta ve Google reklamlarıyla nitelikli talep toplamasına ve gelirini büyütmesine yardımcı olur.",
+      "ogDescription": "ABD, Birleşik Krallık, Kanada ve Avustralya'daki iddialı işletmeler için stratejik, performans odaklı reklamcılık.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Performans Reklam Ajansı",
+        "Meta Ads Yönetimi",
+        "Google Ads Yönetimi",
+        "ABD Dijital Reklam Ajansı",
+        "Facebook Reklamları Birleşik Krallık Kanada Avustralya",
+        "Dönüşüm Oranı Optimizasyonu",
+        "Sunucu Taraflı CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Adocial farkı",
+      "heading": "Her tıklamanın bir hikâyesi var.",
+      "headingAccent": "Onu anlayalım.",
+      "copy": "Reklam, tüm parçalar birbirine bağlandığında en iyi sonucu verir: net bir teklif, doğru kitle, kullanışlı bir açılış deneyimi ve öğrenmenize yardımcı olan ölçüm.",
+      "coreLabel": "Büyüme sistemi",
+      "nodes": [
+        {
+          "title": "Kitle",
+          "text": "Amaçlı erişim"
+        },
+        {
+          "title": "Kampanyalar",
+          "text": "Test et ve öğren"
+        },
+        {
+          "title": "Ölçüm",
+          "text": "Önemli olanı izle"
+        },
+        {
+          "title": "Optimizasyon",
+          "text": "İçgörüyle geliştir"
+        }
+      ],
+      "features": [
+        {
+          "title": "Önce strateji, sonra bütçe",
+          "text": "Herkese uyan tek bir kampanyayla değil, iş hedefleri ve müşteri niyetiyle başlayın."
+        },
+        {
+          "title": "Önemli olanı ölçün",
+          "text": "Yalnızca göstermelik metriklere değil, anlamlı aksiyonlara ve net raporlamaya odaklanın."
+        },
+        {
+          "title": "Öğrenmeye ve gelişmeye devam edin",
+          "text": "Daha bilinçli kararlar için yapılandırılmış testler ve düzenli değerlendirmeler kullanın."
+        }
+      ]
+    }
+  }
+}

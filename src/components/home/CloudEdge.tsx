@@ -9,9 +9,9 @@ const PUFFS = [
   { left: "84%", width: "24%" },
 ] as const;
 
-const FADE_FROM = { white: "from-white", canvas: "from-canvas" } as const;
-const FADE_TO = { white: "to-white", canvas: "to-canvas" } as const;
-const PUFF = { white: "bg-white", canvas: "bg-canvas" } as const;
+const FADE_FROM = { white: "from-paper", canvas: "from-canvas" } as const;
+const FADE_TO = { white: "to-paper", canvas: "to-canvas" } as const;
+const PUFF = { white: "bg-paper", canvas: "bg-canvas" } as const;
 
 type Tone = keyof typeof FADE_FROM;
 

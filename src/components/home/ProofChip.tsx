@@ -43,9 +43,9 @@ export function ProofChip({
       <motion.div
         animate={reduce ? undefined : { y: [0, -10, 0] }}
         transition={{ duration: 5 + delay * 2, repeat: Infinity, ease: "easeInOut", delay }}
-        className="flex items-center gap-3 rounded-2xl border border-line bg-white p-2.5 pr-4 shadow-[0_18px_40px_-20px_rgba(11,22,51,0.25)]"
+        className="flex items-center gap-3 rounded-2xl border border-line bg-paper p-2.5 pr-4 shadow-[0_18px_40px_-20px_rgba(11,22,51,0.25)]"
       >
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-tint text-brand-strong">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-tint text-brand-ink">
           <Icon className="h-5 w-5" aria-hidden="true" />
         </span>
         <span className="flex flex-col">

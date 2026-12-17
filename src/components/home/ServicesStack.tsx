@@ -1,10 +1,12 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { m, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { HOME_SERVICES, SERVICES } from "@/data/siteData";
+import type { SERVICES } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /*
  * Home services as three tall vertical cards: illustration on top, copy below.
@@ -15,13 +17,15 @@ import { HOME_SERVICES, SERVICES } from "@/data/siteData";
 type Service = (typeof SERVICES)[number];
 
 function ServiceCard({ s, i }: { s: Service; i: number }) {
+  const { HOME_SERVICES } = useSiteData();
+  const t = useTranslations("ui.ServicesStack");
   const image = HOME_SERVICES.images[s.id];
   return (
     <Link
       href={HOME_SERVICES.cta.href}
-      className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-line bg-white p-3 text-ink transition-colors duration-300 hover:border-line-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+      className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-line bg-paper p-3 text-ink transition-colors duration-300 hover:border-line-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
     >
-      <span className="relative block aspect-[4/3] overflow-hidden rounded-[18px] bg-canvas lg:aspect-[5/4]">
+      <span className="art-well relative block aspect-[4/3] overflow-hidden rounded-[18px] bg-canvas lg:aspect-[5/4]">
         {image && (
           <Image
             src={image}
@@ -34,7 +38,7 @@ function ServiceCard({ s, i }: { s: Service; i: number }) {
       </span>
 
       <span className="flex flex-1 flex-col px-3 pt-6 pb-3 lg:px-5 lg:pt-8 lg:pb-5">
-        <span className="font-display text-figure-sm leading-none tracking-[-0.05em] text-brand-strong">
+        <span className="font-display text-figure-sm leading-none tracking-[-0.05em] text-brand-ink">
           0{i + 1}
         </span>
         <span className="mt-5 block type-h3-compact text-ink">{s.title}</span>
@@ -47,9 +51,9 @@ function ServiceCard({ s, i }: { s: Service; i: number }) {
           ))}
         </span>
         <span className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-5">
-          <span className="type-button-sm text-ink">Read more</span>
+          <span className="type-button-sm text-ink">{t("readMore")}</span>
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink transition-colors duration-300 group-hover:border-brand-strong group-hover:bg-brand-strong group-hover:text-white">
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
           </span>
         </span>
       </span>
@@ -58,6 +62,7 @@ function ServiceCard({ s, i }: { s: Service; i: number }) {
 }
 
 export function ServicesStack() {
+  const { SERVICES } = useSiteData();
   const reduce = useReducedMotion();
   return (
     <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-5">

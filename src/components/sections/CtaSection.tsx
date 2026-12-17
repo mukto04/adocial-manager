@@ -1,11 +1,12 @@
 import { Check } from "lucide-react";
 import { Button, ArrowIcon } from "@/components/ui/button";
 import { Reveal } from "@/components/motion/MotionPrimitives";
-import { CONTACT, CTA } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 export function CtaSection() {
+  const { CONTACT, CTA } = useSiteData();
   return (
-    <section id="contact" className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0">
+    <section id="contact" className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0">
       <div className="mx-auto max-w-[1040px]">
         {/* White text on #1A45B8 = 8.12:1 (AAA) */}
         <div className="relative flex flex-col items-center justify-center text-center rounded-[20px] overflow-hidden min-h-[300px] md:min-h-[369px] px-6 py-14 bg-brand-strong">

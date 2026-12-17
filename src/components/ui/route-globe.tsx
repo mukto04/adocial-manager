@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useTranslations } from "next-intl";
 import {
   drawGlobe,
   landDots,
@@ -81,6 +82,7 @@ export function RouteGlobe({
   className = "",
   style,
 }: Props) {
+  const tr = useTranslations("ui.RouteGlobe");
   const host = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const [hover, setHover] = useState<{ p: Place; x: number; y: number } | null>(
@@ -365,7 +367,7 @@ export function RouteGlobe({
         ref={canvas}
         className="rg__canvas"
         role="img"
-        aria-label={`A globe with ${places.length} routes from ${hub.name}`}
+        aria-label={tr("ariaLabel", { count: places.length, hub: hub.name })}
       />
       {hover && (
         <div
@@ -376,7 +378,7 @@ export function RouteGlobe({
           <strong>{hover.p.name}</strong>
           {hover.p.note && (
             <span className="type-small">
-              {showFrom ? `${hover.p.note} from ${hub.name}` : hover.p.note}
+              {showFrom ? tr("noteFrom", { note: hover.p.note, hub: hub.name }) : hover.p.note}
             </span>
           )}
         </div>
@@ -384,7 +386,7 @@ export function RouteGlobe({
       <ul className="rg__sr">
         {places.map((p) => (
           <li key={p.name}>
-            {hub.name} to {p.name}
+            {tr("route", { hub: hub.name, place: p.name })}
             {p.note ? `, ${p.note}` : ""}
           </li>
         ))}

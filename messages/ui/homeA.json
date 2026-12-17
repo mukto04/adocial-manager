@@ -1,0 +1,53 @@
+{
+  "ApproachSection": {
+    "cta": "Book a free strategy call"
+  },
+  "CaseStudies": {
+    "caseLabel": "Case {num} · {client}",
+    "readCase": "Read the case",
+    "caseVisual": "Case visual",
+    "caseOfTotal": "Case {index} of {total}",
+    "clientResults": "Client results",
+    "caseStudies": "Case studies",
+    "caseCounter": "Case {current} / {total}",
+    "fromBefore": "from {before}"
+  },
+  "ChannelsOrbit": {
+    "googleAds": "Google Ads",
+    "serverSideTracking": "Server-side tracking",
+    "metaAds": "Meta Ads",
+    "creativeTesting": "Creative testing",
+    "youtubeAds": "YouTube Ads",
+    "audienceTargeting": "Audience targeting",
+    "instagramAds": "Instagram Ads",
+    "clearReporting": "Clear reporting"
+  },
+  "ContactBlock": {
+    "errorNameEmail": "Please add your name and email.",
+    "errorInvalidEmail": "Please enter a valid email address.",
+    "success": "Message received! We'll reply within 24 hours.",
+    "whatsappChat": "WhatsApp chat",
+    "fullFormLink": "Prefer the full strategy form? →",
+    "name": "Name*",
+    "email": "Email*",
+    "message": "Message",
+    "termsLink": "terms and privacy policy",
+    "sending": "Sending…",
+    "consent": "By submitting, you agree to our <link>terms and privacy policy</link>."
+  },
+  "EngageTabs": {
+    "servicesLabel": "Services"
+  },
+  "EngineDashboard": {
+    "caption": "Active campaign structure",
+    "campaign": "Campaign",
+    "spend": "Spend"
+  },
+  "FaqBlock": {
+    "stillHaveQuestions": "Still have questions?"
+  },
+  "IntegrationsWall": {
+    "supportedPlatforms": "Supported platforms",
+    "howWeWork": "How we work"
+  }
+}

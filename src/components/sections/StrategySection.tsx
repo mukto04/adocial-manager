@@ -1,22 +1,25 @@
 import { Crosshair, Megaphone, Activity, Sparkles } from "lucide-react";
-import { STRATEGY } from "@/data/siteData";
+import { useTranslations } from "next-intl";
+import { useSiteData } from "@/i18n/site-data";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 
 const NODE_ICONS = [Crosshair, Megaphone, Activity, Sparkles];
 
 export function StrategySection() {
+  const { STRATEGY } = useSiteData();
+  const t = useTranslations("ui.StrategySection");
   return (
     <section
       id="approach"
-      className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
+      className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0 scroll-mt-12"
     >
       <div className="mx-auto max-w-[1320px] grid grid-cols-1 lg:grid-cols-[440px_1fr] 2xl:grid-cols-[513px_1fr] gap-10 lg:gap-14 2xl:gap-[115px] items-center">
         {/* Left: growth-system visual */}
         <Reveal scaleFrom={0.9} yOffset={0}>
           <div
             role="img"
-            aria-label="Adocial growth system: audience, campaigns, measurement and optimization"
+            aria-label={t("visualLabel")}
             className="relative w-full min-h-[360px] sm:min-h-0 sm:aspect-[513/420] rounded-[20px] overflow-hidden bg-surface border border-line p-5 sm:p-6"
           >
             <div
@@ -35,9 +38,9 @@ export function StrategySection() {
                 return (
                   <div
                     key={node.title}
-                    className={`flex flex-col rounded-[16px] border border-line bg-white p-4 sm:p-5 ${right ? "items-end text-right" : "items-start"} ${bottom ? "justify-end" : "justify-start"}`}
+                    className={`flex flex-col rounded-[16px] border border-line bg-paper p-4 sm:p-5 ${right ? "items-end text-end" : "items-start"} ${bottom ? "justify-end" : "justify-start"}`}
                   >
-                    <Icon className="h-6 w-6 text-brand-strong" aria-hidden="true" />
+                    <Icon className="h-6 w-6 text-brand-ink" aria-hidden="true" />
                     <p className="mt-3 type-body-medium text-ink">{node.title}</p>
                     <p className="type-label text-ink-secondary">{node.text}</p>
                   </div>
@@ -47,9 +50,7 @@ export function StrategySection() {
             <div className="absolute left-1/2 top-1/2 flex h-[92px] w-[92px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border-[6px] border-surface bg-brand-strong text-center">
               <span className="type-label-medium text-white">adocial.</span>
               <span className="text-micro font-semibold uppercase leading-tight tracking-[0.08em] text-white">
-                Growth
-                <br />
-                system
+                {t.rich("growthSystem", { br: () => <br /> })}
               </span>
             </div>
           </div>

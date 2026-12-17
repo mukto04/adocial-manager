@@ -14,9 +14,10 @@ import {
   useTransform,
   type MotionValue,
 } from "framer-motion";
+import { useTranslations } from "next-intl";
 import { Target, type LucideIcon } from "lucide-react";
 import { PlatformIcon } from "@/components/sections/PlatformIcon";
-import { HOME } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 import { SectionLabel } from "@/components/home/primitives";
 
 /*
@@ -26,16 +27,18 @@ import { SectionLabel } from "@/components/home/primitives";
  */
 
 type Item = { label: string; platform?: string; icon?: LucideIcon; image?: string };
+type ItemDef = Omit<Item, "label"> & { key: string };
 
-const ITEMS: Item[] = [
-  { label: "Google Ads", platform: "google" },
-  { label: "Server-side tracking", image: "/images/orbit/verified-badge.png" },
-  { label: "Meta Ads", platform: "meta" },
-  { label: "Creative testing", image: "/images/orbit/gear-check.png" },
-  { label: "YouTube Ads", platform: "youtube" },
-  { label: "Audience targeting", icon: Target },
-  { label: "Instagram Ads", platform: "instagram" },
-  { label: "Clear reporting", image: "/images/orbit/growth-chart.png" },
+/* Labels come from ui.ChannelsOrbit.<key>. */
+const ITEMS: ItemDef[] = [
+  { key: "googleAds", platform: "google" },
+  { key: "serverSideTracking", image: "/images/orbit/verified-badge.png" },
+  { key: "metaAds", platform: "meta" },
+  { key: "creativeTesting", image: "/images/orbit/gear-check.png" },
+  { key: "youtubeAds", platform: "youtube" },
+  { key: "audienceTargeting", icon: Target },
+  { key: "instagramAds", platform: "instagram" },
+  { key: "clearReporting", image: "/images/orbit/growth-chart.png" },
 ];
 
 // Phases over the pinned track (0..1):
@@ -74,9 +77,9 @@ function OrbitItem({ item, index, progress }: { item: Item; index: number; progr
       style={{ x, y, scale, opacity }}
       className="absolute left-1/2 top-1/2 flex w-[100px] md:w-[148px] flex-col items-center text-center will-change-transform"
     >
-      <span className="flex h-16 w-16 md:h-[90px] md:w-[90px] items-center justify-center rounded-[18px] md:rounded-[24px] border border-line bg-white shadow-[0_8px_20px_-14px_rgba(11,22,51,0.2)] [&_svg]:h-8 [&_svg]:w-8 md:[&_svg]:h-11 md:[&_svg]:w-11">
+      <span className="flex h-16 w-16 md:h-[90px] md:w-[90px] items-center justify-center rounded-[18px] md:rounded-[24px] border border-line bg-paper shadow-[0_8px_20px_-14px_rgba(11,22,51,0.2)] [&_svg]:h-8 [&_svg]:w-8 md:[&_svg]:h-11 md:[&_svg]:w-11">
         {item.image ? (
-          <span className="relative h-11 w-11 md:h-16 md:w-16">
+          <span className="art-well relative h-11 w-11 rounded-[10px] md:h-16 md:w-16 md:rounded-[14px]">
             <Image src={item.image} alt="" fill sizes="64px" className="object-contain mix-blend-multiply" />
           </span>
         ) : item.platform === "meta" ? (
@@ -84,7 +87,7 @@ function OrbitItem({ item, index, progress }: { item: Item; index: number; progr
         ) : item.platform ? (
           <PlatformIcon id={item.platform} />
         ) : Icon ? (
-          <Icon className="text-brand-strong" strokeWidth={1.8} aria-hidden="true" />
+          <Icon className="text-brand-ink" strokeWidth={1.8} aria-hidden="true" />
         ) : null}
       </span>
       <span className="mt-3 type-body-sm text-ink-secondary leading-tight">{item.label}</span>
@@ -95,6 +98,9 @@ function OrbitItem({ item, index, progress }: { item: Item; index: number; progr
 export function ChannelsOrbit() {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
+  const { HOME } = useSiteData();
+  const t = useTranslations("ui.ChannelsOrbit");
+  const items: Item[] = ITEMS.map(({ key, ...rest }) => ({ ...rest, label: t(key) }));
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
   // Spring-smoothed progress: JS-driven (see StatementReveal note) and free of scroll jitter.
   const live = useSpring(scrollYProgress, { stiffness: 140, damping: 30, mass: 0.4 });
@@ -121,12 +127,12 @@ export function ChannelsOrbit() {
         </m.h2>
 
         <div aria-hidden="true" className="absolute inset-0">
-          {ITEMS.map((item, i) => (
+          {items.map((item, i) => (
             <OrbitItem key={item.label} item={item} index={i} progress={progress} />
           ))}
         </div>
         {/* Screen readers get the list once */}
-        <p className="sr-only">{ITEMS.map((i) => i.label).join(", ")}</p>
+        <p className="sr-only">{items.map((i) => i.label).join(", ")}</p>
       </div>
     </div>
   );

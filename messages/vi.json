@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Biến chi phí quảng cáo thành tăng trưởng thông minh hơn",
+      "titleTemplate": "%s | Adocial — Agency quảng cáo hiệu suất",
+      "description": "Adocial giúp các doanh nghiệp tham vọng tại Mỹ, Anh, Canada, Úc và các thị trường quốc tế thu hút khách hàng tiềm năng chất lượng và tăng doanh thu nhờ quảng cáo Meta & Google bài bản.",
+      "ogDescription": "Quảng cáo chiến lược, tập trung vào hiệu suất cho các doanh nghiệp tham vọng tại Mỹ, Anh, Canada và Úc."
+    },
+    "home": {
+      "title": "Adocial — Biến chi phí quảng cáo thành tăng trưởng thông minh hơn",
+      "description": "Adocial giúp các doanh nghiệp tham vọng tại Mỹ, Anh, Canada, Úc và các thị trường quốc tế thu hút khách hàng tiềm năng chất lượng và tăng doanh thu nhờ quảng cáo Meta & Google bài bản."
+    },
+    "services": {
+      "title": "Dịch vụ",
+      "description": "Quản lý Meta Ads, quản lý Google Ads, theo dõi phía máy chủ & CAPI cho các doanh nghiệp tham vọng."
+    },
+    "approach": {
+      "title": "Cách chúng tôi làm",
+      "description": "Chiến lược trước chi tiêu, sprint sáng tạo 7 ngày, theo dõi phía máy chủ và báo cáo minh bạch hằng tuần: đó là cách Adocial vận hành quảng cáo trả phí."
+    },
+    "results": {
+      "title": "Kết quả",
+      "description": "Nghiên cứu điển hình với số liệu trước và sau từ các tài khoản Meta và Google Ads do Adocial quản lý."
+    },
+    "pricing": {
+      "title": "Bảng giá",
+      "description": "Phí quản lý cố định $300/tháng hoặc 10–15% chi phí quảng cáo, không phụ phí, hợp đồng cuốn chiếu 30 ngày. Tính thử ROI của bạn và xem các câu hỏi thường gặp."
+    },
+    "contact": {
+      "title": "Đặt lịch tư vấn chiến lược miễn phí",
+      "description": "Hãy chia sẻ về doanh nghiệp và mục tiêu của bạn. Đánh giá chiến lược miễn phí 15 phút cho Meta Ads, Google Ads và theo dõi chuyển đổi."
+    },
+    "legal": {
+      "title": "Pháp lý & Quyền riêng tư",
+      "description": "Quyền riêng tư, quyền sở hữu tài khoản và điều khoản hợp tác của Adocial."
+    },
+    "notFound": {
+      "title": "Không tìm thấy trang",
+      "description": "Trang bạn tìm không tồn tại hoặc đã được di chuyển."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Ngôn ngữ"
+    },
+    "ApproachSection": {
+      "cta": "Đặt lịch tư vấn miễn phí"
+    },
+    "CaseStudies": {
+      "caseLabel": "Case {num} · {client}",
+      "readCase": "Đọc case study",
+      "caseVisual": "Hình ảnh case",
+      "caseOfTotal": "Case {index} / {total}",
+      "clientResults": "Kết quả khách hàng",
+      "caseStudies": "Case study",
+      "caseCounter": "Case {current} / {total}",
+      "fromBefore": "từ {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Theo dõi phía máy chủ",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Thử nghiệm sáng tạo",
+      "youtubeAds": "Quảng cáo YouTube",
+      "audienceTargeting": "Nhắm mục tiêu đối tượng",
+      "instagramAds": "Quảng cáo Instagram",
+      "clearReporting": "Báo cáo rõ ràng"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Vui lòng nhập tên và email của bạn.",
+      "errorInvalidEmail": "Vui lòng nhập địa chỉ email hợp lệ.",
+      "success": "Đã nhận tin nhắn! Chúng tôi sẽ phản hồi trong 24 giờ.",
+      "whatsappChat": "Chat WhatsApp",
+      "fullFormLink": "Muốn điền form chiến lược đầy đủ? →",
+      "name": "Tên*",
+      "email": "Email*",
+      "message": "Tin nhắn",
+      "termsLink": "điều khoản và chính sách quyền riêng tư",
+      "sending": "Đang gửi…",
+      "consent": "Khi gửi, bạn đồng ý với <link>điều khoản và chính sách quyền riêng tư</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Dịch vụ"
+    },
+    "EngineDashboard": {
+      "caption": "Cấu trúc chiến dịch đang chạy",
+      "campaign": "Chiến dịch",
+      "spend": "Chi tiêu"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Vẫn còn câu hỏi?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Nền tảng được hỗ trợ",
+      "howWeWork": "Cách chúng tôi làm việc"
+    },
+    "IntroHero": {
+      "introduction": "Giới thiệu"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · 7 ngày qua",
+      "pauseVideo": "Tạm dừng video",
+      "playVideo": "Phát video"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Chào Adocial, tôi muốn có kế hoạch cho mức chi tiêu quảng cáo {spend}/tháng với mục tiêu ROAS {roas}x.",
+      "monthlyAdSpend": "Chi tiêu quảng cáo hằng tháng",
+      "perMonth": "{amount} / tháng",
+      "targetRoas": "ROAS mục tiêu",
+      "monthlyManagementFee": "Phí quản lý hằng tháng",
+      "typicalAgency": "Agency thông thường ({rate}% chi tiêu)",
+      "adocialFlatFee": "Phí cố định của Adocial",
+      "feeSummary": "Với ngân sách này, phí agency 15% là <strong>{agencyFee}/tháng</strong>. Adocial chỉ thu cố định <strong>{flatFee}/tháng</strong>, nên bạn giữ lại khoảng <brand>{saving}</brand> mỗi tháng để tái đầu tư vào các quảng cáo hiệu quả.",
+      "projectedMonthlyReturns": "Lợi nhuận dự kiến hằng tháng",
+      "estimatedGrossSales": "Doanh số gộp ước tính",
+      "marginLift": "Biên lợi nhuận tăng thêm sau chi phí quảng cáo",
+      "returnPerDollar": "Lợi nhuận trên mỗi $1 chi tiêu",
+      "feeSavedVsAgency": "Tiết kiệm so với agency 15%",
+      "feeSavedPerYear": "Tiết kiệm mỗi năm"
+    },
+    "ServicesStack": {
+      "readMore": "Xem thêm"
+    },
+    "VideoButton": {
+      "closeVideo": "Đóng video"
+    },
+    "WhySection": {
+      "typicalAgencies": "Agency thông thường",
+      "typicalAgenciesSr": "Agency thông thường:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Điều hướng trang",
+      "primaryNavigation": "Điều hướng chính",
+      "home": "Trang chủ Adocial",
+      "openMenu": "Mở menu",
+      "closeMenu": "Đóng menu",
+      "letsTalk": "Trò chuyện nhé"
+    },
+    "ThemeToggle": {
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Hệ thống",
+      "ariaLabel": "Giao diện: {name}. Chuyển sang {next}",
+      "title": "Giao diện: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Lên đầu trang"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "Email",
+      "newsletterLabel": "Audit tài khoản quảng cáo miễn phí. Để lại email của bạn.",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "đang mở form…",
+      "mark": "Từ $300/tháng · Không ràng buộc",
+      "aside": "Phục vụ US · UK · AU",
+      "auditCta": "audit.",
+      "talkCta": "trò chuyện.",
+      "chat": "whatsapp",
+      "privacy": "quyền riêng tư",
+      "terms": "điều khoản",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Đặt lịch gọi"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Lên đầu trang",
+      "home": "{name}, trang chủ",
+      "copyAddress": "Sao chép {email}",
+      "copyEmail": "Sao chép email",
+      "emailCopied": "đã sao chép email",
+      "onTheList": "bạn đã có trong danh sách",
+      "subscribe": "Đăng ký",
+      "localTime": "Giờ địa phương · {zone}",
+      "repin": "Ghim lại: xé một mép mới",
+      "pullPin": "Rút ghim"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Quả địa cầu với {count} tuyến từ {hub}",
+      "noteFrom": "{note} từ {hub}",
+      "route": "{hub} đến {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Vui lòng nhập tên và email công việc của bạn.",
+      "errorInvalidEmail": "Vui lòng nhập địa chỉ email hợp lệ.",
+      "successToast": "Đã nhận yêu cầu chiến lược! Chúng tôi sẽ phản hồi trong 24 giờ.",
+      "successBody": "Cảm ơn bạn, <strong>{name}</strong>. Một media buyer cấp cao của Adocial sẽ đánh giá mô hình kinh doanh của bạn và liên hệ qua <strong>{email}</strong> trong vòng 24 giờ.",
+      "chatWhatsApp": "Chat trên WhatsApp",
+      "sendAnother": "Gửi yêu cầu khác",
+      "nameLabel": "Tên của bạn",
+      "namePlaceholder": "Jane Smith",
+      "emailLabel": "Email công việc",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "Website",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "Ngân sách quảng cáo hằng tháng",
+      "goalsLabel": "Mục tiêu của bạn",
+      "goalsPlaceholder": "Chia sẻ đôi chút về mục tiêu của bạn…",
+      "required": "Bắt buộc",
+      "sending": "Đang gửi…"
+    },
+    "LegalPage": {
+      "eyebrow": "Thông tin",
+      "heading": "Pháp lý & Quyền riêng tư",
+      "copy": "Cách {legalName} xử lý dữ liệu, tài khoản quảng cáo của bạn và thỏa thuận hợp tác giữa chúng ta.",
+      "sections": {
+        "privacy": {
+          "title": "1. Quyền riêng tư",
+          "body": "Adocial chỉ thu thập thông tin liên hệ doanh nghiệp mà bạn chủ động gửi qua form yêu cầu chiến lược và form liên hệ. Chúng tôi không bao giờ bán, cho thuê hay chia sẻ dữ liệu liên hệ của khách hàng hoặc dữ liệu hiệu suất quảng cáo với bên thứ ba."
+        },
+        "ownership": {
+          "title": "2. Quyền sở hữu tài khoản & Bảo mật dữ liệu",
+          "body": "Bạn luôn giữ toàn quyền quản trị đối với tài khoản quảng cáo, pixel và tài sản sáng tạo của mình. Quyền truy cập được cấp qua phân quyền đối tác chính thức của nền tảng — không cần chia sẻ mật khẩu."
+        },
+        "terms": {
+          "title": "3. Điều khoản hợp tác",
+          "body": "Không ràng buộc 12 tháng. Chúng tôi làm việc theo thỏa thuận cuốn chiếu 30 ngày với kết quả bàn giao minh bạch và nỗ lực giành được sự tin tưởng của bạn mỗi tháng."
+        },
+        "contact": {
+          "title": "4. Liên hệ",
+          "body": "Với câu hỏi về quyền riêng tư, yêu cầu xóa dữ liệu hoặc điều khoản hợp tác, hãy email {email}."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Không bao gồm:"
+    },
+    "HeroSection": {
+      "principlesLabel": "Nguyên tắc làm việc của chúng tôi"
+    },
+    "NotFoundView": {
+      "eyebrow": "Lỗi",
+      "heading": "Không tìm thấy trang",
+      "copy": "Trang bạn tìm không tồn tại hoặc đã được di chuyển.",
+      "backHome": "Về trang chủ"
+    },
+    "ServicesSection": {
+      "bookCall": "Đặt lịch tư vấn miễn phí"
+    },
+    "StatementReveal": {
+      "label": "Chúng tôi làm gì",
+      "accentWords": "đúng người, chất lượng rõ ràng"
+    },
+    "StepsSection": {
+      "eyebrow": "Quy trình triển khai trực tiếp",
+      "heading": "Từ audit đến mở rộng quy mô.",
+      "deliverable": "Sản phẩm bàn giao"
+    },
+    "StrategySection": {
+      "visualLabel": "Hệ thống tăng trưởng Adocial: đối tượng, chiến dịch, đo lường và tối ưu",
+      "growthSystem": "Hệ thống<br></br>tăng trưởng"
+    },
+    "ServiceRows": {
+      "label": "Dịch vụ"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Theo dõi & Tối ưu"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Trụ cột trước",
+      "next": "Trụ cột tiếp theo",
+      "listLabel": "Cách chúng tôi đồng hành cùng bạn",
+      "show": "Hiển thị {title}",
+      "learnMore": "Tìm hiểu thêm"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Các bước quy trình",
+      "previous": "Bước trước",
+      "next": "Bước tiếp theo",
+      "deliverable": "Sản phẩm bàn giao",
+      "outcome": "Kết quả"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Search & Performance Max",
+        "tag": "Ý định cao"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ & Mở rộng",
+        "tag": "Số lượng & Quy mô"
+      },
+      {
+        "name": "Quảng cáo Instagram",
+        "spec": "Reels & Sáng tạo hình ảnh",
+        "tag": "Tăng tốc thương hiệu"
+      },
+      {
+        "name": "Quảng cáo YouTube",
+        "spec": "Chiến dịch Video Action",
+        "tag": "LTV cao"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "Thương mại điện tử DTC",
+        "lift": "+1,180% doanh thu",
+        "title": "Vượt mốc $50k/tháng với Advantage+ & CAPI",
+        "client": "Nordic Home & Decor",
+        "challenge": "Mắc kẹt ở ROAS 1.9x, mất 40% tín hiệu sau các bản cập nhật iOS và quảng cáo bị bão hòa.",
+        "solution": "Xây dựng lại CAPI phía máy chủ trên Cloudflare, chạy sprint hook UGC 7 ngày, mở rộng ngân sách Advantage+.",
+        "metrics": [
+          {
+            "label": "Chi tiêu hằng tháng"
+          },
+          {
+            "label": "ROAS tổng hợp",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Doanh số hằng tháng"
+          }
+        ],
+        "quote": "Adocial đưa ROAS của chúng tôi từ 1.9x lên 4.4x trong khi tăng chi tiêu hằng tháng gấp 5 lần, tất cả ngay trong Meta Business Portfolio của chính chúng tôi.",
+        "author": "Marcus Vance",
+        "role": "Nhà sáng lập & CEO, Nordic Home"
+      },
+      {
+        "sector": "Thời trang DTC",
+        "lift": "+417% chi tiêu có lãi",
+        "title": "Tăng gấp ba lợi nhuận ròng tổng hợp với thử nghiệm UGC Reels 9:16",
+        "client": "Aura Apparel Co.",
+        "challenge": "CPC cao và tỷ lệ chuyển đổi thấp trên quảng cáo catalog tĩnh chung chung.",
+        "solution": "Chuyển toàn bộ ngân sách sáng tạo sang sprint hook UGC từ creator định dạng 9:16, kèm khử trùng lặp sự kiện CAPI.",
+        "metrics": [
+          {
+            "label": "Chi tiêu hằng tháng"
+          },
+          {
+            "label": "ROAS tổng hợp",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "AOV đơn đầu tiên"
+          }
+        ],
+        "quote": "ROAS của chúng tôi tăng từ mức 1.8x bấp bênh lên 4.1x vững chắc, với bức tranh tài chính hoàn toàn rõ ràng.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "SaaS B2B",
+        "lift": "−64% chi phí thu hút khách hàng",
+        "title": "Giảm 64% CPA đủ điều kiện nhờ tinh chỉnh tìm kiếm có ý định cao",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Trả hơn $140 cho mỗi buổi demo được đặt, với 60% không đến từ các truy vấn đối sánh rộng.",
+        "solution": "Chặn thất thoát từ đối sánh rộng, xây dựng bộ từ khóa phủ định, căn chỉnh Smart Bidding theo demo được đặt, đồng bộ HubSpot.",
+        "metrics": [
+          {
+            "label": "Chi phí mỗi demo"
+          },
+          {
+            "label": "Tỷ lệ lead tham dự"
+          },
+          {
+            "label": "Giá trị pipeline",
+            "before": "$80k/tháng",
+            "after": "$260k/tháng"
+          }
+        ],
+        "quote": "Giảm CPA đủ điều kiện từ $142 xuống $49 đã thay đổi unit economics của chúng tôi. Lịch sales đã kín suốt 5 tháng.",
+        "author": "Sarah Jenkins",
+        "role": "VP Marketing, TalentFlow"
+      },
+      {
+        "sector": "Fintech B2B",
+        "lift": "+518% ARR pipeline",
+        "title": "Cuộc gọi bán hàng được đặt tăng từ 18 lên 94 mỗi tháng trên Google Search",
+        "client": "LedgerPulse Global",
+        "challenge": "Ngân sách lãng phí vào truy vấn thông tin mà không mang lại demo nào.",
+        "solution": "Phân tầng đối sánh chính xác nghiêm ngặt, loại trừ ý định tiêu cực và sự kiện doanh thu offline từ CRM.",
+        "metrics": [
+          {
+            "label": "Demo được đặt",
+            "before": "18/tháng",
+            "after": "94/tháng"
+          },
+          {
+            "label": "CPA đủ điều kiện"
+          },
+          {
+            "label": "ARR pipeline",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Kiến trúc Google Ads của Adocial đã đưa lead rác của chúng tôi về 0 và lấp đầy pipeline bằng những người mua có ý định cao.",
+        "author": "Liam O'Connor",
+        "role": "Head of Growth, LedgerPulse"
+      },
+      {
+        "sector": "Sức khỏe & thể thao",
+        "lift": "ROAS 4.8x bền vững",
+        "title": "Mở rộng LTV cao với hook video & sáng tạo động",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Sáng tạo bão hòa trong 5 ngày và CAC tăng 80%.",
+        "solution": "Thử nghiệm sáng tạo dạng module hằng tuần (3 hook × 2 thân × 2 CTA) với cơ chế tự động tắt quảng cáo bão hòa.",
+        "metrics": [
+          {
+            "label": "Vòng đời sáng tạo",
+            "before": "5 ngày",
+            "after": "28 ngày",
+            "change": "5.6x"
+          },
+          {
+            "label": "ROAS mua hàng",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Lợi nhuận đơn đầu tiên",
+            "before": "Hòa vốn",
+            "after": "+32% ròng",
+            "change": "Ngày 1"
+          }
+        ],
+        "quote": "Các buổi audit qua Loom hằng tuần thật tuyệt vời. Cảm giác như có một VP Performance Marketing riêng cho tài khoản của chúng tôi.",
+        "author": "David Chen",
+        "role": "Đồng sáng lập, VitaPeak"
+      },
+      {
+        "sector": "Hàng tiêu dùng & chăm sóc sức khỏe",
+        "lift": "−48% CAC khách hàng",
+        "title": "Giảm 48% CAC khách hàng mới với các sprint góc tiếp cận",
+        "client": "PureBotanics Lab",
+        "challenge": "Thay đổi quyền riêng tư iOS khiến việc thu hút khách hàng không còn sinh lời.",
+        "solution": "CAPI phía máy chủ, thử nghiệm video theo góc tiếp cận và phân bổ đa điểm chạm.",
+        "metrics": [
+          {
+            "label": "CAC tổng hợp"
+          },
+          {
+            "label": "Tỷ lệ giữ chân"
+          },
+          {
+            "label": "Doanh thu gộp",
+            "before": "$32k/tháng",
+            "after": "$148k/tháng"
+          }
+        ],
+        "quote": "Họ làm đúng những gì đã hứa: toàn quyền truy cập tài khoản quảng cáo, không vòng vo và doanh thu tăng trưởng thực sự.",
+        "author": "Sophia Sterling",
+        "role": "Managing Director, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "KHÁCH HÀNG CỦA CHÚNG TÔI",
+      "headingLines": [
+        "Những thương hiệu",
+        "tin tưởng Adocial",
+        "để tăng trưởng nhanh hơn"
+      ],
+      "heading": "Những thương hiệu tin tưởng chúng tôi",
+      "headingMuted": "để tăng trưởng nhanh hơn.",
+      "segments": [
+        {
+          "title": "Thương hiệu thương mại điện tử",
+          "copy": "Chiến dịch Meta và Google có lãi cho cửa hàng online, xây dựng dựa trên biên lợi nhuận thực."
+        },
+        {
+          "title": "Doanh nghiệp địa phương",
+          "copy": "Dòng khách hàng tiềm năng chất lượng ổn định cho doanh nghiệp dịch vụ ở các thị trường địa phương cạnh tranh."
+        },
+        {
+          "title": "Startup tăng trưởng nhanh",
+          "copy": "Chiến lược, ra mắt và tối ưu hằng tuần cho các startup cần tăng trưởng trả phí bứt phá, không chững lại."
+        },
+        {
+          "title": "Nhà sáng tạo & Thương hiệu cá nhân",
+          "copy": "Quảng cáo giúp mở rộng tiếp cận, xây dựng cộng đồng và biến sự chú ý thành doanh số."
+        },
+        {
+          "title": "Công ty SaaS",
+          "copy": "Lưu lượng có ý định cao và lượt đăng ký dùng thử từ hoạt động thu hút khách hàng dựa trên dữ liệu phễu của bạn."
+        },
+        {
+          "title": "Cửa hàng online toàn cầu",
+          "copy": "Chiến dịch mở rộng qua nhiều quốc gia với nội dung sáng tạo bản địa hóa và báo cáo rõ ràng."
+        },
+        {
+          "title": "Sản phẩm số & Khóa học",
+          "copy": "Phễu ra mắt và evergreen giúp bán khóa học, gói thành viên và sản phẩm số."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Vì sao chọn Adocial",
+      "heading": "Không có hộp đen.",
+      "copy": "Bạn luôn biết chúng tôi đang thử nghiệm gì, vì sao điều đó quan trọng và từng đồng đô la được chi vào đâu.",
+      "otherLabel": "(Agency thông thường)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Chỉ số phù phiếm",
+        "Bảng tính bí ẩn",
+        "Chiến dịch rập khuôn",
+        "Hợp đồng ràng buộc 12 tháng",
+        "Agency nắm tài khoản quảng cáo"
+      ],
+      "ours": [
+        "Hành động có ý nghĩa & báo cáo rõ ràng",
+        "Video hướng dẫn Loom hằng tuần",
+        "Chiến lược trước chi tiêu",
+        "Thỏa thuận cuốn chiếu 30 ngày",
+        "Tài khoản 100% thuộc về khách hàng"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Phản hồi trung bình dưới 2 giờ"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Liên hệ",
+      "badge": "Đánh giá chiến lược miễn phí 15 phút",
+      "heading": "Hãy cùng bàn về",
+      "headingMuted": "chiến lược quảng cáo của bạn.",
+      "panelHeading": "Bạn có mục tiêu tăng trưởng? Chúng tôi sẽ vạch kế hoạch để đạt được.",
+      "panelCopy": "Hãy chia sẻ về doanh nghiệp của bạn và nơi bạn muốn đưa nó đến.",
+      "reach": [
+        {
+          "title": "Chat với chúng tôi",
+          "note": "Phản hồi trung bình dưới 2 giờ."
+        },
+        {
+          "title": "Email cho chúng tôi",
+          "note": "Dành cho brief, audit và câu hỏi."
+        },
+        {
+          "title": "Khu vực hoạt động",
+          "note": "Phục vụ khách hàng tại ba khu vực."
+        }
+      ],
+      "helpLabel": "Chúng tôi có thể giúp gì?",
+      "copy": "Không áp lực bán hàng. Chúng tôi đánh giá biên lợi nhuận đơn vị và xác định liệu quảng cáo trả phí có thể mở rộng sản phẩm của bạn hay không.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "Mỹ & Canada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Vương quốc Anh (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Úc (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Châu Âu / Quốc tế khác"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook & Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Search & PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Đa kênh Meta & Google"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Tối ưu theo dõi & CAPI"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / tháng"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / tháng"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / tháng"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / tháng (Doanh nghiệp lớn)"
+        }
+      ],
+      "messagePlaceholder": "VD: Mở rộng CPA trên Meta, thiết lập CAPI phía máy chủ hoặc thu hút lưu lượng tìm kiếm Google có ý định cao...",
+      "submit": "Gửi yêu cầu chiến lược",
+      "trust": [
+        "Không chia sẻ mật khẩu",
+        "Tài khoản 100% thuộc về khách hàng"
+      ],
+      "successTitle": "Đã nhận yêu cầu chiến lược"
+    },
+    "CTA": {
+      "eyebrow": "Bắt đầu chương mới",
+      "heading": "Sẵn sàng để chi phí quảng cáo",
+      "headingAccent": "làm việc thông minh hơn?",
+      "copy": "Hãy chia sẻ về doanh nghiệp của bạn và điều bạn đang hướng tới. Cùng xem một cách tiếp cận quảng cáo chỉn chu hơn có thể giúp được gì.",
+      "primary": "Bắt đầu trò chuyện",
+      "secondary": "Email cho Adocial",
+      "guarantees": [
+        "Audit 15 phút, không ràng buộc",
+        "Không hợp đồng dài hạn (điều khoản 30 ngày)",
+        "Quyền truy cập tài khoản 100% thuộc khách hàng"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial Intelligence Engine",
+      "badge": "CAPI trực tiếp",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "Tín hiệu CAPI"
+      ],
+      "kpis": [
+        {
+          "label": "Chi tiêu 30 ngày",
+          "note": "Mở rộng mà vẫn giữ biên lợi nhuận"
+        },
+        {
+          "label": "Doanh thu",
+          "note": "Xác thực first-party"
+        },
+        {
+          "label": "ROAS tổng hợp",
+          "value": "4.42x",
+          "delta": "so với 3.2x",
+          "note": "Trên toàn phễu"
+        },
+        {
+          "label": "Chất lượng khớp",
+          "delta": "Rất tốt",
+          "note": "Không thất thoát iOS"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 hook video hàng đầu",
+          "roas": "4.90x"
+        },
+        {
+          "name": "Sprint góc tiếp cận UGC #12",
+          "detail": "Vấn đề-giải pháp vs đập hộp",
+          "roas": "4.15x"
+        },
+        {
+          "name": "Catalog MOFU / BOFU",
+          "detail": "Đã xem 30 ngày · loại trừ người đã mua",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Bạn sở hữu 100% dữ liệu tài khoản quảng cáo. Không phụ phí trên chi tiêu quảng cáo."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Hỏi & đáp",
+      "heading": "Một vài điều có thể",
+      "headingAccent": "bạn đang thắc mắc.",
+      "copy": "Mỗi doanh nghiệp đều khác nhau. Dưới đây là đôi chút về cách chúng ta có thể bắt đầu hợp tác."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Bạn quản lý những nền tảng quảng cáo nào?",
+        "answer": "Adocial tập trung vào Meta Ads (Facebook và Instagram) và Google Ads, với việc theo dõi và tối ưu chiến dịch là một phần trong cách tiếp cận hiệu suất bài bản."
+      },
+      {
+        "question": "Bạn làm việc với loại doanh nghiệp nào?",
+        "answer": "Chúng tôi quan tâm đến các doanh nghiệp vừa và nhỏ tham vọng, thương hiệu thương mại điện tử và doanh nghiệp dịch vụ. Cuộc trò chuyện đầu tiên giúp chúng tôi hiểu liệu hai bên có phù hợp không."
+      },
+      {
+        "question": "Tôi nên chi bao nhiêu cho quảng cáo?",
+        "answer": "Điều đó tùy thuộc vào thị trường, mục tiêu, sản phẩm và mô hình kinh doanh của bạn. Chúng tôi sẽ cùng bạn bàn về một ngân sách khởi đầu thực tế dựa trên tình hình của bạn thay vì đưa ra một con số chung chung."
+      },
+      {
+        "question": "Bao lâu thì tôi thấy kết quả?",
+        "answer": "Thời gian khác nhau tùy nền tảng, sản phẩm, đối tượng, ngân sách và chất lượng theo dõi. Chúng tôi tập trung xây dựng mốc cơ sở hữu ích, học hỏi từ tín hiệu ban đầu và báo cáo tiến độ một cách trung thực."
+      },
+      {
+        "question": "Làm sao để cấp cho bạn quyền truy cập tài khoản quảng cáo?",
+        "answer": "Bạn không bao giờ phải chia sẻ mật khẩu. Bạn chỉ cần mời ID đối tác agency của chúng tôi vào Meta Business Portfolio hoặc Google Ads Manager với quyền media buyer, và vẫn giữ toàn quyền sở hữu tài khoản cũng như ngân sách."
+      },
+      {
+        "question": "Gói phí cố định $300/tháng hoạt động thế nào?",
+        "answer": "Bạn thuê Adocial làm quản lý quảng cáo từ xa. Chúng tôi xây dựng, giám sát, thử nghiệm và tối ưu chiến dịch của bạn. Meta hoặc Google tính phí quảng cáo trực tiếp vào thẻ của bạn, không có phụ phí agency, theo hợp đồng cuốn chiếu 30 ngày."
+      },
+      {
+        "question": "CAPI phía máy chủ khác gì so với pixel tiêu chuẩn?",
+        "answer": "Pixel trình duyệt mất 30–45% dữ liệu chuyển đổi do iOS 14.5+, trình chặn quảng cáo và giới hạn cookie. CAPI phía máy chủ gửi sự kiện first-party từ máy chủ của bạn đến Meta và Google, khôi phục phân bổ và giảm CAC tổng hợp."
+      },
+      {
+        "question": "Chiến dịch ra mắt nhanh đến mức nào?",
+        "answer": "Sau cuộc gọi tìm hiểu và audit tài khoản, việc theo dõi được xác minh và cấu trúc chiến dịch mới sẽ chạy trong vòng 3 đến 5 ngày làm việc."
+      },
+      {
+        "question": "Bắt đầu như thế nào?",
+        "answer": "Gửi tin nhắn hoặc đặt lịch một cuộc gọi giới thiệu. Chúng tôi sẽ tìm hiểu doanh nghiệp của bạn, thảo luận mục tiêu và vạch ra các bước tiếp theo hợp lý."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Trò chuyện nhé",
+      "bio": "Quảng cáo hiệu suất chỉn chu, được thiết kế để mở rộng các thương hiệu tham vọng với sự rõ ràng, thử nghiệm nghiêm ngặt và doanh thu có thể dự đoán.",
+      "navigation": [
+        {
+          "label": "Dịch vụ"
+        },
+        {
+          "label": "Cách làm"
+        },
+        {
+          "label": "Kết quả"
+        },
+        {
+          "label": "Bảng giá"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook & IG)"
+        },
+        {
+          "label": "Google Search & PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Theo dõi chuyển đổi & CAPI"
+        }
+      ],
+      "tagline": "Agency quảng cáo hiệu suất",
+      "ctaHeading": "Hãy biến chi phí quảng cáo của bạn thành tăng trưởng đo lường được.",
+      "ctaLabel": "Đặt lịch tư vấn chiến lược",
+      "statement": "Cách rõ ràng nhất để tăng trưởng với quảng cáo Meta & Google.",
+      "columns": [
+        {
+          "title": "Dịch vụ",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook & IG)"
+            },
+            {
+              "label": "Google Search & PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Theo dõi chuyển đổi & CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Công ty",
+          "links": [
+            {
+              "label": "Cách chúng tôi làm"
+            },
+            {
+              "label": "Kết quả"
+            },
+            {
+              "label": "Bảng giá & ROI"
+            },
+            {
+              "label": "FAQ"
+            },
+            {
+              "label": "Góc nhìn của chúng tôi"
+            },
+            {
+              "label": "Liên hệ"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Dịch vụ"
+      },
+      {
+        "label": "Cách làm"
+      },
+      {
+        "label": "Kết quả"
+      },
+      {
+        "label": "Bảng giá"
+      }
+    ],
+    "HERO": {
+      "badge": "Quảng cáo hiệu suất",
+      "headingLead": "Biến chi phí quảng cáo thành",
+      "rotatingWords": [
+        {
+          "prefix": "tăng trưởng",
+          "accent": "thông minh hơn."
+        },
+        {
+          "prefix": "doanh thu",
+          "accent": "thực."
+        },
+        {
+          "prefix": "quy mô &",
+          "accent": "lợi nhuận."
+        },
+        {
+          "prefix": "ROI",
+          "accent": "đo lường được."
+        }
+      ],
+      "copy": "Chúng tôi giúp các doanh nghiệp tham vọng tiếp cận đúng người, thu hút khách hàng tiềm năng chất lượng và đưa ra quyết định rõ ràng hơn thông qua quảng cáo chiến lược, tập trung vào hiệu suất.",
+      "primaryCta": {
+        "label": "Đặt lịch tư vấn miễn phí"
+      },
+      "secondaryCta": {
+        "label": "Khám phá dịch vụ"
+      },
+      "video": {
+        "label": "Xem video"
+      },
+      "note": "Chiến lược rõ ràng. Thử nghiệm chỉn chu. Báo cáo minh bạch.",
+      "principles": [
+        "Dựa trên tín hiệu",
+        "Dựa trên thử nghiệm",
+        "Rõ ràng, dễ hiểu"
+      ],
+      "trust": [
+        "Meta Certified Media Buying",
+        "Google Premier Partner",
+        "$3.4M+ chi tiêu đã audit"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Được các thương hiệu đang phát triển trên toàn cầu tin tưởng"
+      },
+      "intro": {
+        "greeting": "Meta & Google Ads",
+        "lede": "Quảng cáo hiệu suất mang về khách hàng tiềm năng chất lượng, không chỉ là lượt nhấp."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Quảng cáo Instagram",
+          "Quảng cáo YouTube",
+          "Quảng cáo TikTok",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Khách hàng tiềm năng chất lượng",
+          "CAPI phía máy chủ",
+          "Đồng bộ Shopify & CRM",
+          "Thử nghiệm sáng tạo",
+          "Phân bổ",
+          "ROAS",
+          "Mở rộng"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Tích hợp",
+        "heading": "Mọi nền tảng",
+        "headingMuted": "nơi quảng cáo của bạn chạy và báo cáo",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Xây dựng trên những cam kết",
+        "headingMuted": "bạn có thể bắt chúng tôi giữ lời.",
+        "promiseLabel": "Cam kết của Adocial",
+        "headline": {
+          "label": "Tài khoản quảng cáo, pixel và nội dung sáng tạo thuộc về khách hàng. Bạn luôn giữ mọi thứ."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Theo dõi phía máy chủ",
+            "tag": "Trực tiếp"
+          },
+          {
+            "value": "Hằng tuần",
+            "label": "Hướng dẫn qua Loom",
+            "tag": "Dễ hiểu"
+          },
+          {
+            "value": "Không",
+            "label": "Mật khẩu chia sẻ",
+            "tag": "An toàn"
+          },
+          {
+            "value": "Thẻ của bạn",
+            "label": "Ngân sách do bạn giữ",
+            "tag": "Trực tiếp"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 ngày",
+            "label": "Sprint sáng tạo"
+          },
+          {
+            "value": "30 ngày",
+            "label": "Thỏa thuận cuốn chiếu"
+          },
+          {
+            "value": "<2 giờ",
+            "label": "Thời gian phản hồi TB"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Tài khoản quảng cáo, pixel và nội dung sáng tạo thuộc về khách hàng"
+          },
+          {
+            "value": "7 ngày",
+            "label": "Sprint sáng tạo với góc tiếp cận và hook mới"
+          },
+          {
+            "value": "30 ngày",
+            "label": "Thỏa thuận cuốn chiếu. Không ràng buộc dài hạn"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Kênh",
+        "heading": "Những kênh chúng tôi",
+        "headingMuted": "vận hành mỗi ngày."
+      },
+      "why": {
+        "eyebrow": "Vì sao chọn Adocial",
+        "heading": "Vì sao các thương hiệu chọn",
+        "headingMuted": "và gắn bó với chúng tôi?",
+        "sub": "Mọi thứ bạn cần. Ở cùng một nơi."
+      },
+      "offer": {
+        "eyebrow": "Chúng tôi cung cấp gì",
+        "heading": "Ba dịch vụ.",
+        "headingMuted": "Một hệ thống tăng trưởng."
+      },
+      "process": {
+        "eyebrow": "Cách thức hoạt động",
+        "heading": "Từ audit",
+        "headingMuted": "đến mở rộng.",
+        "tags": [
+          "Audit",
+          "Chiến lược",
+          "Ra mắt",
+          "Mở rộng"
+        ],
+        "stat": {
+          "label": "Độ chính xác tín hiệu",
+          "text": "Đã xác minh bằng CAPI phía máy chủ."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Bốn giai đoạn",
+            "title": "Một đội ngũ, từ audit đến mở rộng"
+          },
+          "toolkit": {
+            "eyebrow": "02 · Ngày 4-5",
+            "title": "Chiến lược & Kiến trúc"
+          },
+          "audit": {
+            "eyebrow": "01 · Ngày 1-3",
+            "title": "Audit & Khám phá",
+            "note": "Phát hiện thất thoát ngay tuần đầu"
+          },
+          "signal": {
+            "eyebrow": "03 · Sprint hằng tuần",
+            "title": "Ra mắt & Xác minh tín hiệu"
+          },
+          "report": {
+            "eyebrow": "04 · Liên tục",
+            "title": "Mở rộng, Tối ưu & Báo cáo",
+            "badge": "Loom hằng tuần"
+          },
+          "video": {
+            "eyebrow": "Đang vận hành",
+            "title": "Một chiến dịch đang chạy"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Hợp tác",
+        "heading": "Hợp tác",
+        "headingMuted": "đơn giản và minh bạch.",
+        "priceLead": "Phí quản lý cố định từ",
+        "priceStrong": "$300/tháng",
+        "priceUnit": "/ hợp đồng cuốn chiếu 30 ngày · không phụ phí chi tiêu",
+        "included": "Bao gồm:",
+        "note": "Ngân sách tùy thuộc vào thị trường, sản phẩm và mô hình kinh doanh của bạn. Chúng tôi sẽ đề xuất mức khởi đầu thực tế trong cuộc gọi.",
+        "cta": "Đặt lịch gọi"
+      },
+      "insights": {
+        "cta": "Trò chuyện với chúng tôi"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "Mọi điều bạn",
+        "headingMuted": "cần biết.",
+        "asideTitle": "Bạn đang tìm điều gì cụ thể?",
+        "asideCopy": "Mọi chiến dịch tốt đều bắt đầu từ một chiến lược rõ ràng. Hãy cùng bàn về chiến lược của bạn.",
+        "asideCta": "Đặt lịch gọi",
+        "emailLead": "Thích email hơn? Hãy liên hệ",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Liên hệ",
+        "heading": "Chúng tôi có thể",
+        "headingMuted": "giúp gì cho bạn?",
+        "interestLabel": "Tôi quan tâm đến",
+        "submit": "Gửi tin nhắn",
+        "consent": "Khi gửi, bạn đồng ý với"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Xem tất cả case study"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Chúng tôi làm gì",
+      "heading": "Ba dịch vụ.",
+      "headingMuted": "Một hệ thống tăng trưởng.",
+      "cta": {
+        "label": "Khám phá tất cả dịch vụ"
+      },
+      "short": {
+        "meta": "Chiến dịch Facebook & Instagram xây dựng quanh mục tiêu của bạn.",
+        "google": "Đón đầu tìm kiếm có ý định cao với chiến lược đặt giá thầu thông minh hơn.",
+        "tracking": "CAPI phía máy chủ và báo cáo bạn có thể tin tưởng."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Đo lường có ý nghĩa",
+        "title": "Để con số kể một câu chuyện rõ ràng hơn.",
+        "text": "Báo cáo tốt giúp bạn hiểu điều gì đã xảy ra, điều đó có thể có nghĩa gì và nên thử nghiệm gì tiếp theo.",
+        "chips": [
+          "Điều gì đã xảy ra",
+          "Điều đó có nghĩa gì",
+          "Thử nghiệm gì tiếp theo"
+        ]
+      },
+      {
+        "label": "Thử nghiệm có mục đích",
+        "title": "Sáng tạo là một cuộc đối thoại, không phải phỏng đoán.",
+        "text": "Thử nghiệm các giả thuyết rõ ràng, tìm hiểu cách mọi người phản hồi và dùng những insight đó để lần lặp tiếp theo mạnh hơn.",
+        "chips": [
+          "Thông điệp",
+          "Đối tượng",
+          "Bài học"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Cách chúng tôi tư duy",
+      "heading": "Vượt ra ngoài lượt nhấp.",
+      "headingAccent": "Gần hơn với điều thực sự quan trọng.",
+      "copy": "Chúng tôi kết nối từng chi tiết chiến dịch với bức tranh lớn: ý định khách hàng, nội dung sáng tạo hữu ích và những quyết định giúp doanh nghiệp tiến lên."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Biến chi phí quảng cáo thành tăng trưởng thông minh hơn.",
+        "cta": "Đặt lịch tư vấn chiến lược"
+      },
+      "/services": {
+        "title": "Meta, Google và theo dõi phía máy chủ, quản lý trọn gói.",
+        "cta": "Khám phá dịch vụ"
+      },
+      "/approach": {
+        "title": "Audit, xây dựng, ra mắt, mở rộng. Quy trình được thiết kế cho ROAS.",
+        "cta": "Xem cách chúng tôi làm"
+      },
+      "/results": {
+        "title": "Sáu tài khoản. Số liệu trước và sau thực tế.",
+        "cta": "Xem kết quả"
+      },
+      "/pricing": {
+        "title": "Cố định $300/tháng, hoặc 10-15% chi tiêu. Không phụ phí.",
+        "cta": "Xem bảng giá & ROI"
+      },
+      "/contact": {
+        "title": "Cho chúng tôi biết mục tiêu của bạn. Chúng tôi phản hồi trong 2 giờ.",
+        "cta": "Bắt đầu trò chuyện"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Trang chủ"
+      },
+      {
+        "label": "Dịch vụ"
+      },
+      {
+        "label": "Cách làm"
+      },
+      {
+        "label": "Kết quả"
+      },
+      {
+        "label": "Bảng giá"
+      },
+      {
+        "label": "Liên hệ"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Quảng cáo thường bị lướt qua.",
+        "Của bạn thì không."
+      ],
+      "copy": "Audit miễn phí quảng cáo Meta và Google của bạn. Không chèo kéo.",
+      "primary": {
+        "label": "Đặt lịch gọi miễn phí"
+      },
+      "secondary": {
+        "label": "Xem kết quả của chúng tôi trước"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Mạng quảng cáo chính thức",
+      "copy": "Một chiến lược thống nhất, dựa trên dữ liệu trên các kênh chuyển đổi cao"
+    },
+    "PLATFORM_TRUST": [
+      "CAPI phía máy chủ & tín hiệu first-party",
+      "Media buyer đạt chứng nhận Meta & Google Premier",
+      "Phân bổ đa điểm chạm, không đếm trùng"
+    ],
+    "PRICING": {
+      "eyebrow": "Giá minh bạch",
+      "heading": "Khoản đầu tư có thể dự đoán.",
+      "headingMuted": "Không phụ phí chi tiêu.",
+      "copy": "Mời media buyer của chúng tôi vào tài khoản Meta hoặc Google Ads của bạn. Chúng tôi xây dựng, thử nghiệm và tối ưu ngay bên trong, còn chi phí quảng cáo vẫn nằm trên thẻ của bạn.",
+      "plans": [
+        {
+          "kicker": "Cố định hằng tháng",
+          "name": "Quản lý quảng cáo riêng",
+          "unit": "/ tháng",
+          "blurb": "Quản lý quảng cáo từ xa của bạn, làm việc trực tiếp trong tài khoản Meta hoặc Google Ads của bạn.",
+          "features": [
+            "Được thêm làm quản lý vào Meta (FB & IG) hoặc Google Ads của bạn",
+            "Mọi loại chiến dịch: lead, doanh số, chat WhatsApp, cuộc gọi, lưu lượng",
+            "100% chi phí quảng cáo tính vào thẻ của bạn, không phụ phí",
+            "Nhắm mục tiêu, nội dung, thiết lập sáng tạo & theo dõi CAPI",
+            "Giám sát hằng ngày, điều chỉnh ngân sách & tạm dừng quảng cáo yếu",
+            "Báo cáo hằng tuần và audit video qua WhatsApp hoặc Loom",
+            "Cuốn chiếu 30 ngày. Hủy hoặc tạm dừng bất cứ lúc nào"
+          ],
+          "cta": "Thuê quản lý riêng"
+        },
+        {
+          "kicker": "Chia sẻ theo hiệu suất",
+          "name": "Đối tác hiệu suất",
+          "unit": "/ chi tiêu quảng cáo",
+          "blurb": "Quản lý bán thời gian linh hoạt, gắn với mức chi tiêu của bạn.",
+          "features": [
+            "Trả 10–15% dựa trên chi tiêu quảng cáo thực tế hằng tháng",
+            "Quản lý toàn diện trong tài khoản Meta hoặc Google của bạn",
+            "Chi phí quảng cáo tính trực tiếp vào phương thức thanh toán của bạn",
+            "Toàn phễu: tìm khách mới, retargeting & lookalike",
+            "Thử nghiệm sáng tạo, hook & góc tiếp cận liên tục",
+            "Điều phối ngân sách hằng ngày về các nhóm quảng cáo thắng",
+            "Liên hệ trực tiếp ưu tiên qua WhatsApp"
+          ],
+          "cta": "Bắt đầu hợp tác hiệu suất",
+          "badge": "Đề xuất"
+        }
+      ],
+      "guarantees": [
+        "Sở hữu 100% tài khoản quảng cáo",
+        "Ngân sách vẫn trên thẻ của bạn",
+        "Thỏa thuận cuốn chiếu 30 ngày",
+        "Báo cáo minh bạch hằng tuần"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Hệ điều hành Adocial",
+      "heading": "Làm việc chỉn chu.",
+      "headingAccent": "Thiết kế từng bước một.",
+      "copy": "Bạn luôn biết chúng tôi đang thử nghiệm gì, vì sao điều đó quan trọng và từng đồng đô la được chi vào đâu. Không chỉ số phù phiếm, không bảng tính bí ẩn và không có hộp đen.",
+      "cta": {
+        "label": "Trao đổi về mục tiêu của bạn"
+      },
+      "capacity": "Nhận 2 đối tác mới trong tháng này"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "Sở hữu 100% tài khoản",
+        "unit": "phần trăm của bạn",
+        "note": "Toàn quyền quản trị",
+        "value": "Luôn luôn",
+        "text": "Bạn luôn giữ toàn quyền quản trị đối với tài khoản quảng cáo, pixel và tài sản sáng tạo của mình."
+      },
+      {
+        "title": "Báo cáo video Loom hằng tuần",
+        "unit": "video mỗi tuần",
+        "note": "Hướng dẫn qua Loom",
+        "value": "Hằng tuần",
+        "text": "Mỗi tuần, media buyer của bạn quay một video trung thực về các chỉ số và thử nghiệm tiếp theo."
+      },
+      {
+        "title": "Sprint sáng tạo 7 ngày",
+        "unit": "ngày mỗi sprint",
+        "note": "Sáng tạo mới mỗi",
+        "value": "7 ngày",
+        "text": "Liên tục cải tiến sáng tạo với góc tiếp cận, hook và định dạng mới, triển khai mỗi 7 ngày."
+      },
+      {
+        "title": "Buyer cấp cao riêng",
+        "unit": "buyer cấp cao cho tài khoản của bạn",
+        "note": "Không chuyển cho nhân sự junior",
+        "value": "1-1",
+        "text": "Một media buyer cấp cao phụ trách tài khoản của bạn từ đầu đến cuối. Không chuyển cho nhân sự junior, không qua trung gian account manager."
+      },
+      {
+        "title": "Không ràng buộc dài hạn",
+        "unit": "tháng ràng buộc",
+        "note": "Thỏa thuận cuốn chiếu",
+        "value": "30 ngày",
+        "text": "Không ràng buộc 12 tháng. Chúng tôi làm việc theo thỏa thuận cuốn chiếu 30 ngày và nỗ lực giành được sự tin tưởng của bạn mỗi tháng."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "Ngày 1-3",
+        "title": "Audit & Khám phá",
+        "summary": "Tìm ra nơi ngân sách bị thất thoát và nơi tiềm năng mở rộng đang ẩn giấu.",
+        "deliverable": "Audit 24 điểm & lộ trình tăng trưởng",
+        "outcome": "Phát hiện 20–35% chi tiêu quảng cáo lãng phí",
+        "points": [
+          "Audit chi tiêu lãng phí & sức khỏe pixel",
+          "Mô hình CAC tổng hợp & ROAS hòa vốn",
+          "Phân tích sáng tạo của đối thủ",
+          "Truy cập qua lời mời, không bao giờ cần mật khẩu"
+        ],
+        "description": "Chúng tôi phân tích chi tiêu trước đây, sức khỏe pixel, chuẩn CAC và lịch sử sáng tạo của bạn để xác định chính xác ngân sách đang bị lãng phí ở đâu và tiềm năng mở rộng ngay lập tức nằm ở đâu."
+      },
+      {
+        "timing": "Ngày 4-5",
+        "title": "Chiến lược & Kiến trúc",
+        "summary": "Cấu trúc toàn phễu xây dựng quanh unit economics của bạn.",
+        "deliverable": "Bản đồ tăng trưởng đa nền tảng",
+        "outcome": "Chiến dịch chạy trong 3–5 ngày làm việc",
+        "points": [
+          "Cấu trúc toàn phễu trên Meta & Google",
+          "Loại trừ đối tượng & góc tiếp cận ưu đãi",
+          "Ngân sách thử nghiệm theo biên lợi nhuận của bạn",
+          "Lên kế hoạch đồng bộ Shopify, HubSpot & CRM"
+        ],
+        "description": "Chúng tôi thiết kế cấu trúc chiến dịch toàn phễu trên Meta & Google, thiết lập loại trừ đối tượng, góc tiếp cận ưu đãi riêng và ngân sách thử nghiệm phù hợp với unit economics của bạn."
+      },
+      {
+        "timing": "Sprint hằng tuần",
+        "title": "Ra mắt & Xác minh tín hiệu",
+        "summary": "Ra mắt với theo dõi phía máy chủ bạn có thể tin tưởng.",
+        "deliverable": "Cloudflare CAPI + container máy chủ GTM",
+        "outcome": "Tỷ lệ khớp sự kiện 99.4%",
+        "points": [
+          "CAPI phía máy chủ cho Meta & Google",
+          "Khử trùng lặp sự kiện, EMQ 9.0+",
+          "Sprint 7 ngày: 3 hook × 2 thân × 2 CTA",
+          "Hook giữ chân người xem 3 giây đầu"
+        ],
+        "description": "Mọi chiến dịch đều ra mắt với theo dõi máy chủ CAPI first-party đã xác minh, đảm bảo độ chính xác tín hiệu 100%. Chúng tôi triển khai các góc sáng tạo chuyển đổi cao và thu thập dữ liệu cho thuật toán."
+      },
+      {
+        "timing": "Liên tục",
+        "title": "Mở rộng, Tối ưu & Báo cáo",
+        "summary": "Cắt quảng cáo kém, mở rộng quảng cáo thắng, báo cáo hằng tuần bằng ngôn ngữ dễ hiểu.",
+        "deliverable": "Audit Loom hằng tuần + cổng Slack",
+        "outcome": "Vòng đời sáng tạo dài hơn 3x",
+        "points": [
+          "Ngân sách tăng theo từng bước 15–20%",
+          "Cơ chế tự động tắt quảng cáo bão hòa loại bỏ quảng cáo kém sớm",
+          "Giới hạn giá thầu & từ khóa phủ định trên Google",
+          "Loom 10 phút về số liệu thô"
+        ],
+        "description": "Chúng tôi nhanh chóng cắt các nhóm quảng cáo không có lãi, dồn lực vào hook hiệu quả và gửi video hướng dẫn Loom hằng tuần với chỉ số minh bạch, không thuật ngữ khó hiểu."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Hiệu suất đã audit",
+      "heading": "Kết quả được ghi nhận",
+      "headingMuted": "trên các tài khoản khách hàng.",
+      "copy": "Mọi chiến dịch đều chạy trong tài khoản quảng cáo của chính khách hàng, nên mọi con số dưới đây họ đều xem được.",
+      "challengeLabel": "Thách thức",
+      "solutionLabel": "Giải pháp",
+      "filters": [
+        "Tất cả",
+        "Thương mại điện tử DTC",
+        "Lead Gen B2B",
+        "Thương hiệu tiêu dùng"
+      ],
+      "cta": "Audit miễn phí tài khoản của tôi",
+      "ownership": "Toàn bộ dữ liệu, pixel, chuyển đổi và nội dung sáng tạo vẫn là tài sản của bạn."
+    },
+    "ROI": {
+      "eyebrow": "Mô phỏng ROI",
+      "heading": "Dự phóng lợi nhuận",
+      "headingMuted": "không phụ phí ẩn.",
+      "copy": "Đặt ngân sách hằng tháng và ROAS mục tiêu để xem doanh số dự kiến, biên lợi nhuận tăng thêm và khoản tiết kiệm của phí cố định $300/tháng so với phí agency 15%.",
+      "roas": {
+        "marks": [
+          "2.5x hòa vốn",
+          "4.2x TB của Adocial",
+          "6.0x quy mô lớn"
+        ]
+      },
+      "cta": "Lên kế hoạch này qua WhatsApp",
+      "note": "Số liệu dự phóng chỉ mang tính minh họa, không đảm bảo kết quả."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Quản lý Meta Ads",
+        "description": "Tiếp cận đúng người trên Facebook và Instagram với nhắm mục tiêu chỉn chu, thử nghiệm sáng tạo và chiến dịch xây dựng quanh mục tiêu kinh doanh của bạn.",
+        "summary": "Lập kế hoạch chiến dịch toàn phễu, thử nghiệm sáng tạo động, phân khúc đối tượng có ý định cao và mở rộng theo thuật toán trên toàn hệ sinh thái Meta.",
+        "linkLabel": "Khám phá Meta Ads",
+        "tags": [
+          "Kế hoạch toàn phễu",
+          "Thử nghiệm sáng tạo động",
+          "Phân khúc đối tượng"
+        ],
+        "points": [
+          "Phân khúc đối tượng toàn phễu",
+          "Thử nghiệm sáng tạo động cho hook, thân & CTA",
+          "Tự động tắt quảng cáo bão hòa & điều phối ngân sách",
+          "Khung Reels 9:16 & UGC chuẩn nền tảng"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "ROAS TB"
+          },
+          {
+            "label": "Hook × góc mỗi sprint"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Quản lý Google Ads",
+        "description": "Gặp khách hàng đúng lúc ý định mua cao với chiến dịch tìm kiếm tập trung, quyết định từ khóa thông minh hơn và tối ưu giá thầu cùng trang đích liên tục.",
+        "summary": "Thu hút tìm kiếm có ý định cao, tinh chỉnh từ khóa phủ định, căn chỉnh Smart Bidding và nguồn dữ liệu đối tượng thương mại được thiết kế để thu hút lead.",
+        "linkLabel": "Khám phá Google Ads",
+        "tags": [
+          "Tìm kiếm có ý định cao",
+          "Tinh chỉnh từ khóa phủ định",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Tinh chỉnh từ khóa phủ định, không thất thoát từ đối sánh rộng",
+          "Phân tầng đối sánh chính xác lọc bỏ truy vấn rác",
+          "Performance Max trên Search, Maps & YouTube",
+          "Smart Bidding theo CPA mục tiêu & ROAS mục tiêu"
+        ],
+        "stats": [
+          {
+            "label": "Điểm chất lượng đối sánh chính xác"
+          },
+          {
+            "label": "Chi cho truy vấn rác"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "Theo dõi & Tối ưu",
+        "description": "Hiểu điều gì đang hiệu quả nhờ đo lường rõ ràng, báo cáo hữu ích, thử nghiệm có cấu trúc và các bước tiếp theo thực tế dựa trên dữ liệu.",
+        "summary": "Triển khai Conversion API phía máy chủ, xác minh sự kiện đa điểm chạm, không mất dữ liệu iOS và thử nghiệm có cấu trúc cho các quyết định ngân sách dựa trên dữ liệu.",
+        "linkLabel": "Khám phá tối ưu",
+        "tags": [
+          "CAPI phía máy chủ",
+          "Xác minh đa điểm chạm",
+          "Thử nghiệm có cấu trúc"
+        ],
+        "points": [
+          "Token máy chủ first-party vượt qua trình chặn quảng cáo & iOS",
+          "Khử trùng lặp đa điểm chạm, không đếm trùng",
+          "Sự kiện offline từ Shopify, HubSpot & CRM",
+          "Audit Loom hằng tuần ngay trong tài khoản của bạn"
+        ],
+        "stats": [
+          {
+            "label": "Chất lượng khớp sự kiện"
+          },
+          {
+            "value": "38ms",
+            "label": "Độ trễ CAPI máy chủ"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Bắt đầu",
+      "headingLead": "Sẵn sàng",
+      "headingAccent": "mở rộng",
+      "headingTail": "chi tiêu quảng cáo?",
+      "copy": "Nếu bạn muốn tăng trưởng đo lường được, với tài khoản do chính bạn sở hữu và một đội ngũ báo cáo mỗi tuần, bạn đã đến đúng nơi.",
+      "cta": {
+        "label": "Đặt lịch gọi 30 phút"
+      },
+      "kicker": [
+        "Hợp đồng cuốn chiếu 30 ngày",
+        "Không phụ phí chi tiêu",
+        "Bạn sở hữu tài khoản quảng cáo"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Chúng tôi làm gì",
+      "heading": "Quảng cáo tốt không phải nhờ may mắn.",
+      "headingAccent": "Mà được xây dựng có chủ đích.",
+      "copy": "Từ cú nhấp đầu tiên đến hành động có ý nghĩa, chúng tôi kết hợp chiến lược, thử nghiệm sáng tạo và đo lường để mọi quyết định đều chín chắn hơn."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Dịch vụ",
+      "heading": "Ba dịch vụ.",
+      "headingMuted": "Một hệ thống tăng trưởng.",
+      "copy": "Meta, Google và theo dõi phía máy chủ, vận hành như một kế hoạch bởi cùng một đội ngũ.",
+      "cta": "Đặt lịch gọi",
+      "clientsCta": {
+        "title": "Chưa chắc mình phù hợp với gói nào?",
+        "text": "Hãy chia sẻ về doanh nghiệp của bạn. Chúng tôi sẽ thẳng thắn cho bạn biết quảng cáo trả phí có hợp lý hay không."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Một kế hoạch Advantage+"
+      },
+      "google": {
+        "badge": "+422% demo",
+        "source": "LedgerPulse Global · Google Search"
+      },
+      "tracking": {
+        "badge": "ROAS tổng hợp 4.4x",
+        "source": "Nordic Home & Decor · CAPI phía máy chủ"
+      },
+      "reporting": {
+        "title": "Báo cáo & Mở rộng",
+        "description": "Mọi dịch vụ đều đi đến cùng một điểm: báo cáo hằng tuần đọc trong năm phút và quyết định rõ ràng về nơi đồng đô la tiếp theo nên được chi.",
+        "tags": [
+          "Báo cáo minh bạch hằng tuần",
+          "Quyết định phân bổ lại ngân sách",
+          "Chỉ mở rộng những gì đã được chứng minh"
+        ],
+        "rows": [
+          {
+            "label": "Chi tiêu hằng tháng"
+          },
+          {
+            "label": "ROAS tổng hợp"
+          },
+          {
+            "label": "Doanh số hằng tháng"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 ngày"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Biến chi phí quảng cáo thành tăng trưởng thông minh hơn",
+      "tagline": "Quảng cáo hiệu suất cho doanh nghiệp tham vọng",
+      "description": "Adocial giúp các doanh nghiệp tham vọng tại Mỹ, Anh, Canada, Úc và các thị trường quốc tế thu hút khách hàng tiềm năng chất lượng và tăng doanh thu nhờ quảng cáo Meta & Google bài bản.",
+      "ogDescription": "Quảng cáo chiến lược, tập trung vào hiệu suất cho các doanh nghiệp tham vọng tại Mỹ, Anh, Canada và Úc.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Agency quảng cáo hiệu suất",
+        "Quản lý Meta Ads",
+        "Quản lý Google Ads",
+        "Agency quảng cáo trả phí Mỹ",
+        "Quảng cáo Facebook Anh Canada Úc",
+        "Tối ưu tỷ lệ chuyển đổi",
+        "CAPI phía máy chủ"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Điểm khác biệt của Adocial",
+      "heading": "Mỗi cú nhấp đều có một câu chuyện.",
+      "headingAccent": "Hãy cùng thấu hiểu nó.",
+      "copy": "Quảng cáo hiệu quả nhất khi mọi phần kết nối với nhau: ưu đãi rõ ràng, đúng đối tượng, trang đích hữu ích và đo lường giúp bạn học hỏi.",
+      "coreLabel": "Hệ thống tăng trưởng",
+      "nodes": [
+        {
+          "title": "Đối tượng",
+          "text": "Tiếp cận có mục đích"
+        },
+        {
+          "title": "Chiến dịch",
+          "text": "Thử & học"
+        },
+        {
+          "title": "Đo lường",
+          "text": "Theo dõi điều quan trọng"
+        },
+        {
+          "title": "Tối ưu",
+          "text": "Cải thiện nhờ insight"
+        }
+      ],
+      "features": [
+        {
+          "title": "Chiến lược trước chi tiêu",
+          "text": "Bắt đầu từ mục tiêu kinh doanh và ý định khách hàng, không phải một chiến dịch rập khuôn."
+        },
+        {
+          "title": "Đo lường điều quan trọng",
+          "text": "Tập trung vào hành động có ý nghĩa và báo cáo rõ ràng thay vì chỉ số phù phiếm."
+        },
+        {
+          "title": "Không ngừng học hỏi, không ngừng cải thiện",
+          "text": "Dùng thử nghiệm có cấu trúc và đánh giá định kỳ để đưa ra quyết định sáng suốt hơn."
+        }
+      ]
+    }
+  }
+}

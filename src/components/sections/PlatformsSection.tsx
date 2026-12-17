@@ -1,19 +1,19 @@
 import { Check } from "lucide-react";
-import { AD_PLATFORMS, PLATFORMS_INTRO, PLATFORM_TRUST } from "@/data/siteData";
+import { useSiteData, type SiteData } from "@/i18n/site-data";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { PlatformIcon } from "@/components/sections/PlatformIcon";
 
-function PlatformChip({ p }: { p: (typeof AD_PLATFORMS)[number] }) {
+function PlatformChip({ p }: { p: SiteData["AD_PLATFORMS"][number] }) {
   return (
-    <div className="flex shrink-0 items-center gap-3 rounded-full border border-line bg-white py-2 pl-2 pr-5">
+    <div className="flex shrink-0 items-center gap-3 rounded-full border border-line bg-paper py-2 ps-2 pe-5">
       <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface">
         <PlatformIcon id={p.id} />
       </span>
-      <span className="flex flex-col text-left">
+      <span className="flex flex-col text-start">
         <span className="type-body-medium leading-tight text-ink">{p.name}</span>
         <span className="type-caption text-ink-secondary">{p.spec}</span>
       </span>
-      <span className="ml-1 rounded-full bg-surface-strong px-2.5 py-0.5 type-caption font-medium text-brand-strong">
+      <span className="ms-1 rounded-full bg-surface-strong px-2.5 py-0.5 type-caption font-medium text-brand-ink">
         {p.tag}
       </span>
     </div>
@@ -21,12 +21,13 @@ function PlatformChip({ p }: { p: (typeof AD_PLATFORMS)[number] }) {
 }
 
 export function PlatformsSection() {
+  const { AD_PLATFORMS, PLATFORMS_INTRO, PLATFORM_TRUST } = useSiteData();
   const repeated = [...AD_PLATFORMS, ...AD_PLATFORMS, ...AD_PLATFORMS, ...AD_PLATFORMS];
 
   return (
-    <section aria-label={PLATFORMS_INTRO.eyebrow} className="w-full bg-white py-[60px] overflow-hidden">
+    <section aria-label={PLATFORMS_INTRO.eyebrow} className="w-full bg-paper py-[60px] overflow-hidden">
       <Reveal yOffset={30} className="mx-auto max-w-[1320px] px-5 md:px-[30px] 2xl:px-0">
-        <p className="text-center type-label-medium uppercase tracking-[0.08em] text-brand-strong">
+        <p className="text-center type-label-medium uppercase tracking-[0.08em] text-brand-ink">
           {PLATFORMS_INTRO.eyebrow}
         </p>
         <p className="mt-2 text-center type-lead text-ink-secondary mb-8 md:mb-10">
@@ -63,7 +64,7 @@ export function PlatformsSection() {
         <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
           {PLATFORM_TRUST.map((item) => (
             <li key={item} className="inline-flex items-center gap-2 type-label-medium text-ink">
-              <Check className="h-4 w-4 text-brand-strong" aria-hidden="true" />
+              <Check className="h-4 w-4 text-brand-ink" aria-hidden="true" />
               {item}
             </li>
           ))}

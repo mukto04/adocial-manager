@@ -1,13 +1,14 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { Button, ArrowBadge } from "@/components/ui/button";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { ServicesStack } from "@/components/home/ServicesStack";
-import { HOME_SERVICES } from "@/data/siteData";
+import { useSiteData } from "@/i18n/site-data";
 
 /** Home: the three services as a horizontal scroll stack; the full detail lives on /services. */
 export function ServicesPreview() {
+  const { HOME_SERVICES } = useSiteData();
   return (
     <section className="relative overflow-x-clip bg-canvas py-20 md:py-28">
       <CloudEdge from="white" to="canvas" />

@@ -15,8 +15,9 @@ export function SmoothScroll() {
       wheelMultiplier: 1,
       // Hash links (/#services etc.) glide too, clearing the fixed header.
       anchors: { offset: -96 },
-      // Let scrollable overlays (mobile drawer, dialogs) scroll natively.
-      prevent: (node) => node.closest?.('[role="dialog"]') !== null,
+      // Let scrollable overlays (mobile drawer, dialogs, dropdown listboxes) scroll natively.
+      prevent: (node) =>
+        node.closest?.('[role="dialog"], [role="listbox"], [data-radix-select-viewport], [data-lenis-prevent]') !== null,
     });
 
     // Radix Sheet locks page scroll by marking <body>; pause Lenis while locked.

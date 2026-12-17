@@ -30,7 +30,7 @@ export function SectionHeading({
     <div
       className={cn(
         "flex flex-col",
-        centered ? "items-center text-center" : "items-start text-left",
+        centered ? "items-center text-center" : "items-start text-start",
         className
       )}
     >

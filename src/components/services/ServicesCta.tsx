@@ -1,12 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useRef } from "react";
 import { m, useInView, useReducedMotion, type Transition } from "framer-motion";
 import { Container, SectionLabel } from "@/components/home/primitives";
 import { Button, ArrowBadge } from "@/components/ui/button";
-import { HOME_SERVICES, SERVICES, SERVICES_CTA } from "@/data/siteData";
+import { useLocale } from "next-intl";
+import { useSiteData } from "@/i18n/site-data";
+import { splitWords } from "@/lib/words";
 import { SPRING_FAST, SPRING_POP } from "./ServiceVisuals";
 
 /*
@@ -26,7 +28,7 @@ const FAN = [
 ];
 
 function BlurWords({ text, start, blur, show, reduce }: { text: string; start: number; blur: number; show: boolean; reduce: boolean }) {
-  const words = text.split(" ");
+  const { words, joiner } = splitWords(text, useLocale());
   return (
     <>
       {words.map((w, i) => (
@@ -39,7 +41,7 @@ function BlurWords({ text, start, blur, show, reduce }: { text: string; start: n
           >
             {w}
           </m.span>
-          {i < words.length - 1 ? " " : null}
+          {i < words.length - 1 ? joiner : null}
         </span>
       ))}
     </>
@@ -47,21 +49,23 @@ function BlurWords({ text, start, blur, show, reduce }: { text: string; start: n
 }
 
 export function ServicesCta() {
+  const { HOME_SERVICES, SERVICES, SERVICES_CTA } = useSiteData();
+  const locale = useLocale();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -100px 0px" });
   const reduce = !!useReducedMotion();
   const show = inView || reduce;
   const d = (delay: number, base: Transition): Transition => (reduce ? { duration: 0 } : { ...base, delay });
 
-  const lead = SERVICES_CTA.headingLead.split(" ").length;
+  const lead = splitWords(SERVICES_CTA.headingLead, locale).words.length;
   const tiles = [SERVICES[0], SERVICES[1], SERVICES[2]];
 
   return (
-    <section aria-labelledby="services-cta-title" className="bg-white py-20 md:py-28">
+    <section aria-labelledby="services-cta-title" className="bg-paper py-20 md:py-28">
       <Container>
         <div
           ref={ref}
-          className="relative overflow-hidden rounded-[32px] border border-line bg-white px-5 pt-16 text-center md:pt-20"
+          className="relative overflow-hidden rounded-[32px] border border-line bg-paper px-5 pt-16 text-center md:pt-20"
         >
 
           <div className="relative">
@@ -128,7 +132,7 @@ export function ServicesCta() {
                     initial={{ opacity: 0, y: 80, rotate: FAN[i].rotate }}
                     animate={show ? { opacity: 1, y: 0, rotate: FAN[i].rotate } : undefined}
                     transition={d(FAN[i].delay, SPRING_FAST)}
-                    className="relative -mb-10 h-[180px] w-[148px] overflow-hidden rounded-[16px] border border-line bg-canvas shadow-[0_24px_48px_-24px_rgba(11,22,51,0.35)] md:-mb-14 md:h-[302px] md:w-[250px]"
+                    className="art-well relative -mb-10 h-[180px] w-[148px] overflow-hidden rounded-[16px] border border-line bg-canvas shadow-[0_24px_48px_-24px_rgba(11,22,51,0.35)] md:-mb-14 md:h-[302px] md:w-[250px]"
                   >
                     <Image
                       src={HOME_SERVICES.images[s.id]}

@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Maak van advertentiebudget slimmere groei",
+      "titleTemplate": "%s | Adocial — Performance-advertisingbureau",
+      "description": "Adocial helpt ambitieuze bedrijven in de VS, het VK, Canada, Australië en internationale markten om gekwalificeerde leads te genereren en omzet op te schalen met strategische advertenties op Meta en Google.",
+      "ogDescription": "Strategische, resultaatgerichte advertenties voor ambitieuze bedrijven in de VS, het VK, Canada en Australië."
+    },
+    "home": {
+      "title": "Adocial — Maak van advertentiebudget slimmere groei",
+      "description": "Adocial helpt ambitieuze bedrijven in de VS, het VK, Canada, Australië en internationale markten om gekwalificeerde leads te genereren en omzet op te schalen met strategische advertenties op Meta en Google."
+    },
+    "services": {
+      "title": "Diensten",
+      "description": "Beheer van Meta Ads en Google Ads, plus server-side tracking en CAPI voor ambitieuze bedrijven."
+    },
+    "approach": {
+      "title": "Onze aanpak",
+      "description": "Eerst strategie, dan budget: creatieve sprints van 7 dagen, server-side tracking en wekelijkse transparante rapportage. Zo pakt Adocial betaalde acquisitie aan."
+    },
+    "results": {
+      "title": "Resultaten",
+      "description": "Cases met voor-en-na-cijfers van Meta- en Google Ads-accounts die Adocial beheert."
+    },
+    "pricing": {
+      "title": "Prijzen",
+      "description": "$300/maand vast voor advertentiebeheer of 10–15% van je advertentiebudget, geen opslag, maandelijks opzegbaar. Bereken je ROI en lees de veelgestelde vragen."
+    },
+    "contact": {
+      "title": "Plan een gratis strategiegesprek",
+      "description": "Vertel ons over je bedrijf en doelen. Gratis strategiecheck van 15 minuten voor Meta Ads, Google Ads en conversietracking."
+    },
+    "legal": {
+      "title": "Juridisch & privacy",
+      "description": "Privacy, accounteigendom en samenwerkingsvoorwaarden van Adocial."
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden",
+      "description": "De pagina die je zoekt bestaat niet of is verplaatst."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Taal"
+    },
+    "ApproachSection": {
+      "cta": "Plan een gratis strategiegesprek"
+    },
+    "CaseStudies": {
+      "caseLabel": "Case {num} · {client}",
+      "readCase": "Lees de case",
+      "caseVisual": "Afbeelding van de case",
+      "caseOfTotal": "Case {index} van {total}",
+      "clientResults": "Klantresultaten",
+      "caseStudies": "Cases",
+      "caseCounter": "Case {current} / {total}",
+      "fromBefore": "van {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Server-side tracking",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Creatives testen",
+      "youtubeAds": "YouTube Ads",
+      "audienceTargeting": "Doelgroeptargeting",
+      "instagramAds": "Instagram Ads",
+      "clearReporting": "Heldere rapportage"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Vul je naam en e-mailadres in.",
+      "errorInvalidEmail": "Vul een geldig e-mailadres in.",
+      "success": "Bericht ontvangen! We reageren binnen 24 uur.",
+      "whatsappChat": "WhatsApp-chat",
+      "fullFormLink": "Liever het volledige strategieformulier? →",
+      "name": "Naam*",
+      "email": "E-mail*",
+      "message": "Bericht",
+      "termsLink": "voorwaarden en privacybeleid",
+      "sending": "Versturen…",
+      "consent": "Door te verzenden ga je akkoord met onze <link>voorwaarden en privacybeleid</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Diensten"
+    },
+    "EngineDashboard": {
+      "caption": "Actieve campagnestructuur",
+      "campaign": "Campagne",
+      "spend": "Uitgaven"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Nog vragen?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Ondersteunde platforms",
+      "howWeWork": "Hoe we werken"
+    },
+    "IntroHero": {
+      "introduction": "Introductie"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · laatste 7 dagen",
+      "pauseVideo": "Video pauzeren",
+      "playVideo": "Video afspelen"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Hoi Adocial, ik wil graag een plan voor {spend}/mnd advertentiebudget met een ROAS-doel van {roas}x.",
+      "monthlyAdSpend": "Maandelijks advertentiebudget",
+      "perMonth": "{amount} / mnd",
+      "targetRoas": "Doel-ROAS",
+      "monthlyManagementFee": "Maandelijkse beheerkosten",
+      "typicalAgency": "Gemiddeld bureau ({rate}% van budget)",
+      "adocialFlatFee": "Vast tarief Adocial",
+      "feeSummary": "Een bureaufee van 15% op dit budget is <strong>{agencyFee}/mnd</strong>. Adocial rekent vast <strong>{flatFee}/mnd</strong>, dus je houdt zo'n <brand>{saving}</brand> per maand over om te herinvesteren in winnende advertenties.",
+      "projectedMonthlyReturns": "Verwacht maandrendement",
+      "estimatedGrossSales": "Geschatte bruto-omzet",
+      "marginLift": "Extra marge na advertentiekosten",
+      "returnPerDollar": "Rendement per $1",
+      "feeSavedVsAgency": "Bespaard vs bureau met 15%",
+      "feeSavedPerYear": "Bespaard per jaar"
+    },
+    "ServicesStack": {
+      "readMore": "Lees meer"
+    },
+    "VideoButton": {
+      "closeVideo": "Video sluiten"
+    },
+    "WhySection": {
+      "typicalAgencies": "Gangbare bureaus",
+      "typicalAgenciesSr": "Gangbare bureaus:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Sitenavigatie",
+      "primaryNavigation": "Hoofdnavigatie",
+      "home": "Adocial-homepage",
+      "openMenu": "Menu openen",
+      "closeMenu": "Menu sluiten",
+      "letsTalk": "Laten we praten"
+    },
+    "ThemeToggle": {
+      "light": "Licht",
+      "dark": "Donker",
+      "system": "Systeem",
+      "ariaLabel": "Thema: {name}. Wissel naar {next}",
+      "title": "Thema: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Terug naar boven"
+    },
+    "TearFooter": {
+      "eyebrow": "meta- & google-ads",
+      "email": "E-mail",
+      "newsletterLabel": "Gratis audit van je advertentieaccount. Laat je e-mail achter.",
+      "newsletterPlaceholder": "jij@bedrijf.nl",
+      "newsletterSent": "formulier openen…",
+      "mark": "Vanaf $300/mnd · Geen lock-in",
+      "aside": "Actief in US · UK · AU",
+      "auditCta": "audit.",
+      "talkCta": "praten.",
+      "chat": "whatsapp",
+      "privacy": "privacy",
+      "terms": "voorwaarden",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Plan een gesprek"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Terug naar boven",
+      "home": "{name}, home",
+      "copyAddress": "Kopieer {email}",
+      "copyEmail": "E-mail kopiëren",
+      "emailCopied": "e-mail gekopieerd",
+      "onTheList": "je staat op de lijst",
+      "subscribe": "Aanmelden",
+      "localTime": "Lokale tijd · {zone}",
+      "repin": "Opnieuw vastprikken: scheur een nieuwe rand",
+      "pullPin": "Trek de punaise eruit"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Een wereldbol met {count} routes vanuit {hub}",
+      "noteFrom": "{note} vanuit {hub}",
+      "route": "{hub} naar {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Vul je naam en zakelijke e-mailadres in.",
+      "errorInvalidEmail": "Vul een geldig e-mailadres in.",
+      "successToast": "Strategieaanvraag ontvangen! We reageren binnen 24 uur.",
+      "successBody": "Bedankt, <strong>{name}</strong>. Een senior media buyer van Adocial bekijkt de cijfers van je bedrijf en neemt binnen 24 uur contact op via <strong>{email}</strong>.",
+      "chatWhatsApp": "Chat via WhatsApp",
+      "sendAnother": "Nog een aanvraag sturen",
+      "nameLabel": "Je naam",
+      "namePlaceholder": "Sanne de Vries",
+      "emailLabel": "Zakelijk e-mailadres",
+      "emailPlaceholder": "jij@bedrijf.nl",
+      "websiteLabel": "Website",
+      "websitePlaceholder": "jouwmerk.nl",
+      "budgetLabel": "Maandelijks advertentiebudget",
+      "goalsLabel": "Je doelen",
+      "goalsPlaceholder": "Vertel ons iets over je doelen…",
+      "required": "Verplicht",
+      "sending": "Versturen…"
+    },
+    "LegalPage": {
+      "eyebrow": "Informatie",
+      "heading": "Juridisch & privacy",
+      "copy": "Hoe {legalName} omgaat met je gegevens, je advertentieaccounts en onze samenwerkingsafspraken.",
+      "sections": {
+        "privacy": {
+          "title": "1. Privacy",
+          "body": "Adocial verzamelt alleen de zakelijke contactgegevens die je zelf via onze strategie- en contactformulieren verstuurt. We verkopen, verhuren of delen nooit contactgegevens van klanten of advertentieprestaties met derden."
+        },
+        "ownership": {
+          "title": "2. Accounteigendom & gegevensbeveiliging",
+          "body": "Je behoudt altijd volledige beheerderstoegang tot je advertentieaccounts, pixels en creatives. Toegang verloopt via officiële partnerrechten van de platforms — er worden nooit wachtwoorden gedeeld."
+        },
+        "terms": {
+          "title": "3. Samenwerkingsvoorwaarden",
+          "body": "Geen contracten van 12 maanden. We werken met maandelijks opzegbare afspraken en transparante deliverables, en verdienen elke maand opnieuw je vertrouwen."
+        },
+        "contact": {
+          "title": "4. Contact",
+          "body": "Voor vragen over privacy, verzoeken om gegevens te verwijderen of partnervoorwaarden kun je mailen naar {email}."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Niet inbegrepen: "
+    },
+    "HeroSection": {
+      "principlesLabel": "Onze werkprincipes"
+    },
+    "NotFoundView": {
+      "eyebrow": "Fout",
+      "heading": "Pagina niet gevonden",
+      "copy": "De pagina die je zoekt bestaat niet of is verplaatst.",
+      "backHome": "Terug naar home"
+    },
+    "ServicesSection": {
+      "bookCall": "Plan een gratis strategiegesprek"
+    },
+    "StatementReveal": {
+      "label": "Wat we doen",
+      "accentWords": "juiste mensen gekwalificeerde leads betere beslissingen"
+    },
+    "StepsSection": {
+      "eyebrow": "Live uitvoering",
+      "heading": "Van audit tot opschalen.",
+      "deliverable": "Oplevering"
+    },
+    "StrategySection": {
+      "visualLabel": "Adocial-groeisysteem: doelgroep, campagnes, meting en optimalisatie",
+      "growthSystem": "Groei-<br></br>systeem"
+    },
+    "ServiceRows": {
+      "label": "Diensten"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Tracking & optimalisatie"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Vorige pijler",
+      "next": "Volgende pijler",
+      "listLabel": "Hoe we met je samenwerken",
+      "show": "Toon {title}",
+      "learnMore": "Meer info"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Processtappen",
+      "previous": "Vorige stap",
+      "next": "Volgende stap",
+      "deliverable": "Oplevering",
+      "outcome": "Resultaat"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Zoeken & Performance Max",
+        "tag": "Hoge intentie"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ & opschalen",
+        "tag": "Volume & schaal"
+      },
+      {
+        "name": "Instagram Ads",
+        "spec": "Reels & visuele creatives",
+        "tag": "Merkgroei"
+      },
+      {
+        "name": "YouTube Ads",
+        "spec": "Videocampagnes voor acties",
+        "tag": "Hoge LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "DTC-e-commerce",
+        "lift": "+1.180% omzet",
+        "title": "Door het plafond van $50k/mnd met Advantage+ & CAPI",
+        "client": "Nordic Home & Decor",
+        "challenge": "Vast op 1.9x ROAS met 40% signaalverlies na iOS-updates en ad fatigue.",
+        "solution": "Server-side CAPI opnieuw gebouwd op Cloudflare, UGC-hooksprints van 7 dagen, Advantage+-budgetten opgeschaald.",
+        "metrics": [
+          {
+            "label": "Maandbudget"
+          },
+          {
+            "label": "Totale ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Maandomzet"
+          }
+        ],
+        "quote": "Adocial bracht ons van 1.9x naar 4.4x ROAS terwijl ons maandbudget vervijfvoudigde, allemaal binnen ons eigen Meta Business Portfolio.",
+        "author": "Marcus Vance",
+        "role": "Oprichter & CEO, Nordic Home"
+      },
+      {
+        "sector": "DTC-kleding",
+        "lift": "+417% winstgevend budget",
+        "title": "Netto winst verdrievoudigd met 9:16 Reels-UGC-tests",
+        "client": "Aura Apparel Co.",
+        "challenge": "Hoge CPC en lage conversie op generieke statische catalogusadvertenties.",
+        "solution": "Al het creatieve budget verschoven naar 9:16 UGC-hooksprints met creators en CAPI-eventdeduplicatie.",
+        "metrics": [
+          {
+            "label": "Maandbudget"
+          },
+          {
+            "label": "Totale ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "AOV eerste bestelling"
+          }
+        ],
+        "quote": "Onze ROAS ging van een wisselende 1.8x naar een ijzersterke 4.1x, met volledig financieel inzicht.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "B2B-SaaS",
+        "lift": "−64% acquisitiekosten",
+        "title": "Gekwalificeerde CPA 64% lager met gerichte zoekcampagnes",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Ruim $140 per geboekte demo en 60% no-shows door zoekopdrachten op breed zoeken.",
+        "solution": "Verspilling van breed zoeken gestopt, uitsluitingszoekwoorden opgebouwd, Smart Bidding gericht op geboekte demo's, HubSpot gekoppeld.",
+        "metrics": [
+          {
+            "label": "Kosten per demo"
+          },
+          {
+            "label": "Opkomst bij demo"
+          },
+          {
+            "label": "Pipelinewaarde",
+            "before": "$80k/mnd",
+            "after": "$260k/mnd"
+          }
+        ],
+        "quote": "Onze gekwalificeerde CPA van $142 naar $49 veranderde onze unit economics. De salesagenda zit al 5 maanden vol.",
+        "author": "Sarah Jenkins",
+        "role": "VP Marketing, TalentFlow"
+      },
+      {
+        "sector": "B2B-fintech",
+        "lift": "+518% pipeline-ARR",
+        "title": "Van 18 naar 94 geboekte salesgesprekken per maand via Google Search",
+        "client": "LedgerPulse Global",
+        "challenge": "Budget verspild aan informatieve zoekopdrachten, zonder demopipeline.",
+        "solution": "Strikte lagen met exact zoeken, uitsluiting van negatieve intentie en offline omzetevents uit het CRM.",
+        "metrics": [
+          {
+            "label": "Geboekte demo's",
+            "before": "18/mnd",
+            "after": "94/mnd"
+          },
+          {
+            "label": "Gekwalificeerde CPA"
+          },
+          {
+            "label": "Pipeline-ARR",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "De Google Ads-structuur van Adocial bracht onze waardeloze leads naar nul en vulde de pipeline met kopers met een hoge intentie.",
+        "author": "Liam O'Connor",
+        "role": "Head of Growth, LedgerPulse"
+      },
+      {
+        "sector": "Gezondheid & performance",
+        "lift": "4.8x ROAS structureel",
+        "title": "Opschalen met hoge LTV via videohooks & dynamische creatives",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Creatives binnen 5 dagen uitgewerkt en CAC 80% hoger.",
+        "solution": "Wekelijkse modulaire creativetests (3 hooks × 2 bodies × 2 CTA's) met automatische fatigue-killswitches.",
+        "metrics": [
+          {
+            "label": "Levensduur creative",
+            "before": "5 dagen",
+            "after": "28 dagen",
+            "change": "5.6x"
+          },
+          {
+            "label": "ROAS op aankopen",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Winst eerste bestelling",
+            "before": "Break-even",
+            "after": "+32% netto",
+            "change": "Dag 1"
+          }
+        ],
+        "quote": "De wekelijkse Loom-audits zijn geweldig. Het voelt alsof we een eigen VP Performance Marketing op ons account hebben.",
+        "author": "David Chen",
+        "role": "Medeoprichter, VitaPeak"
+      },
+      {
+        "sector": "Consumentengoederen & wellness",
+        "lift": "−48% klant-CAC",
+        "title": "CAC voor nieuwe klanten 48% lager met invalshoek-sprints",
+        "client": "PureBotanics Lab",
+        "challenge": "Door de privacywijzigingen van iOS was klantacquisitie niet meer winstgevend.",
+        "solution": "Server-side CAPI, videotests per invalshoek en multi-touch-attributie.",
+        "metrics": [
+          {
+            "label": "Totale CAC"
+          },
+          {
+            "label": "Retentie"
+          },
+          {
+            "label": "Bruto-omzet",
+            "before": "$32k/mnd",
+            "after": "$148k/mnd"
+          }
+        ],
+        "quote": "Ze leverden precies wat ze beloofden: volledige toegang tot ons advertentieaccount, geen poespas en echte omzetgroei.",
+        "author": "Sophia Sterling",
+        "role": "Directeur, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "ONZE KLANTEN",
+      "headingLines": [
+        "Merken die",
+        "Adocial vertrouwen",
+        "om sneller te groeien"
+      ],
+      "heading": "Merken die op ons vertrouwen",
+      "headingMuted": "om sneller te groeien.",
+      "segments": [
+        {
+          "title": "E-commercemerken",
+          "copy": "Winstgevende Meta- en Google-campagnes voor webshops, gebouwd rond echte marges."
+        },
+        {
+          "title": "Lokale bedrijven",
+          "copy": "Een constante stroom gekwalificeerde leads voor dienstverleners in drukke lokale markten."
+        },
+        {
+          "title": "Snelgroeiende startups",
+          "copy": "Strategie, lancering en wekelijkse optimalisatie voor startups die betaalde groei nodig hebben die doorzet in plaats van stokt."
+        },
+        {
+          "title": "Creators & personal brands",
+          "copy": "Advertenties die je bereik vergroten, een publiek opbouwen en aandacht omzetten in verkoop."
+        },
+        {
+          "title": "SaaS-bedrijven",
+          "copy": "Verkeer met hoge intentie en trialaanmeldingen dankzij acquisitie op basis van je funneldata."
+        },
+        {
+          "title": "Internationale webshops",
+          "copy": "Campagnes die over landen heen opschalen, met gelokaliseerde creatives en heldere rapportage."
+        },
+        {
+          "title": "Digitale producten & cursussen",
+          "copy": "Launch- en evergreen-funnels die cursussen, lidmaatschappen en digitale aanbiedingen verkopen."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Waarom Adocial",
+      "heading": "Geen black box.",
+      "copy": "Je weet altijd wat we testen, waarom dat ertoe doet en waar elke dollar naartoe gaat.",
+      "otherLabel": "(Gangbare bureaus)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Vanity metrics",
+        "Onduidelijke spreadsheets",
+        "Standaardcampagnes",
+        "Contracten van 12 maanden",
+        "Accounts in handen van het bureau"
+      ],
+      "ours": [
+        "Zinvolle acties & heldere rapportage",
+        "Wekelijkse Loom-videoverslagen",
+        "Eerst strategie, dan budget",
+        "Maandelijks opzegbaar",
+        "Accounts 100% van de klant"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Gem. reactie binnen 2 uur"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Contact",
+      "badge": "Gratis strategiecheck van 15 minuten",
+      "heading": "Laten we praten over",
+      "headingMuted": "je advertentiestrategie.",
+      "panelHeading": "Een groeidoel? Wij maken het plan om het te halen.",
+      "panelCopy": "Vertel ons over je bedrijf en waar je naartoe wilt.",
+      "reach": [
+        {
+          "title": "Chat met ons",
+          "note": "Gem. reactie binnen 2 uur."
+        },
+        {
+          "title": "Mail ons",
+          "note": "Voor briefings, audits en vragen."
+        },
+        {
+          "title": "Waar we werken",
+          "note": "Klanten in drie regio's."
+        }
+      ],
+      "helpLabel": "Waarmee kunnen we helpen?",
+      "copy": "Geen verkooppraatjes. We bekijken je marges per eenheid en bepalen of betaalde advertenties je aanbod kunnen opschalen.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "VS & Canada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Verenigd Koninkrijk (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Australië (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Europa / overig internationaal"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook & Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Search & PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta & Google omnichannel"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Tracking & CAPI-optimalisatie"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2.000 – $5.000 / maand"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5.000 – $15.000 / maand"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15.000 – $50.000 / maand"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50.000+ / maand (enterprise)"
+        }
+      ],
+      "messagePlaceholder": "Bijv. Meta-CPA verlagen, server-side CAPI opzetten of zoekverkeer met hoge intentie uit Google halen...",
+      "submit": "Strategieaanvraag versturen",
+      "trust": [
+        "Nooit wachtwoorden delen",
+        "Accounts 100% van de klant"
+      ],
+      "successTitle": "Strategieaanvraag ontvangen"
+    },
+    "CTA": {
+      "eyebrow": "Begin aan je volgende hoofdstuk",
+      "heading": "Klaar om je advertentiebudget",
+      "headingAccent": "slimmer te laten werken?",
+      "copy": "Vertel ons over je bedrijf en waar je naartoe werkt. Laten we samen kijken of een doordachtere aanpak van advertenties je kan helpen.",
+      "primary": "Start een gesprek",
+      "secondary": "Mail Adocial",
+      "guarantees": [
+        "Vrijblijvende audit van 15 minuten",
+        "Geen lange contracten (30 dagen)",
+        "Accounttoegang 100% van de klant"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial Intelligence Engine",
+      "badge": "CAPI live",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "CAPI-signaal"
+      ],
+      "kpis": [
+        {
+          "label": "Budget 30 dagen",
+          "note": "Opgeschaald met marge"
+        },
+        {
+          "label": "Omzet",
+          "note": "First-party geverifieerd"
+        },
+        {
+          "label": "Totale ROAS",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "Over de hele funnel"
+        },
+        {
+          "label": "Matchkwaliteit",
+          "delta": "Uitstekend",
+          "note": "Geen iOS-verlies"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 beste videohooks",
+          "roas": "4.90x"
+        },
+        {
+          "name": "UGC-invalshoeksprint #12",
+          "detail": "Probleem-oplossing vs unboxing",
+          "roas": "4.15x"
+        },
+        {
+          "name": "MOFU / BOFU-catalogus",
+          "detail": "Bekeken 30d · kopers uitgesloten",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Je advertentieaccountdata is 100% van jou. Geen opslag op je budget."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Vragen & antwoorden",
+      "heading": "Een paar dingen die je je",
+      "headingAccent": "misschien afvraagt.",
+      "copy": "Elk bedrijf is anders. Hier lees je meer over hoe een samenwerking kan beginnen."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Welke advertentieplatforms beheren jullie?",
+        "answer": "Adocial richt zich op Meta Ads (Facebook en Instagram) en Google Ads, met campagnetracking en optimalisatie als onderdeel van een doordachte performance-aanpak."
+      },
+      {
+        "question": "Met wat voor bedrijven werken jullie?",
+        "answer": "We werken graag met ambitieuze kleine en middelgrote bedrijven, e-commercemerken en dienstverleners. Een eerste gesprek helpt ons te bepalen of we bij elkaar passen."
+      },
+      {
+        "question": "Hoeveel moet ik aan advertenties uitgeven?",
+        "answer": "Dat hangt af van je markt, doelen, aanbod en cijfers. We bespreken een realistisch startbudget op basis van jouw situatie, in plaats van een standaardbedrag te noemen."
+      },
+      {
+        "question": "Wanneer zie ik resultaten?",
+        "answer": "Dat verschilt per platform, aanbod, doelgroep, budget en trackingkwaliteit. We leggen eerst een bruikbare nulmeting vast, leren van de eerste signalen en communiceren eerlijk over de voortgang."
+      },
+      {
+        "question": "Hoe geven we jullie toegang tot onze advertentieaccounts?",
+        "answer": "Je deelt nooit een wachtwoord. Je nodigt ons partner-ID uit in je Meta Business Portfolio of Google Ads Manager met media-buyerrechten en houdt volledig eigendom over het account en het budget."
+      },
+      {
+        "question": "Hoe werkt het vaste tarief van $300/maand?",
+        "answer": "Je huurt Adocial in als je externe advertentiemanager. Wij bouwen, monitoren, testen en optimaliseren je campagnes. Meta of Google brengen het advertentiebudget direct in rekening op je kaart, zonder bureauopslag en maandelijks opzegbaar."
+      },
+      {
+        "question": "Wat is het verschil tussen server-side CAPI en een standaardpixel?",
+        "answer": "Browserpixels verliezen 30–45% van de conversiedata door iOS 14.5+, adblockers en cookiebeperkingen. Server-side CAPI stuurt first-party events vanaf je server naar Meta en Google, waardoor attributie herstelt en je totale CAC daalt."
+      },
+      {
+        "question": "Hoe snel gaan de campagnes live?",
+        "answer": "Na het kennismakingsgesprek en de accountaudit wordt de tracking geverifieerd en gaan nieuwe campagnestructuren binnen 3 tot 5 werkdagen live."
+      },
+      {
+        "question": "Hoe beginnen we?",
+        "answer": "Stuur ons een bericht of plan een kennismakingsgesprek. We leren je bedrijf kennen, bespreken je doelen en zetten logische vervolgstappen op een rij."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Laten we praten",
+      "bio": "Doordachte performance-advertising die ambitieuze merken laat groeien met helderheid, grondige tests en voorspelbare omzet.",
+      "navigation": [
+        {
+          "label": "Diensten"
+        },
+        {
+          "label": "Aanpak"
+        },
+        {
+          "label": "Resultaten"
+        },
+        {
+          "label": "Prijzen"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook & IG)"
+        },
+        {
+          "label": "Google Search & PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Conversietracking & CAPI"
+        }
+      ],
+      "tagline": "Performance-advertisingbureau",
+      "ctaHeading": "Laten we je advertentiebudget omzetten in meetbare groei.",
+      "ctaLabel": "Plan een strategiegesprek",
+      "statement": "De helderste manier om te groeien met Meta- en Google-ads.",
+      "columns": [
+        {
+          "title": "Diensten",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook & IG)"
+            },
+            {
+              "label": "Google Search & PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Conversietracking & CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Bedrijf",
+          "links": [
+            {
+              "label": "Onze aanpak"
+            },
+            {
+              "label": "Resultaten"
+            },
+            {
+              "label": "Prijzen & ROI"
+            },
+            {
+              "label": "FAQ"
+            },
+            {
+              "label": "Onze visie"
+            },
+            {
+              "label": "Contact"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Diensten"
+      },
+      {
+        "label": "Aanpak"
+      },
+      {
+        "label": "Resultaten"
+      },
+      {
+        "label": "Prijzen"
+      }
+    ],
+    "HERO": {
+      "badge": "Performance-advertising",
+      "headingLead": "Maak van advertentiebudget",
+      "rotatingWords": [
+        {
+          "prefix": "slimmere",
+          "accent": "groei."
+        },
+        {
+          "prefix": "echte",
+          "accent": "omzet."
+        },
+        {
+          "prefix": "schaal &",
+          "accent": "winst."
+        },
+        {
+          "prefix": "meetbare",
+          "accent": "ROI."
+        }
+      ],
+      "copy": "We helpen ambitieuze bedrijven de juiste mensen te bereiken, gekwalificeerde leads te genereren en betere beslissingen te nemen met strategische, resultaatgerichte advertenties.",
+      "primaryCta": {
+        "label": "Plan een gratis strategiegesprek"
+      },
+      "secondaryCta": {
+        "label": "Bekijk onze diensten"
+      },
+      "video": {
+        "label": "Bekijk video"
+      },
+      "note": "Heldere strategie. Doordachte tests. Transparante rapportage.",
+      "principles": [
+        "Datagedreven",
+        "Testgedreven",
+        "Menselijke helderheid"
+      ],
+      "trust": [
+        "Meta-gecertificeerde media buying",
+        "Google Premier Partner",
+        "$3.4M+ geaudit budget"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Vertrouwd door groeiende merken wereldwijd"
+      },
+      "intro": {
+        "greeting": "Meta & Google Ads",
+        "lede": "Performance-advertising die gekwalificeerde leads oplevert, niet alleen klikken."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram Ads",
+          "YouTube Ads",
+          "TikTok Ads",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Gekwalificeerde leads",
+          "Server-side CAPI",
+          "Shopify- & CRM-sync",
+          "Creatives testen",
+          "Attributie",
+          "ROAS",
+          "Opschalen"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Integraties",
+        "heading": "Elk platform",
+        "headingMuted": "waarop je advertenties draaien en rapporteren",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Gebouwd op afspraken",
+        "headingMuted": "waar je ons aan kunt houden.",
+        "promiseLabel": "De Adocial-belofte",
+        "headline": {
+          "label": "Advertentieaccounts, pixels en creatives zijn van jou. Je houdt alles, altijd."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Server-side tracking",
+            "tag": "Live"
+          },
+          {
+            "value": "Wekelijks",
+            "label": "Loom-videoverslagen",
+            "tag": "Helder"
+          },
+          {
+            "value": "Nul",
+            "label": "Gedeelde wachtwoorden",
+            "tag": "Veilig"
+          },
+          {
+            "value": "Jouw kaart",
+            "label": "Budget blijft bij jou",
+            "tag": "Direct"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 dagen",
+            "label": "Creatieve sprints"
+          },
+          {
+            "value": "30 dagen",
+            "label": "Maandelijks opzegbaar"
+          },
+          {
+            "value": "<2 uur",
+            "label": "Gem. reactietijd"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Advertentieaccounts, pixels en creatives van de klant"
+          },
+          {
+            "value": "7 dagen",
+            "label": "Creatieve sprints met nieuwe invalshoeken en hooks"
+          },
+          {
+            "value": "30 dagen",
+            "label": "Maandelijks opzegbaar. Geen lange lock-in"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Kanalen",
+        "heading": "Kanalen die we",
+        "headingMuted": "elke dag beheren."
+      },
+      "why": {
+        "eyebrow": "Waarom Adocial",
+        "heading": "Waarom kiezen merken",
+        "headingMuted": "voor ons en blijven ze?",
+        "sub": "Alles wat je nodig hebt. Op één plek."
+      },
+      "offer": {
+        "eyebrow": "Wat we bieden",
+        "heading": "Drie diensten.",
+        "headingMuted": "Eén groeisysteem."
+      },
+      "process": {
+        "eyebrow": "Zo werkt het",
+        "heading": "Van audit",
+        "headingMuted": "tot opschalen.",
+        "tags": [
+          "Audit",
+          "Strategie",
+          "Lancering",
+          "Opschalen"
+        ],
+        "stat": {
+          "label": "Signaalnauwkeurigheid",
+          "text": "Geverifieerd met server-side CAPI."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Vier fases",
+            "title": "Eén team, van audit tot opschalen"
+          },
+          "toolkit": {
+            "eyebrow": "02 · Dag 4-5",
+            "title": "Strategie & structuur"
+          },
+          "audit": {
+            "eyebrow": "01 · Dag 1-3",
+            "title": "Audit & analyse",
+            "note": "Lekken gevonden in week één"
+          },
+          "signal": {
+            "eyebrow": "03 · Wekelijkse sprints",
+            "title": "Lancering & signaalverificatie"
+          },
+          "report": {
+            "eyebrow": "04 · Doorlopend",
+            "title": "Opschalen, optimaliseren & rapporteren",
+            "badge": "Wekelijkse Loom"
+          },
+          "video": {
+            "eyebrow": "In actie",
+            "title": "Een live campagne"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Samenwerking",
+        "heading": "Eenvoudige en",
+        "headingMuted": "transparante samenwerking.",
+        "priceLead": "Vast beheer vanaf",
+        "priceStrong": "$300/mnd",
+        "priceUnit": "/ maandelijks opzegbaar · geen opslag op budget",
+        "included": "Wat is inbegrepen:",
+        "note": "Budgetten hangen af van je markt, aanbod en cijfers. In het gesprek adviseren we een realistisch startpunt.",
+        "cta": "Plan een gesprek"
+      },
+      "insights": {
+        "cta": "Neem contact op"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "Alles wat je",
+        "headingMuted": "moet weten.",
+        "asideTitle": "Op zoek naar iets specifieks?",
+        "asideCopy": "Elke goede campagne begint met een heldere strategie. Laten we de jouwe bespreken.",
+        "asideCta": "Plan een gesprek",
+        "emailLead": "Liever mailen? Je bereikt ons op",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "heading": "Waarmee kunnen we",
+        "headingMuted": "je helpen?",
+        "interestLabel": "Ik ben geïnteresseerd in",
+        "submit": "Bericht versturen",
+        "consent": "Door te verzenden ga je akkoord met onze"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Bekijk alle cases"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Wat we doen",
+      "heading": "Drie diensten.",
+      "headingMuted": "Eén groeisysteem.",
+      "cta": {
+        "label": "Bekijk alle diensten"
+      },
+      "short": {
+        "meta": "Facebook- en Instagram-campagnes rond jouw doelen.",
+        "google": "Vang zoekverkeer met hoge intentie met slimmer bieden.",
+        "tracking": "Server-side CAPI en rapportage waarop je kunt vertrouwen."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Meten met betekenis",
+        "title": "Laat de cijfers een helderder verhaal vertellen.",
+        "text": "Goede rapportage helpt je begrijpen wat er gebeurde, wat het kan betekenen en wat je hierna test.",
+        "chips": [
+          "Wat er gebeurde",
+          "Wat het betekent",
+          "Wat we hierna testen"
+        ]
+      },
+      {
+        "label": "Testen met een doel",
+        "title": "Creatie is een gesprek, geen gok.",
+        "text": "Test heldere hypotheses, leer hoe mensen reageren en gebruik die inzichten om de volgende versie sterker te maken.",
+        "chips": [
+          "De boodschap",
+          "De doelgroep",
+          "Het inzicht"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Hoe we denken",
+      "heading": "Verder dan de klik.",
+      "headingAccent": "Dichter bij wat telt.",
+      "copy": "We verbinden de details van een campagne met het grotere geheel: klantintentie, bruikbare creatives en beslissingen die het bedrijf vooruithelpen."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Maak van advertentiebudget slimmere groei.",
+        "cta": "Plan een strategiegesprek"
+      },
+      "/services": {
+        "title": "Meta, Google en server-side tracking, volledig beheerd.",
+        "cta": "Bekijk diensten"
+      },
+      "/approach": {
+        "title": "Audit, bouwen, lanceren, opschalen. Een proces gebouwd voor ROAS.",
+        "cta": "Bekijk onze aanpak"
+      },
+      "/results": {
+        "title": "Zes accounts. Echte voor-en-na-cijfers.",
+        "cta": "Bekijk de resultaten"
+      },
+      "/pricing": {
+        "title": "$300/mnd vast, of 10-15% van je budget. Geen opslag.",
+        "cta": "Bekijk prijzen & ROI"
+      },
+      "/contact": {
+        "title": "Vertel ons je doelen. We reageren binnen 2 uur.",
+        "cta": "Start een gesprek"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Home"
+      },
+      {
+        "label": "Diensten"
+      },
+      {
+        "label": "Aanpak"
+      },
+      {
+        "label": "Resultaten"
+      },
+      {
+        "label": "Prijzen"
+      },
+      {
+        "label": "Contact"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Advertenties worden weggescrold.",
+        "De jouwe niet."
+      ],
+      "copy": "Een gratis audit van je Meta- en Google-advertenties. Geen verkooppraatje.",
+      "primary": {
+        "label": "Plan een gratis gesprek"
+      },
+      "secondary": {
+        "label": "Eerst onze resultaten"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Officiële advertentienetwerken",
+      "copy": "Eén samenhangende, datagedreven strategie over kanalen die goed converteren"
+    },
+    "PLATFORM_TRUST": [
+      "Server-side CAPI & first-party signaal",
+      "Meta-gecertificeerde & Google Premier-buyers",
+      "Multi-touch-attributie, nooit dubbel geteld"
+    ],
+    "PRICING": {
+      "eyebrow": "Transparante prijzen",
+      "heading": "Voorspelbare investering.",
+      "headingMuted": "Geen opslag op budget.",
+      "copy": "Nodig onze media buyer uit in je Meta- of Google Ads-account. We bouwen, testen en optimaliseren vanuit je eigen account, en je advertentiebudget blijft op je eigen kaart.",
+      "plans": [
+        {
+          "kicker": "Vast per maand",
+          "name": "Eigen advertentiemanager",
+          "unit": "/ maand",
+          "blurb": "Je externe advertentiemanager, die rechtstreeks in je Meta- of Google Ads-account werkt.",
+          "features": [
+            "Toegevoegd als beheerder van je Meta (FB & IG) of Google Ads",
+            "Elk campagnetype: leads, sales, WhatsApp-chats, calls, verkeer",
+            "100% van het budget op je eigen kaart, geen opslag",
+            "Targeting, copy, creatives & CAPI-tracking",
+            "Dagelijkse monitoring, budgetaanpassingen & zwakke ads pauzeren",
+            "Wekelijkse rapporten en video-audits via WhatsApp of Loom",
+            "Maandelijks opzegbaar. Stop of pauzeer wanneer je wilt"
+          ],
+          "cta": "Huur een eigen manager in"
+        },
+        {
+          "kicker": "Percentage van budget",
+          "name": "Performance-partner",
+          "unit": "/ van je budget",
+          "blurb": "Flexibel parttime beheer, gekoppeld aan je budgetvolume.",
+          "features": [
+            "Betaal 10–15% van je werkelijke maandbudget",
+            "Volledig beheer in je eigen Meta- of Google-accounts",
+            "Budget direct afgeschreven via je eigen betaalmethode",
+            "Volledige funnel: prospecting, retargeting & lookalikes",
+            "Doorlopend testen van creatives, hooks & invalshoeken",
+            "Dagelijkse budgetverdeling naar winnende advertentiesets",
+            "Directe voorrangstoegang via WhatsApp"
+          ],
+          "cta": "Start een performance-samenwerking",
+          "badge": "Aanbevolen"
+        }
+      ],
+      "guarantees": [
+        "100% eigendom van je account",
+        "Budget blijft op je kaart",
+        "Maandelijks opzegbaar",
+        "Wekelijkse transparante rapporten"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Het Adocial-besturingssysteem",
+      "heading": "Doordacht werk.",
+      "headingAccent": "Stap voor stap opgebouwd.",
+      "copy": "Je weet altijd wat we testen, waarom dat ertoe doet en waar elke dollar naartoe gaat. Geen vanity metrics, geen onduidelijke spreadsheets en geen black box.",
+      "cta": {
+        "label": "Bespreek je doelen"
+      },
+      "capacity": "Deze maand nemen we 2 nieuwe partners aan"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "100% accounteigendom",
+        "unit": "procent van jou",
+        "note": "Volledige toegang",
+        "value": "Altijd",
+        "text": "Je behoudt altijd volledige beheerderstoegang tot je advertentieaccounts, pixels en creatives."
+      },
+      {
+        "title": "Wekelijkse Loom-video's",
+        "unit": "video per week",
+        "note": "Loom-videoverslag",
+        "value": "Wekelijks",
+        "text": "Elke week neemt je media buyer een eerlijke video op over de cijfers en de volgende tests."
+      },
+      {
+        "title": "Creatieve sprints van 7 dagen",
+        "unit": "dagen per sprint",
+        "note": "Nieuwe creatives elke",
+        "value": "7 dagen",
+        "text": "Doorlopende creatieve iteratie met nieuwe invalshoeken, hooks en formats, elke 7 dagen."
+      },
+      {
+        "title": "Vaste senior buyer",
+        "unit": "senior buyer op je account",
+        "note": "Geen overdracht aan junioren",
+        "value": "1-op-1",
+        "text": "Eén senior media buyer is van begin tot eind verantwoordelijk voor je account. Geen junioren en geen accountmanagers als tussenpersoon."
+      },
+      {
+        "title": "Geen langdurige lock-in",
+        "unit": "maanden vastzitten",
+        "note": "Maandelijks opzegbaar",
+        "value": "30 dagen",
+        "text": "Geen contracten van 12 maanden. We werken met maandelijks opzegbare afspraken en verdienen elke maand opnieuw je vertrouwen."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "Dag 1-3",
+        "title": "Audit & analyse",
+        "summary": "Vinden waar budget weglekt en waar groei verborgen zit.",
+        "deliverable": "24-puntsaudit & groeiplan",
+        "outcome": "20–35% verspild budget opgespoord",
+        "points": [
+          "Audit van verspilling & pixelgezondheid",
+          "Model voor totale CAC & break-even-ROAS",
+          "Analyse van creatives van concurrenten",
+          "Toegang via uitnodiging, nooit een wachtwoord"
+        ],
+        "description": "We analyseren je eerdere uitgaven, pixelgezondheid, CAC-benchmarks en creatieve historie om precies te bepalen waar budget verspild wordt en waar direct groeipotentieel ligt."
+      },
+      {
+        "timing": "Dag 4-5",
+        "title": "Strategie & structuur",
+        "summary": "Full-funnel-structuur rond jouw unit economics.",
+        "deliverable": "Groeiplan voor alle platforms",
+        "outcome": "Campagnes live in 3–5 werkdagen",
+        "points": [
+          "Full-funnel-structuur in Meta & Google",
+          "Doelgroepuitsluitingen & aanbodinvalshoeken",
+          "Testbudgetten afgestemd op je marges",
+          "Shopify-, HubSpot- & CRM-sync gepland"
+        ],
+        "description": "We bouwen full-funnel-campagnestructuren in Meta & Google, met doelgroepuitsluitingen, eigen invalshoeken voor je aanbod en testbudgetten afgestemd op jouw unit economics."
+      },
+      {
+        "timing": "Wekelijkse sprints",
+        "title": "Lancering & signaalverificatie",
+        "summary": "Live gaan met server-side tracking waarop je kunt vertrouwen.",
+        "deliverable": "Cloudflare-CAPI + GTM-servercontainer",
+        "outcome": "99.4% event-matchrate",
+        "points": [
+          "Server-side CAPI voor Meta & Google",
+          "Eventdeduplicatie, EMQ 9.0+",
+          "Sprints van 7 dagen: 3 hooks × 2 bodies × 2 CTA's",
+          "Hooks die 3 seconden vasthouden"
+        ],
+        "description": "Alle campagnes starten met first-party CAPI-servertracking, geverifieerd op 100% signaalnauwkeurigheid. We zetten goed converterende invalshoeken in en verzamelen data voor de algoritmes."
+      },
+      {
+        "timing": "Doorlopend",
+        "title": "Opschalen, optimaliseren & rapporteren",
+        "summary": "Verliezers stoppen, winnaars opschalen, elke week helder rapporteren.",
+        "deliverable": "Wekelijkse Loom-audits + Slack-portaal",
+        "outcome": "Creatives gaan 3x langer mee",
+        "points": [
+          "Budgetten opgeschaald in stappen van 15–20%",
+          "Fatigue-killswitches stoppen verliezers vroeg",
+          "Biedlimieten & uitsluitingszoekwoorden in Google",
+          "Loom van 10 minuten over de echte cijfers"
+        ],
+        "description": "We stoppen snel met onrendabele advertentiesets, zetten in op winnende hooks en sturen elke week Loom-video's met transparante cijfers zonder jargon."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Geaudite resultaten",
+      "heading": "Gedocumenteerde resultaten",
+      "headingMuted": "in klantaccounts.",
+      "copy": "Elke campagne draait in het eigen advertentieaccount van de klant, dus elk cijfer hieronder kan de klant zelf zien.",
+      "challengeLabel": "Uitdaging",
+      "solutionLabel": "Oplossing",
+      "filters": [
+        "Alles",
+        "DTC-e-commerce",
+        "B2B-leadgeneratie",
+        "Consumentenmerken"
+      ],
+      "cta": "Gratis audit van mijn account",
+      "ownership": "Alle data, pixels, conversies en creatives blijven jouw eigendom."
+    },
+    "ROI": {
+      "eyebrow": "ROI-simulator",
+      "heading": "Bereken je rendement",
+      "headingMuted": "zonder verborgen opslag.",
+      "copy": "Stel een maandbudget en doel-ROAS in en zie de verwachte omzet, extra marge en wat een vast tarief van $300/mnd bespaart ten opzichte van een bureaufee van 15%.",
+      "roas": {
+        "marks": [
+          "2.5x break-even",
+          "4.2x gem. Adocial",
+          "6.0x grote schaal"
+        ]
+      },
+      "cta": "Maak dit plan via WhatsApp",
+      "note": "Prognoses zijn indicatief en geen garantie op resultaten."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Meta Ads-beheer",
+        "description": "Bereik de juiste mensen op Facebook en Instagram met doordachte targeting, creatieve experimenten en campagnes rond je bedrijfsdoelen.",
+        "summary": "Full-funnel-campagneplanning, dynamische creativetests, doelgroepsegmentatie op hoge intentie en algoritmisch opschalen binnen het hele Meta-ecosysteem.",
+        "linkLabel": "Ontdek Meta Ads",
+        "tags": [
+          "Full-funnel-planning",
+          "Dynamische creativetests",
+          "Doelgroepsegmentatie"
+        ],
+        "points": [
+          "Doelgroepsegmentatie over de hele funnel",
+          "Dynamische tests op hooks, body & CTA's",
+          "Fatigue-killswitches & budgetsturing",
+          "Native 9:16 Reels- & UGC-formats"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "Gem. ROAS"
+          },
+          {
+            "label": "Hooks × invalshoeken per sprint"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Google Ads-beheer",
+        "description": "Bereik klanten op het moment van hoge intentie met gerichte zoekcampagnes, slimmere zoekwoordkeuzes en continue optimalisatie van biedingen en landingspagina's.",
+        "summary": "Zoekverkeer met hoge intentie, uitgekiende uitsluitingszoekwoorden, afgestemde Smart Bidding en commerciële doelgroepfeeds gericht op leadacquisitie.",
+        "linkLabel": "Ontdek Google Ads",
+        "tags": [
+          "Zoeken met hoge intentie",
+          "Uitsluitingszoekwoorden",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Uitsluitingszoekwoorden, geen lekken via breed zoeken",
+          "Exact-matchlagen die rommelzoekopdrachten filteren",
+          "Performance Max in Search, Maps & YouTube",
+          "Smart Bidding op doel-CPA & doel-ROAS"
+        ],
+        "stats": [
+          {
+            "label": "Kwaliteitsscore exact match"
+          },
+          {
+            "label": "Besteed aan rommelzoekopdrachten"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "Tracking & optimalisatie",
+        "description": "Begrijp wat werkt dankzij heldere metingen, bruikbare rapportage, gestructureerde tests en praktische vervolgstappen op basis van data.",
+        "summary": "Implementatie van server-side Conversion API, multi-touch-eventverificatie, geen iOS-dataverlies en gestructureerde tests voor datagedreven budgetbeslissingen.",
+        "linkLabel": "Ontdek optimalisatie",
+        "tags": [
+          "Server-side CAPI",
+          "Multi-touch-verificatie",
+          "Gestructureerd testen"
+        ],
+        "points": [
+          "First-party servertokens voorbij adblockers & iOS",
+          "Multi-touch-deduplicatie, nooit dubbel geteld",
+          "Offline events uit Shopify, HubSpot & CRM",
+          "Wekelijkse Loom-audits vanuit je eigen account"
+        ],
+        "stats": [
+          {
+            "label": "Event-matchkwaliteit"
+          },
+          {
+            "value": "38ms",
+            "label": "Latentie server-CAPI"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Aan de slag",
+      "headingLead": "Klaar om",
+      "headingAccent": "op te schalen",
+      "headingTail": "met je advertentiebudget?",
+      "copy": "Wil je meetbare groei, met een account dat van jou is en een team dat elke week rapporteert? Dan zit je hier goed.",
+      "cta": {
+        "label": "Plan een call van 30 min"
+      },
+      "kicker": [
+        "Maandelijks opzegbaar",
+        "Geen opslag op budget",
+        "Het account is van jou"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Wat we doen",
+      "heading": "Goede ads zijn geen geluk.",
+      "headingAccent": "Ze worden bewust gebouwd.",
+      "copy": "Van de eerste klik tot de actie die telt: we combineren strategie, creatieve tests en meting om elke beslissing beter te onderbouwen."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Diensten",
+      "heading": "Drie diensten.",
+      "headingMuted": "Eén groeisysteem.",
+      "copy": "Meta, Google en server-side tracking, uitgevoerd als één plan door hetzelfde team.",
+      "cta": "Plan een gesprek",
+      "clientsCta": {
+        "title": "Twijfel je of het bij je past?",
+        "text": "Vertel ons over je bedrijf. We zeggen eerlijk of betaalde advertenties zinvol zijn."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Eén Advantage+-plan"
+      },
+      "google": {
+        "badge": "+422% demo's",
+        "source": "LedgerPulse Global · Google Search"
+      },
+      "tracking": {
+        "badge": "4.4x totale ROAS",
+        "source": "Nordic Home & Decor · server-side CAPI"
+      },
+      "reporting": {
+        "title": "Rapportage & opschalen",
+        "description": "Elke dienst eindigt op dezelfde plek: een weekrapport dat je in vijf minuten leest, en een duidelijke keuze waar de volgende dollar naartoe gaat.",
+        "tags": [
+          "Wekelijkse transparante rapporten",
+          "Keuzes over budgetverschuiving",
+          "Alleen bewezen succes opschalen"
+        ],
+        "rows": [
+          {
+            "label": "Maandbudget"
+          },
+          {
+            "label": "Totale ROAS"
+          },
+          {
+            "label": "Maandomzet"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 dagen"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Maak van advertentiebudget slimmere groei",
+      "tagline": "Performance-advertising voor ambitieuze bedrijven",
+      "description": "Adocial helpt ambitieuze bedrijven in de VS, het VK, Canada, Australië en internationale markten om gekwalificeerde leads te genereren en omzet op te schalen met strategische advertenties op Meta en Google.",
+      "ogDescription": "Strategische, resultaatgerichte advertenties voor ambitieuze bedrijven in de VS, het VK, Canada en Australië.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "performance-advertisingbureau",
+        "Meta Ads-beheer",
+        "Google Ads-beheer",
+        "bureau voor betaalde advertenties VS",
+        "Facebook-advertenties VK Canada Australië",
+        "conversieoptimalisatie",
+        "server-side CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Het Adocial-verschil",
+      "heading": "Achter elke klik zit een verhaal.",
+      "headingAccent": "Laten we het begrijpen.",
+      "copy": "Adverteren werkt het best als alle onderdelen op elkaar aansluiten: een helder aanbod, de juiste doelgroep, een bruikbare landingservaring en metingen waarvan je leert.",
+      "coreLabel": "Groeisysteem",
+      "nodes": [
+        {
+          "title": "Doelgroep",
+          "text": "Bereik met een doel"
+        },
+        {
+          "title": "Campagnes",
+          "text": "Testen & leren"
+        },
+        {
+          "title": "Meting",
+          "text": "Meet wat telt"
+        },
+        {
+          "title": "Optimalisatie",
+          "text": "Verbeteren met inzicht"
+        }
+      ],
+      "features": [
+        {
+          "title": "Eerst strategie, dan budget",
+          "text": "Begin bij bedrijfsdoelen en klantintentie, niet bij een standaardcampagne."
+        },
+        {
+          "title": "Meet wat telt",
+          "text": "Focus op zinvolle acties en heldere rapportage in plaats van alleen vanity metrics."
+        },
+        {
+          "title": "Blijf leren, blijf verbeteren",
+          "text": "Gebruik gestructureerde tests en vaste evaluaties om beter onderbouwde beslissingen te nemen."
+        }
+      ]
+    }
+  }
+}

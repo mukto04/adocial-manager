@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Ubah Belanja Iklan Jadi Pertumbuhan yang Lebih Cerdas",
+      "titleTemplate": "%s | Adocial — Agensi Iklan Berbasis Performa",
+      "description": "Adocial membantu bisnis ambisius di AS, Inggris, Kanada, Australia, dan pasar internasional mendapatkan prospek berkualitas dan meningkatkan pendapatan melalui iklan Meta & Google yang strategis.",
+      "ogDescription": "Iklan strategis berbasis performa untuk bisnis ambisius di AS, Inggris, Kanada, dan Australia."
+    },
+    "home": {
+      "title": "Adocial — Ubah Belanja Iklan Jadi Pertumbuhan yang Lebih Cerdas",
+      "description": "Adocial membantu bisnis ambisius di AS, Inggris, Kanada, Australia, dan pasar internasional mendapatkan prospek berkualitas dan meningkatkan pendapatan melalui iklan Meta & Google yang strategis."
+    },
+    "services": {
+      "title": "Layanan",
+      "description": "Pengelolaan Meta Ads, pengelolaan Google Ads, serta pelacakan sisi server & CAPI untuk bisnis ambisius."
+    },
+    "approach": {
+      "title": "Pendekatan Kami",
+      "description": "Strategi sebelum anggaran, sprint kreatif 7 hari, pelacakan sisi server, dan laporan mingguan yang transparan: begini cara Adocial menjalankan akuisisi berbayar."
+    },
+    "results": {
+      "title": "Hasil",
+      "description": "Studi kasus dengan angka sebelum dan sesudah dari akun Meta dan Google Ads yang dikelola Adocial."
+    },
+    "pricing": {
+      "title": "Harga",
+      "description": "Pengelolaan iklan flat $300/bulan atau 10–15% dari belanja iklan, tanpa markup, kontrak bergulir 30 hari. Hitung ROI Anda dan baca pertanyaan umum."
+    },
+    "contact": {
+      "title": "Jadwalkan Konsultasi Strategi Gratis",
+      "description": "Ceritakan bisnis dan tujuan Anda. Tinjauan strategi gratis 15 menit untuk Meta Ads, Google Ads, dan pelacakan konversi."
+    },
+    "legal": {
+      "title": "Legal & Privasi",
+      "description": "Privasi, kepemilikan akun, dan ketentuan kerja sama Adocial."
+    },
+    "notFound": {
+      "title": "Halaman Tidak Ditemukan",
+      "description": "Halaman yang Anda cari tidak ada atau telah dipindahkan."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Bahasa"
+    },
+    "ApproachSection": {
+      "cta": "Jadwalkan konsultasi strategi gratis"
+    },
+    "CaseStudies": {
+      "caseLabel": "Kasus {num} · {client}",
+      "readCase": "Baca studi kasus",
+      "caseVisual": "Visual kasus",
+      "caseOfTotal": "Kasus {index} dari {total}",
+      "clientResults": "Hasil klien",
+      "caseStudies": "Studi kasus",
+      "caseCounter": "Kasus {current} / {total}",
+      "fromBefore": "dari {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Pelacakan sisi server",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Uji kreatif",
+      "youtubeAds": "Iklan YouTube",
+      "audienceTargeting": "Penargetan audiens",
+      "instagramAds": "Iklan Instagram",
+      "clearReporting": "Laporan yang jelas"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Mohon isi nama dan email Anda.",
+      "errorInvalidEmail": "Mohon masukkan alamat email yang valid.",
+      "success": "Pesan diterima! Kami akan membalas dalam 24 jam.",
+      "whatsappChat": "Chat WhatsApp",
+      "fullFormLink": "Lebih suka formulir strategi lengkap? →",
+      "name": "Nama*",
+      "email": "Email*",
+      "message": "Pesan",
+      "termsLink": "syarat dan kebijakan privasi",
+      "sending": "Mengirim…",
+      "consent": "Dengan mengirim, Anda menyetujui <link>syarat dan kebijakan privasi</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Layanan"
+    },
+    "EngineDashboard": {
+      "caption": "Struktur kampanye aktif",
+      "campaign": "Kampanye",
+      "spend": "Belanja"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Masih ada pertanyaan?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Platform yang didukung",
+      "howWeWork": "Cara kami bekerja"
+    },
+    "IntroHero": {
+      "introduction": "Pengantar"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · 7 hari terakhir",
+      "pauseVideo": "Jeda video",
+      "playVideo": "Putar video"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Halo Adocial, saya ingin rencana untuk belanja iklan {spend}/bulan dengan target ROAS {roas}x.",
+      "monthlyAdSpend": "Belanja iklan bulanan",
+      "perMonth": "{amount} / bln",
+      "targetRoas": "Target ROAS",
+      "monthlyManagementFee": "Biaya pengelolaan bulanan",
+      "typicalAgency": "Agensi pada umumnya ({rate}% dari belanja)",
+      "adocialFlatFee": "Biaya flat Adocial",
+      "feeSummary": "Biaya agensi 15% untuk anggaran ini adalah <strong>{agencyFee}/bln</strong>. Adocial hanya flat <strong>{flatFee}/bln</strong>, jadi Anda menghemat sekitar <brand>{saving}</brand> per bulan untuk diinvestasikan ulang ke iklan yang menang.",
+      "projectedMonthlyReturns": "Proyeksi hasil bulanan",
+      "estimatedGrossSales": "Estimasi penjualan kotor",
+      "marginLift": "Kenaikan margin setelah belanja iklan",
+      "returnPerDollar": "Hasil per $1 yang dibelanjakan",
+      "feeSavedVsAgency": "Hemat biaya vs agensi 15%",
+      "feeSavedPerYear": "Hemat biaya per tahun"
+    },
+    "ServicesStack": {
+      "readMore": "Selengkapnya"
+    },
+    "VideoButton": {
+      "closeVideo": "Tutup video"
+    },
+    "WhySection": {
+      "typicalAgencies": "Agensi pada umumnya",
+      "typicalAgenciesSr": "Agensi pada umumnya:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Navigasi situs",
+      "primaryNavigation": "Navigasi utama",
+      "home": "Beranda Adocial",
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu",
+      "letsTalk": "Mari bicara"
+    },
+    "ThemeToggle": {
+      "light": "Terang",
+      "dark": "Gelap",
+      "system": "Sistem",
+      "ariaLabel": "Tema: {name}. Beralih ke {next}",
+      "title": "Tema: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Kembali ke atas"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "Email",
+      "newsletterLabel": "Audit akun iklan gratis. Tinggalkan email Anda.",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "membuka formulir…",
+      "mark": "Mulai $300/bln · Tanpa ikatan",
+      "aside": "Melayani AS · UK · AU",
+      "auditCta": "audit.",
+      "talkCta": "bicara.",
+      "chat": "whatsapp",
+      "privacy": "privasi",
+      "terms": "ketentuan",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Jadwalkan panggilan"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Kembali ke atas",
+      "home": "{name}, beranda",
+      "copyAddress": "Salin {email}",
+      "copyEmail": "Salin email",
+      "emailCopied": "email disalin",
+      "onTheList": "Anda sudah terdaftar",
+      "subscribe": "Berlangganan",
+      "localTime": "Waktu lokal · {zone}",
+      "repin": "Pasang lagi: sobek tepi baru",
+      "pullPin": "Cabut pin"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Globe dengan {count} rute dari {hub}",
+      "noteFrom": "{note} dari {hub}",
+      "route": "{hub} ke {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Mohon isi nama dan email kerja Anda.",
+      "errorInvalidEmail": "Mohon masukkan alamat email yang valid.",
+      "successToast": "Permintaan strategi diterima! Kami akan membalas dalam 24 jam.",
+      "successBody": "Terima kasih, <strong>{name}</strong>. Seorang media buyer senior dari Adocial akan meninjau ekonomi bisnis Anda dan menghubungi Anda di <strong>{email}</strong> dalam 24 jam.",
+      "chatWhatsApp": "Chat di WhatsApp",
+      "sendAnother": "Kirim permintaan lain",
+      "nameLabel": "Nama Anda",
+      "namePlaceholder": "Jane Smith",
+      "emailLabel": "Email kerja",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "Situs web",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "Anggaran iklan bulanan",
+      "goalsLabel": "Tujuan Anda",
+      "goalsPlaceholder": "Ceritakan sedikit tentang tujuan Anda…",
+      "required": "Wajib",
+      "sending": "Mengirim…"
+    },
+    "LegalPage": {
+      "eyebrow": "Informasi",
+      "heading": "Legal & Privasi",
+      "copy": "Cara {legalName} menangani data Anda, akun iklan Anda, dan perjanjian kerja kita.",
+      "sections": {
+        "privacy": {
+          "title": "1. Privasi",
+          "body": "Adocial hanya mengumpulkan detail kontak bisnis yang Anda kirim melalui formulir permintaan strategi dan kontak kami. Kami tidak pernah menjual, menyewakan, atau membagikan data kontak klien maupun data performa iklan kepada pihak ketiga."
+        },
+        "ownership": {
+          "title": "2. Kepemilikan Akun & Keamanan Data",
+          "body": "Anda selalu memegang akses root penuh atas akun iklan, piksel, dan aset kreatif Anda. Akses diberikan melalui izin partner resmi platform — tanpa berbagi kata sandi."
+        },
+        "terms": {
+          "title": "3. Ketentuan Kerja Sama",
+          "body": "Tanpa ikatan 12 bulan. Kami bekerja dengan perjanjian bergulir 30 hari, hasil kerja yang transparan, dan berusaha mendapatkan kepercayaan Anda setiap bulan."
+        },
+        "contact": {
+          "title": "4. Kontak",
+          "body": "Untuk pertanyaan privasi, permintaan penghapusan data, atau ketentuan kemitraan, kirim email ke {email}."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Tidak termasuk:"
+    },
+    "HeroSection": {
+      "principlesLabel": "Prinsip kerja kami"
+    },
+    "NotFoundView": {
+      "eyebrow": "Kesalahan",
+      "heading": "Halaman Tidak Ditemukan",
+      "copy": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+      "backHome": "Kembali ke Beranda"
+    },
+    "ServicesSection": {
+      "bookCall": "Jadwalkan konsultasi strategi gratis"
+    },
+    "StatementReveal": {
+      "label": "Yang kami lakukan",
+      "accentWords": "audiens tepat, prospek berkualitas, keputusan jelas"
+    },
+    "StepsSection": {
+      "eyebrow": "Alur eksekusi langsung",
+      "heading": "Dari audit hingga skala.",
+      "deliverable": "Hasil kerja"
+    },
+    "StrategySection": {
+      "visualLabel": "Sistem pertumbuhan Adocial: audiens, kampanye, pengukuran, dan optimasi",
+      "growthSystem": "Sistem<br></br>pertumbuhan"
+    },
+    "ServiceRows": {
+      "label": "Layanan"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Pelacakan & Optimasi"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Pilar sebelumnya",
+      "next": "Pilar berikutnya",
+      "listLabel": "Cara kami bekerja dengan Anda",
+      "show": "Tampilkan {title}",
+      "learnMore": "Pelajari lebih lanjut"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Langkah proses",
+      "previous": "Langkah sebelumnya",
+      "next": "Langkah berikutnya",
+      "deliverable": "Hasil kerja",
+      "outcome": "Hasil"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Search & Performance Max",
+        "tag": "Niat Tinggi"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ & Skala",
+        "tag": "Volume & Skala"
+      },
+      {
+        "name": "Iklan Instagram",
+        "spec": "Reels & Kreatif Visual",
+        "tag": "Laju Merek"
+      },
+      {
+        "name": "Iklan YouTube",
+        "spec": "Kampanye Video Action",
+        "tag": "LTV Tinggi"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "E-commerce DTC",
+        "lift": "+1.180% pendapatan",
+        "title": "Menembus batas $50k/bln dengan Advantage+ & CAPI",
+        "client": "Nordic Home & Decor",
+        "challenge": "Terjebak di ROAS 1.9x dengan 40% sinyal hilang setelah pembaruan iOS dan kelelahan iklan.",
+        "solution": "Membangun ulang CAPI sisi server di Cloudflare, menjalankan sprint hook UGC 7 hari, dan menskalakan anggaran Advantage+.",
+        "metrics": [
+          {
+            "label": "Belanja bulanan"
+          },
+          {
+            "label": "ROAS gabungan",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Penjualan bulanan"
+          }
+        ],
+        "quote": "Adocial membawa ROAS kami dari 1.9x ke 4.4x sambil melipatgandakan belanja bulanan 5x, semuanya di dalam Meta Business Portfolio milik kami sendiri.",
+        "author": "Marcus Vance",
+        "role": "Founder & CEO, Nordic Home"
+      },
+      {
+        "sector": "Fesyen DTC",
+        "lift": "+417% belanja menguntungkan",
+        "title": "Melipatgandakan laba bersih gabungan 3x dengan uji UGC Reels 9:16",
+        "client": "Aura Apparel Co.",
+        "challenge": "CPC tinggi dan konversi rendah pada iklan statis katalog yang generik.",
+        "solution": "Memindahkan seluruh belanja kreatif ke sprint hook UGC kreator 9:16 dengan deduplikasi event CAPI.",
+        "metrics": [
+          {
+            "label": "Belanja bulanan"
+          },
+          {
+            "label": "ROAS gabungan",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "AOV pesanan pertama"
+          }
+        ],
+        "quote": "ROAS kami naik dari 1.8x yang tidak stabil menjadi 4.1x yang solid, dengan kejelasan finansial penuh.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "SaaS B2B",
+        "lift": "−64% biaya akuisisi",
+        "title": "Memangkas CPA berkualitas 64% dengan penajaman pencarian berniat tinggi",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Membayar $140+ per demo terjadwal dengan tingkat ketidakhadiran 60% dari kueri broad match.",
+        "solution": "Menghentikan kebocoran broad match, menyusun daftar kata kunci negatif, menyelaraskan Smart Bidding dengan demo terjadwal, dan menyinkronkan HubSpot.",
+        "metrics": [
+          {
+            "label": "Biaya per demo"
+          },
+          {
+            "label": "Lead hadir"
+          },
+          {
+            "label": "Nilai pipeline",
+            "before": "$80k/bln",
+            "after": "$260k/bln"
+          }
+        ],
+        "quote": "Memangkas CPA berkualitas dari $142 menjadi $49 mengubah unit economics kami. Kalender sales sudah penuh selama 5 bulan.",
+        "author": "Sarah Jenkins",
+        "role": "VP Marketing, TalentFlow"
+      },
+      {
+        "sector": "Fintech B2B",
+        "lift": "+518% ARR pipeline",
+        "title": "Panggilan sales terjadwal naik dari 18 ke 94 per bulan di Google Search",
+        "client": "LedgerPulse Global",
+        "challenge": "Anggaran terbuang untuk kueri informasional tanpa pipeline demo.",
+        "solution": "Tingkatan exact match yang ketat, pengecualian niat negatif, dan event pendapatan offline dari CRM.",
+        "metrics": [
+          {
+            "label": "Demo terjadwal",
+            "before": "18/bln",
+            "after": "94/bln"
+          },
+          {
+            "label": "CPA berkualitas"
+          },
+          {
+            "label": "ARR pipeline",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Arsitektur Google Ads dari Adocial menekan lead sampah kami hingga nol dan mengisi pipeline dengan pembeli berniat tinggi.",
+        "author": "Liam O'Connor",
+        "role": "Head of Growth, LedgerPulse"
+      },
+      {
+        "sector": "Kesehatan & performa",
+        "lift": "ROAS 4.8x berkelanjutan",
+        "title": "Skala LTV tinggi dengan hook video & kreatif dinamis",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Kreatif cepat jenuh dalam 5 hari dan CAC naik 80%.",
+        "solution": "Uji kreatif modular mingguan (3 hook × 2 isi × 2 CTA) dengan pemutus otomatis untuk iklan yang jenuh.",
+        "metrics": [
+          {
+            "label": "Umur kreatif",
+            "before": "5 hari",
+            "after": "28 hari",
+            "change": "5.6x"
+          },
+          {
+            "label": "ROAS pembelian",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Laba pesanan pertama",
+            "before": "Impas",
+            "after": "+32% bersih",
+            "change": "Hari ke-1"
+          }
+        ],
+        "quote": "Audit Loom mingguannya luar biasa. Rasanya seperti punya VP Performance Marketing khusus untuk akun kami.",
+        "author": "David Chen",
+        "role": "Co-Founder, VitaPeak"
+      },
+      {
+        "sector": "CPG konsumen & wellness",
+        "lift": "−48% CAC pelanggan",
+        "title": "Menurunkan CAC pelanggan baru 48% dengan sprint sudut pesan",
+        "client": "PureBotanics Lab",
+        "challenge": "Perubahan privasi iOS membuat akuisisi pelanggan tidak lagi menguntungkan.",
+        "solution": "CAPI sisi server, uji video berbasis sudut pesan, dan atribusi multi-touch.",
+        "metrics": [
+          {
+            "label": "CAC gabungan"
+          },
+          {
+            "label": "Retensi"
+          },
+          {
+            "label": "Pendapatan kotor",
+            "before": "$32k/bln",
+            "after": "$148k/bln"
+          }
+        ],
+        "quote": "Mereka memberikan persis apa yang dijanjikan: akses penuh ke akun iklan kami, tanpa basa-basi, dan pertumbuhan pendapatan yang nyata.",
+        "author": "Sophia Sterling",
+        "role": "Managing Director, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "KLIEN KAMI",
+      "headingLines": [
+        "Merek yang",
+        "memercayai Adocial",
+        "untuk tumbuh lebih cepat"
+      ],
+      "heading": "Merek yang memercayai kami",
+      "headingMuted": "untuk tumbuh lebih cepat.",
+      "segments": [
+        {
+          "title": "Merek E-commerce",
+          "copy": "Kampanye Meta dan Google yang menguntungkan untuk toko online, disusun berdasarkan margin nyata."
+        },
+        {
+          "title": "Bisnis Lokal",
+          "copy": "Aliran prospek berkualitas yang stabil untuk bisnis jasa di pasar lokal yang padat."
+        },
+        {
+          "title": "Startup yang Tumbuh Cepat",
+          "copy": "Strategi, peluncuran, dan optimasi mingguan untuk startup yang butuh pertumbuhan berbayar yang terus berlipat, bukan mandek."
+        },
+        {
+          "title": "Kreator & Personal Brand",
+          "copy": "Iklan yang memperluas jangkauan, membangun audiens, dan mengubah perhatian menjadi penjualan."
+        },
+        {
+          "title": "Perusahaan SaaS",
+          "copy": "Trafik berniat tinggi dan pendaftaran trial dari akuisisi yang dibangun di atas data funnel Anda."
+        },
+        {
+          "title": "Toko Online Global",
+          "copy": "Kampanye yang berkembang lintas negara dengan kreatif lokal dan laporan yang jelas."
+        },
+        {
+          "title": "Produk Digital & Kursus",
+          "copy": "Funnel peluncuran dan evergreen yang menjual kursus, membership, dan penawaran digital."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Mengapa Adocial",
+      "heading": "Tanpa kotak hitam.",
+      "copy": "Anda selalu tahu apa yang kami uji, mengapa itu penting, dan ke mana setiap dolar pergi.",
+      "otherLabel": "(Agensi pada umumnya)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Metrik semu",
+        "Spreadsheet misterius",
+        "Kampanye seragam untuk semua",
+        "Kontrak terikat 12 bulan",
+        "Akun iklan dipegang agensi"
+      ],
+      "ours": [
+        "Aksi bermakna & laporan jelas",
+        "Video walkthrough Loom mingguan",
+        "Strategi sebelum anggaran",
+        "Perjanjian bergulir 30 hari",
+        "Akun 100% milik klien"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "AS (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Rata-rata respons di bawah 2 jam"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Kontak",
+      "badge": "Tinjauan strategi gratis 15 menit",
+      "heading": "Mari bicarakan",
+      "headingMuted": "strategi iklan Anda.",
+      "panelHeading": "Punya target pertumbuhan? Kami susun rencana untuk mencapainya.",
+      "panelCopy": "Ceritakan tentang bisnis Anda dan ke mana Anda ingin membawanya.",
+      "reach": [
+        {
+          "title": "Chat dengan kami",
+          "note": "Rata-rata respons di bawah 2 jam."
+        },
+        {
+          "title": "Email kami",
+          "note": "Untuk brief, audit, dan pertanyaan."
+        },
+        {
+          "title": "Wilayah kami",
+          "note": "Melayani klien di tiga wilayah."
+        }
+      ],
+      "helpLabel": "Apa yang bisa kami bantu?",
+      "copy": "Tanpa tekanan penjualan. Kami mengevaluasi margin unit dan menilai apakah iklan berbayar bisa menskalakan penawaran Anda.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "AS & Kanada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Inggris (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Australia (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Eropa / Internasional lainnya"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook & Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Search & PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Omnichannel Meta & Google"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Optimasi Pelacakan & CAPI"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / bulan"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / bulan"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / bulan"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / bulan (Enterprise)"
+        }
+      ],
+      "messagePlaceholder": "mis. Menskalakan CPA Meta, memasang CAPI sisi server, atau menjaring trafik pencarian Google berniat tinggi...",
+      "submit": "Kirim permintaan strategi",
+      "trust": [
+        "Tanpa berbagi kata sandi",
+        "Akun 100% milik klien"
+      ],
+      "successTitle": "Permintaan strategi diterima"
+    },
+    "CTA": {
+      "eyebrow": "Mulai babak baru Anda",
+      "heading": "Siap membuat belanja iklan Anda",
+      "headingAccent": "bekerja lebih cerdas?",
+      "copy": "Ceritakan tentang bisnis Anda dan apa yang sedang Anda tuju. Mari kita lihat apakah pendekatan iklan yang lebih matang bisa membantu.",
+      "primary": "Mulai percakapan",
+      "secondary": "Email Adocial",
+      "guarantees": [
+        "Audit 15 Menit Tanpa Kewajiban",
+        "Tanpa Kontrak Jangka Panjang (30 Hari)",
+        "Akses Akun 100% Milik Klien"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial Intelligence Engine",
+      "badge": "CAPI Aktif",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "Sinyal CAPI"
+      ],
+      "kpis": [
+        {
+          "label": "Belanja 30 hari",
+          "note": "Diskalakan dengan margin"
+        },
+        {
+          "label": "Pendapatan",
+          "note": "Terverifikasi first-party"
+        },
+        {
+          "label": "ROAS gabungan",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "Di seluruh funnel"
+        },
+        {
+          "label": "Kualitas pencocokan",
+          "delta": "Sangat baik",
+          "note": "Tanpa kehilangan data iOS"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 hook video teratas",
+          "roas": "4.90x"
+        },
+        {
+          "name": "Sprint Sudut UGC #12",
+          "detail": "Problem-solution vs unboxing",
+          "roas": "4.15x"
+        },
+        {
+          "name": "Katalog MOFU / BOFU",
+          "detail": "Dilihat 30 hr · pembeli dikecualikan",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Anda memiliki 100% data akun iklan Anda. Tanpa markup pada belanja iklan."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Tanya jawab",
+      "heading": "Beberapa hal yang mungkin",
+      "headingAccent": "Anda pertanyakan.",
+      "copy": "Setiap bisnis berbeda. Berikut sedikit gambaran tentang bagaimana kerja sama kita bisa dimulai."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Platform iklan apa saja yang Anda kelola?",
+        "answer": "Adocial berfokus pada Meta Ads (Facebook dan Instagram) dan Google Ads, dengan pelacakan dan optimasi kampanye sebagai bagian dari pendekatan performa yang matang."
+      },
+      {
+        "question": "Bisnis seperti apa yang Anda tangani?",
+        "answer": "Kami tertarik bekerja dengan UKM yang ambisius, merek e-commerce, dan bisnis jasa. Percakapan pertama membantu kami memahami apakah kita cocok."
+      },
+      {
+        "question": "Berapa anggaran iklan yang sebaiknya saya keluarkan?",
+        "answer": "Tergantung pasar, tujuan, penawaran, dan ekonomi bisnis Anda. Kami akan membahas anggaran awal yang realistis sesuai situasi Anda, bukan angka yang berlaku untuk semua."
+      },
+      {
+        "question": "Kapan saya akan melihat hasil?",
+        "answer": "Waktunya bervariasi menurut platform, penawaran, audiens, anggaran, dan kualitas pelacakan. Kami fokus membangun baseline yang berguna, belajar dari sinyal awal, dan melaporkan progres secara jujur."
+      },
+      {
+        "question": "Bagaimana cara memberi Anda akses ke akun iklan kami?",
+        "answer": "Anda tidak perlu membagikan kata sandi. Anda cukup mengundang ID partner agensi kami ke Meta Business Portfolio atau Google Ads Manager Anda dengan izin media buyer, dan tetap memegang kepemilikan penuh atas akun dan anggaran."
+      },
+      {
+        "question": "Bagaimana retainer flat $300/bulan bekerja?",
+        "answer": "Anda merekrut Adocial sebagai manajer iklan jarak jauh. Kami membangun, memantau, menguji, dan mengoptimalkan kampanye Anda. Meta atau Google menagih belanja iklan langsung ke kartu Anda tanpa markup agensi, dengan kontrak bergulir 30 hari."
+      },
+      {
+        "question": "Apa bedanya CAPI sisi server dengan piksel standar?",
+        "answer": "Piksel browser kehilangan 30–45% data konversi akibat iOS 14.5+, ad blocker, dan pembatasan cookie. CAPI sisi server mengirim event first-party dari server Anda ke Meta dan Google, memulihkan atribusi dan menurunkan CAC gabungan."
+      },
+      {
+        "question": "Seberapa cepat kampanye diluncurkan?",
+        "answer": "Setelah panggilan discovery dan audit akun, pelacakan diverifikasi dan struktur kampanye baru tayang dalam 3 hingga 5 hari kerja."
+      },
+      {
+        "question": "Bagaimana cara memulainya?",
+        "answer": "Kirim pesan atau jadwalkan panggilan perkenalan. Kami akan mempelajari bisnis Anda, membahas tujuan Anda, dan menyusun langkah selanjutnya yang masuk akal."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Mari bicara",
+      "bio": "Iklan performa yang matang, dirancang untuk menskalakan merek ambisius dengan kejelasan, pengujian yang ketat, dan pendapatan yang dapat diprediksi.",
+      "navigation": [
+        {
+          "label": "Layanan"
+        },
+        {
+          "label": "Pendekatan"
+        },
+        {
+          "label": "Hasil"
+        },
+        {
+          "label": "Harga"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook & IG)"
+        },
+        {
+          "label": "Google Search & PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Pelacakan Konversi & CAPI"
+        }
+      ],
+      "tagline": "Agensi Iklan Berbasis Performa",
+      "ctaHeading": "Mari ubah belanja iklan Anda menjadi pertumbuhan yang terukur.",
+      "ctaLabel": "Jadwalkan konsultasi strategi",
+      "statement": "Cara paling jelas untuk tumbuh dengan iklan Meta & Google.",
+      "columns": [
+        {
+          "title": "Layanan",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook & IG)"
+            },
+            {
+              "label": "Google Search & PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Pelacakan Konversi & CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Perusahaan",
+          "links": [
+            {
+              "label": "Pendekatan kami"
+            },
+            {
+              "label": "Hasil"
+            },
+            {
+              "label": "Harga & ROI"
+            },
+            {
+              "label": "FAQ"
+            },
+            {
+              "label": "Pemikiran kami"
+            },
+            {
+              "label": "Kontak"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Layanan"
+      },
+      {
+        "label": "Pendekatan"
+      },
+      {
+        "label": "Hasil"
+      },
+      {
+        "label": "Harga"
+      }
+    ],
+    "HERO": {
+      "badge": "Iklan Berbasis Performa",
+      "headingLead": "Ubah belanja iklan menjadi",
+      "rotatingWords": [
+        {
+          "prefix": "pertumbuhan",
+          "accent": "lebih cerdas."
+        },
+        {
+          "prefix": "pendapatan",
+          "accent": "nyata."
+        },
+        {
+          "prefix": "skala &",
+          "accent": "profit."
+        },
+        {
+          "prefix": "ROI",
+          "accent": "terukur."
+        }
+      ],
+      "copy": "Kami membantu bisnis ambisius menjangkau audiens yang tepat, mendatangkan prospek berkualitas, dan mengambil keputusan lebih jelas melalui iklan strategis yang berfokus pada performa.",
+      "primaryCta": {
+        "label": "Jadwalkan konsultasi strategi gratis"
+      },
+      "secondaryCta": {
+        "label": "Jelajahi layanan kami"
+      },
+      "video": {
+        "label": "Tonton video"
+      },
+      "note": "Strategi jelas. Pengujian matang. Laporan transparan.",
+      "principles": [
+        "Berbasis sinyal",
+        "Berbasis pengujian",
+        "Kejelasan manusiawi"
+      ],
+      "trust": [
+        "Meta Certified Media Buying",
+        "Google Premier Partner",
+        "$3.4M+ Belanja Teraudit"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Dipercaya merek yang sedang tumbuh di seluruh dunia"
+      },
+      "intro": {
+        "greeting": "Meta & Google Ads",
+        "lede": "Iklan performa yang mendatangkan prospek berkualitas, bukan sekadar klik."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Iklan Instagram",
+          "Iklan YouTube",
+          "Iklan TikTok",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Prospek berkualitas",
+          "CAPI sisi server",
+          "Sinkronisasi Shopify & CRM",
+          "Uji kreatif",
+          "Atribusi",
+          "ROAS",
+          "Skala"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Integrasi",
+        "heading": "Setiap platform",
+        "headingMuted": "tempat iklan Anda tayang dan dilaporkan",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Dibangun di atas ketentuan",
+        "headingMuted": "yang bisa Anda tagih dari kami.",
+        "promiseLabel": "Janji Adocial",
+        "headline": {
+          "label": "Akun iklan, piksel, dan kreatif milik klien. Semuanya tetap milik Anda, selamanya."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Pelacakan sisi server",
+            "tag": "Aktif"
+          },
+          {
+            "value": "Mingguan",
+            "label": "Walkthrough Loom",
+            "tag": "Bahasa sederhana"
+          },
+          {
+            "value": "Nol",
+            "label": "Kata sandi dibagikan",
+            "tag": "Aman"
+          },
+          {
+            "value": "Kartu Anda",
+            "label": "Anggaran tetap di tangan Anda",
+            "tag": "Langsung"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 hari",
+            "label": "Sprint kreatif"
+          },
+          {
+            "value": "30 hari",
+            "label": "Perjanjian bergulir"
+          },
+          {
+            "value": "<2 jam",
+            "label": "Rata-rata waktu respons"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Akun iklan, piksel, dan kreatif milik klien"
+          },
+          {
+            "value": "7 hari",
+            "label": "Sprint kreatif dengan sudut pesan dan hook baru"
+          },
+          {
+            "value": "30 hari",
+            "label": "Perjanjian bergulir. Tanpa ikatan jangka panjang"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Kanal",
+        "heading": "Kanal yang kami",
+        "headingMuted": "jalankan setiap hari."
+      },
+      "why": {
+        "eyebrow": "Mengapa Adocial",
+        "heading": "Mengapa merek memilih",
+        "headingMuted": "dan bertahan bersama kami?",
+        "sub": "Semua yang Anda butuhkan. Di satu tempat."
+      },
+      "offer": {
+        "eyebrow": "Yang kami tawarkan",
+        "heading": "Tiga layanan.",
+        "headingMuted": "Satu sistem pertumbuhan."
+      },
+      "process": {
+        "eyebrow": "Cara kerjanya",
+        "heading": "Dari audit",
+        "headingMuted": "hingga skala.",
+        "tags": [
+          "Audit",
+          "Strategi",
+          "Peluncuran",
+          "Skala"
+        ],
+        "stat": {
+          "label": "Akurasi sinyal",
+          "text": "Diverifikasi dengan CAPI sisi server."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Empat tahap",
+            "title": "Satu tim, dari audit hingga skala"
+          },
+          "toolkit": {
+            "eyebrow": "02 · Hari 4-5",
+            "title": "Strategi & Arsitektur"
+          },
+          "audit": {
+            "eyebrow": "01 · Hari 1-3",
+            "title": "Audit & Temukan",
+            "note": "Kebocoran ditandai di minggu pertama"
+          },
+          "signal": {
+            "eyebrow": "03 · Sprint mingguan",
+            "title": "Peluncuran & Verifikasi Sinyal"
+          },
+          "report": {
+            "eyebrow": "04 · Berkelanjutan",
+            "title": "Skala, Optimasi & Laporan",
+            "badge": "Loom Mingguan"
+          },
+          "video": {
+            "eyebrow": "Sedang berjalan",
+            "title": "Kampanye yang sedang tayang"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Kerja sama",
+        "heading": "Kerja sama yang",
+        "headingMuted": "sederhana dan transparan.",
+        "priceLead": "Pengelolaan flat mulai",
+        "priceStrong": "$300/bln",
+        "priceUnit": "/ kontrak bergulir 30 hari · tanpa markup belanja",
+        "included": "Yang termasuk:",
+        "note": "Anggaran tergantung pasar, penawaran, dan ekonomi bisnis Anda. Kami akan merekomendasikan titik awal yang realistis saat panggilan.",
+        "cta": "Jadwalkan panggilan"
+      },
+      "insights": {
+        "cta": "Hubungi kami"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "Semua yang perlu",
+        "headingMuted": "Anda ketahui.",
+        "asideTitle": "Mencari sesuatu yang spesifik?",
+        "asideCopy": "Setiap kampanye yang baik dimulai dengan strategi yang jelas. Mari bahas strategi Anda.",
+        "asideCta": "Jadwalkan panggilan",
+        "emailLead": "Lebih suka email? Hubungi kami di",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Kontak",
+        "heading": "Apa yang bisa",
+        "headingMuted": "kami bantu?",
+        "interestLabel": "Saya tertarik dengan",
+        "submit": "Kirim pesan",
+        "consent": "Dengan mengirim, Anda menyetujui"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Lihat semua studi kasus"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Yang kami lakukan",
+      "heading": "Tiga layanan.",
+      "headingMuted": "Satu sistem pertumbuhan.",
+      "cta": {
+        "label": "Jelajahi semua layanan"
+      },
+      "short": {
+        "meta": "Kampanye Facebook & Instagram yang disusun sesuai tujuan Anda.",
+        "google": "Jaring pencarian berniat tinggi dengan bidding yang lebih cerdas.",
+        "tracking": "CAPI sisi server dan laporan yang bisa Anda percaya."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Ukur dengan makna",
+        "title": "Buat angka bercerita lebih jelas.",
+        "text": "Laporan yang baik membantu Anda memahami apa yang terjadi, apa artinya, dan apa yang perlu diuji selanjutnya.",
+        "chips": [
+          "Apa yang terjadi",
+          "Apa artinya",
+          "Apa yang diuji berikutnya"
+        ]
+      },
+      {
+        "label": "Uji dengan tujuan",
+        "title": "Kreatif adalah percakapan, bukan tebakan.",
+        "text": "Uji hipotesis yang jelas, pelajari respons orang, dan gunakan wawasan itu untuk memperkuat iterasi berikutnya.",
+        "chips": [
+          "Pesannya",
+          "Audiensnya",
+          "Pelajarannya"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Cara kami berpikir",
+      "heading": "Melampaui klik.",
+      "headingAccent": "Lebih dekat ke yang penting.",
+      "copy": "Kami menghubungkan detail kampanye dengan gambaran besarnya: niat pelanggan, kreatif yang berguna, dan keputusan yang menggerakkan bisnis."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Ubah belanja iklan menjadi pertumbuhan yang lebih cerdas.",
+        "cta": "Jadwalkan konsultasi strategi"
+      },
+      "/services": {
+        "title": "Meta, Google, dan pelacakan sisi server, dikelola dari awal hingga akhir.",
+        "cta": "Jelajahi layanan"
+      },
+      "/approach": {
+        "title": "Audit, bangun, luncurkan, skalakan. Proses yang dirancang untuk ROAS.",
+        "cta": "Lihat pendekatan kami"
+      },
+      "/results": {
+        "title": "Enam akun. Angka sebelum dan sesudah yang nyata.",
+        "cta": "Lihat hasilnya"
+      },
+      "/pricing": {
+        "title": "Flat $300/bln, atau 10-15% dari belanja. Tanpa markup.",
+        "cta": "Lihat harga & ROI"
+      },
+      "/contact": {
+        "title": "Ceritakan tujuan Anda. Kami membalas dalam 2 jam.",
+        "cta": "Mulai percakapan"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Beranda"
+      },
+      {
+        "label": "Layanan"
+      },
+      {
+        "label": "Pendekatan"
+      },
+      {
+        "label": "Hasil"
+      },
+      {
+        "label": "Harga"
+      },
+      {
+        "label": "Kontak"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Iklan biasa dilewati begitu saja.",
+        "Iklan Anda tidak."
+      ],
+      "copy": "Audit gratis untuk iklan Meta dan Google Anda. Tanpa jualan.",
+      "primary": {
+        "label": "Jadwalkan panggilan gratis"
+      },
+      "secondary": {
+        "label": "Lihat hasil kami dulu"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Jaringan Iklan Resmi",
+      "copy": "Satu strategi berbasis data yang utuh di seluruh kanal berkonversi tinggi"
+    },
+    "PLATFORM_TRUST": [
+      "CAPI sisi server & sinyal first-party",
+      "Buyer Meta Certified & Google Premier",
+      "Atribusi multi-touch, tanpa hitungan ganda"
+    ],
+    "PRICING": {
+      "eyebrow": "Harga transparan",
+      "heading": "Investasi yang bisa diprediksi.",
+      "headingMuted": "Tanpa markup belanja.",
+      "copy": "Undang media buyer kami ke akun Meta atau Google Ads Anda. Kami membangun, menguji, dan mengoptimalkan dari dalam akun, dan belanja iklan tetap di kartu Anda.",
+      "plans": [
+        {
+          "kicker": "Flat bulanan",
+          "name": "Manajer Iklan Khusus",
+          "unit": "/ bulan",
+          "blurb": "Manajer iklan jarak jauh Anda, bekerja langsung di dalam akun Meta atau Google Ads Anda.",
+          "features": [
+            "Ditambahkan sebagai manajer di Meta (FB & IG) atau Google Ads Anda",
+            "Semua jenis kampanye: lead, penjualan, chat WhatsApp, panggilan, trafik",
+            "100% belanja iklan ditagihkan ke kartu Anda, tanpa markup",
+            "Penargetan, copy, setup kreatif & pelacakan CAPI",
+            "Pemantauan harian, penyesuaian anggaran & jeda iklan lemah",
+            "Laporan mingguan dan audit video via WhatsApp atau Loom",
+            "Bergulir 30 hari. Batalkan atau jeda kapan saja"
+          ],
+          "cta": "Rekrut manajer khusus"
+        },
+        {
+          "kicker": "Bagi hasil performa",
+          "name": "Partner Performa",
+          "unit": "/ dari belanja iklan",
+          "blurb": "Pengelolaan paruh waktu yang fleksibel, menyesuaikan volume belanja Anda.",
+          "features": [
+            "Bayar 10–15% berdasarkan belanja iklan bulanan aktual",
+            "Pengelolaan penuh di dalam akun Meta atau Google Anda",
+            "Belanja iklan ditagihkan langsung ke metode pembayaran Anda",
+            "Full-funnel: prospecting, retargeting & lookalike",
+            "Pengujian kreatif, hook & sudut pesan berkelanjutan",
+            "Pengaturan anggaran harian ke ad set yang menang",
+            "Akses langsung prioritas via WhatsApp"
+          ],
+          "cta": "Mulai kemitraan performa",
+          "badge": "Direkomendasikan"
+        }
+      ],
+      "guarantees": [
+        "100% kepemilikan akun iklan",
+        "Anggaran tetap di kartu Anda",
+        "Perjanjian bergulir 30 hari",
+        "Laporan mingguan transparan"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Sistem Operasi Adocial",
+      "heading": "Kerja yang matang.",
+      "headingAccent": "Dirancang langkah demi langkah.",
+      "copy": "Anda selalu tahu apa yang kami uji, mengapa itu penting, dan ke mana setiap dolar pergi. Tanpa metrik semu, tanpa spreadsheet misterius, dan tanpa kotak hitam.",
+      "cta": {
+        "label": "Diskusikan tujuan Anda"
+      },
+      "capacity": "Menerima 2 partner baru bulan ini"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "100% Kepemilikan Akun",
+        "unit": "persen milik Anda",
+        "note": "Akses root penuh",
+        "value": "Selalu",
+        "text": "Anda selalu memegang akses root penuh atas akun iklan, piksel, dan aset kreatif Anda."
+      },
+      {
+        "title": "Brief Video Loom Mingguan",
+        "unit": "video setiap minggu",
+        "note": "Walkthrough Loom",
+        "value": "Mingguan",
+        "text": "Setiap minggu, media buyer Anda merekam video walkthrough yang jujur tentang metrik dan pengujian berikutnya."
+      },
+      {
+        "title": "Sprint Kreatif 7 Hari",
+        "unit": "hari per sprint",
+        "note": "Kreatif baru setiap",
+        "value": "7 hari",
+        "text": "Iterasi kreatif berkelanjutan dengan sudut pesan, hook, dan format baru setiap 7 hari."
+      },
+      {
+        "title": "Senior Buyer Khusus",
+        "unit": "senior buyer untuk akun Anda",
+        "note": "Tanpa dioper ke junior",
+        "value": "1-ke-1",
+        "text": "Satu media buyer senior memegang akun Anda dari awal hingga akhir. Tanpa dioper ke junior dan tanpa perantara account manager."
+      },
+      {
+        "title": "Tanpa Ikatan Jangka Panjang",
+        "unit": "bulan terikat",
+        "note": "Perjanjian bergulir",
+        "value": "30 hari",
+        "text": "Tanpa ikatan 12 bulan. Kami bekerja dengan perjanjian bergulir 30 hari dan berusaha mendapatkan kepercayaan Anda setiap bulan."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "Hari 1-3",
+        "title": "Audit & Temukan",
+        "summary": "Temukan di mana anggaran bocor dan di mana peluang skala tersembunyi.",
+        "deliverable": "Audit 24 poin & peta jalan pertumbuhan",
+        "outcome": "Identifikasi 20–35% belanja iklan yang terbuang",
+        "points": [
+          "Audit belanja terbuang & kesehatan piksel",
+          "Model CAC gabungan & ROAS impas",
+          "Bedah kreatif kompetitor",
+          "Akses via undangan, tanpa kata sandi"
+        ],
+        "description": "Kami menganalisis belanja sebelumnya, kesehatan piksel, tolok ukur CAC, dan riwayat kreatif Anda untuk menemukan dengan tepat di mana anggaran terbuang dan di mana potensi skala langsung berada."
+      },
+      {
+        "timing": "Hari 4-5",
+        "title": "Strategi & Arsitektur",
+        "summary": "Struktur full-funnel yang disusun berdasarkan unit economics Anda.",
+        "deliverable": "Peta pertumbuhan multi-platform",
+        "outcome": "Kampanye tayang dalam 3–5 hari kerja",
+        "points": [
+          "Struktur full-funnel di Meta & Google",
+          "Pengecualian audiens & sudut penawaran",
+          "Anggaran uji sesuai margin Anda",
+          "Rencana sinkronisasi Shopify, HubSpot & CRM"
+        ],
+        "description": "Kami merancang struktur kampanye full-funnel di Meta & Google, mengatur pengecualian audiens, sudut penawaran khusus, dan anggaran pengujian yang disesuaikan dengan unit economics Anda."
+      },
+      {
+        "timing": "Sprint mingguan",
+        "title": "Peluncuran & Verifikasi Sinyal",
+        "summary": "Tayang dengan pelacakan sisi server yang bisa Anda percaya.",
+        "deliverable": "Cloudflare CAPI + container server GTM",
+        "outcome": "Tingkat kecocokan event 99,4%",
+        "points": [
+          "CAPI sisi server untuk Meta & Google",
+          "Deduplikasi event, EMQ 9.0+",
+          "Sprint 7 hari: 3 hook × 2 isi × 2 CTA",
+          "Hook yang menahan perhatian 3 detik"
+        ],
+        "description": "Semua kampanye diluncurkan dengan pelacakan server CAPI first-party yang terverifikasi untuk akurasi sinyal 100%. Kami menerapkan sudut kreatif berkonversi tinggi dan menangkap data algoritmik."
+      },
+      {
+        "timing": "Berkelanjutan",
+        "title": "Skala, Optimasi & Laporan",
+        "summary": "Hentikan yang kalah, skalakan yang menang, laporkan mingguan dengan bahasa sederhana.",
+        "deliverable": "Audit Loom mingguan + portal Slack",
+        "outcome": "Umur kreatif 3x lebih panjang",
+        "points": [
+          "Anggaran diskalakan bertahap 15–20%",
+          "Pemutus otomatis menghentikan iklan lemah lebih awal",
+          "Batas bid & kata kunci negatif di Google",
+          "Loom 10 menit tentang angka mentah"
+        ],
+        "description": "Kami cepat memangkas ad set yang merugi, menggandakan hook yang menang, dan memberikan video walkthrough Loom mingguan dengan metrik transparan tanpa jargon."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Performa teraudit",
+      "heading": "Hasil terdokumentasi",
+      "headingMuted": "di berbagai akun klien.",
+      "copy": "Setiap kampanye berjalan di akun iklan milik klien sendiri, jadi setiap angka di bawah ini bisa mereka lihat.",
+      "challengeLabel": "Tantangan",
+      "solutionLabel": "Solusi",
+      "filters": [
+        "Semua",
+        "E-Commerce DTC",
+        "Lead Gen B2B",
+        "Merek Konsumen"
+      ],
+      "cta": "Audit akun iklan saya gratis",
+      "ownership": "Semua data, piksel, konversi, dan kreatif tetap menjadi milik Anda."
+    },
+    "ROI": {
+      "eyebrow": "Simulator ROI",
+      "heading": "Proyeksikan hasil Anda",
+      "headingMuted": "tanpa markup tersembunyi.",
+      "copy": "Atur anggaran bulanan dan target ROAS untuk melihat proyeksi penjualan, kenaikan margin, dan berapa yang dihemat biaya flat $300/bln dibanding biaya agensi 15%.",
+      "roas": {
+        "marks": [
+          "2.5x impas",
+          "4.2x rata-rata Adocial",
+          "6.0x skala tinggi"
+        ]
+      },
+      "cta": "Susun rencana ini via WhatsApp",
+      "note": "Proyeksi bersifat ilustrasi, bukan jaminan hasil."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Pengelolaan Meta Ads",
+        "description": "Jangkau orang yang tepat di Facebook dan Instagram dengan penargetan yang matang, eksperimen kreatif, dan kampanye yang disusun sesuai tujuan bisnis Anda.",
+        "summary": "Perencanaan kampanye full-funnel, pengujian kreatif dinamis, segmentasi audiens berniat tinggi, dan penskalaan algoritmik di seluruh ekosistem Meta.",
+        "linkLabel": "Jelajahi Meta Ads",
+        "tags": [
+          "Perencanaan full-funnel",
+          "Uji kreatif dinamis",
+          "Segmentasi audiens"
+        ],
+        "points": [
+          "Segmentasi audiens full-funnel",
+          "Uji kreatif dinamis pada hook, isi & CTA",
+          "Pemutus kejenuhan & pengaturan anggaran",
+          "Kerangka Reels 9:16 native & UGC"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "Rata-rata ROAS"
+          },
+          {
+            "label": "Hook × sudut per sprint"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Pengelolaan Google Ads",
+        "description": "Temui pelanggan saat niat beli sedang tinggi dengan kampanye pencarian yang terfokus, keputusan kata kunci yang lebih cerdas, serta optimasi bid dan landing page yang berkelanjutan.",
+        "summary": "Penjaringan pencarian berniat tinggi, penajaman kata kunci negatif, penyelarasan Smart Bidding, dan feed audiens komersial yang dirancang untuk akuisisi lead.",
+        "linkLabel": "Jelajahi Google Ads",
+        "tags": [
+          "Pencarian berniat tinggi",
+          "Penajaman kata kunci negatif",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Penajaman kata kunci negatif, tanpa kebocoran broad match",
+          "Tingkatan exact match yang menyaring kueri sampah",
+          "Performance Max di Search, Maps & YouTube",
+          "Smart Bidding dengan target CPA & target ROAS"
+        ],
+        "stats": [
+          {
+            "label": "Quality Score exact match"
+          },
+          {
+            "label": "Belanja untuk kueri sampah"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "Pelacakan & Optimasi",
+        "description": "Pahami apa yang berhasil melalui pengukuran yang jelas, laporan yang berguna, pengujian terstruktur, dan langkah praktis berbasis data.",
+        "summary": "Penerapan Conversion API sisi server, verifikasi event multi-touch, tanpa kehilangan data iOS, dan pengujian terstruktur untuk keputusan anggaran berbasis data.",
+        "linkLabel": "Jelajahi optimasi",
+        "tags": [
+          "CAPI sisi server",
+          "Verifikasi multi-touch",
+          "Pengujian terstruktur"
+        ],
+        "points": [
+          "Token server first-party yang lolos dari ad blocker & iOS",
+          "Deduplikasi multi-touch, tanpa hitungan ganda",
+          "Event offline Shopify, HubSpot & CRM",
+          "Audit Loom mingguan dari dalam akun Anda"
+        ],
+        "stats": [
+          {
+            "label": "Kualitas pencocokan event"
+          },
+          {
+            "value": "38 md",
+            "label": "Latensi CAPI server"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Mulai sekarang",
+      "headingLead": "Siap",
+      "headingAccent": "menskalakan",
+      "headingTail": "belanja iklan Anda?",
+      "copy": "Jika Anda menginginkan pertumbuhan yang terukur, dengan akun milik Anda sendiri dan tim yang melapor setiap minggu, Anda berada di tempat yang tepat.",
+      "cta": {
+        "label": "Jadwalkan panggilan 30 menit"
+      },
+      "kicker": [
+        "Kontrak bergulir 30 hari",
+        "Tanpa markup belanja",
+        "Akun iklan milik Anda"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Yang kami lakukan",
+      "heading": "Iklan yang bagus bukan kebetulan.",
+      "headingAccent": "Semuanya dibangun dengan tujuan.",
+      "copy": "Dari klik pertama hingga aksi yang bermakna, kami memadukan strategi, uji kreatif, dan pengukuran agar setiap keputusan lebih matang."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Layanan",
+      "heading": "Tiga layanan.",
+      "headingMuted": "Satu sistem pertumbuhan.",
+      "copy": "Meta, Google, dan pelacakan sisi server, dijalankan sebagai satu rencana oleh tim yang sama.",
+      "cta": "Jadwalkan panggilan",
+      "clientsCta": {
+        "title": "Belum yakin mana yang cocok?",
+        "text": "Ceritakan tentang bisnis Anda. Kami akan jujur memberi tahu apakah iklan berbayar masuk akal."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Satu rencana Advantage+"
+      },
+      "google": {
+        "badge": "+422% demo",
+        "source": "LedgerPulse Global · Google Search"
+      },
+      "tracking": {
+        "badge": "ROAS gabungan 4.4x",
+        "source": "Nordic Home & Decor · CAPI sisi server"
+      },
+      "reporting": {
+        "title": "Laporan & Skala",
+        "description": "Setiap layanan berujung di tempat yang sama: laporan mingguan yang bisa dibaca dalam lima menit, dan keputusan jelas ke mana dolar berikutnya diarahkan.",
+        "tags": [
+          "Laporan mingguan transparan",
+          "Keputusan realokasi anggaran",
+          "Skalakan hanya yang terbukti"
+        ],
+        "rows": [
+          {
+            "label": "Belanja bulanan"
+          },
+          {
+            "label": "ROAS gabungan"
+          },
+          {
+            "label": "Penjualan bulanan"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 hari"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Ubah Belanja Iklan Jadi Pertumbuhan yang Lebih Cerdas",
+      "tagline": "Iklan Berbasis Performa untuk Bisnis Ambisius",
+      "description": "Adocial membantu bisnis ambisius di AS, Inggris, Kanada, Australia, dan pasar internasional mendapatkan prospek berkualitas dan meningkatkan pendapatan melalui iklan Meta & Google yang strategis.",
+      "ogDescription": "Iklan strategis berbasis performa untuk bisnis ambisius di AS, Inggris, Kanada, dan Australia.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Agensi Iklan Berbasis Performa",
+        "Pengelolaan Meta Ads",
+        "Pengelolaan Google Ads",
+        "Agensi Iklan Berbayar AS",
+        "Iklan Facebook Inggris Kanada Australia",
+        "Optimasi Tingkat Konversi",
+        "CAPI Sisi Server"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Pembeda Adocial",
+      "heading": "Setiap klik punya cerita.",
+      "headingAccent": "Mari kita pahami.",
+      "copy": "Iklan bekerja paling baik ketika setiap bagian terhubung: penawaran yang jelas, audiens yang tepat, landing page yang berguna, dan pengukuran yang membantu Anda belajar.",
+      "coreLabel": "Sistem pertumbuhan",
+      "nodes": [
+        {
+          "title": "Audiens",
+          "text": "Jangkau dengan tujuan"
+        },
+        {
+          "title": "Kampanye",
+          "text": "Uji & pelajari"
+        },
+        {
+          "title": "Pengukuran",
+          "text": "Lacak yang penting"
+        },
+        {
+          "title": "Optimasi",
+          "text": "Tingkatkan dengan wawasan"
+        }
+      ],
+      "features": [
+        {
+          "title": "Strategi sebelum anggaran",
+          "text": "Mulai dari tujuan bisnis dan niat pelanggan, bukan kampanye yang seragam untuk semua."
+        },
+        {
+          "title": "Ukur yang penting",
+          "text": "Fokus pada aksi bermakna dan laporan jelas, bukan sekadar metrik semu."
+        },
+        {
+          "title": "Terus belajar, terus berkembang",
+          "text": "Gunakan pengujian terstruktur dan tinjauan rutin untuk mengambil keputusan yang lebih tepat."
+        }
+      ]
+    }
+  }
+}

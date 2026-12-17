@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Transforme investimento em anúncios em crescimento inteligente",
+      "titleTemplate": "%s | Adocial — Agência de publicidade de performance",
+      "description": "A Adocial ajuda empresas ambiciosas nos EUA, Reino Unido, Canadá, Austrália e outros mercados internacionais a gerar leads qualificados e escalar a receita com publicidade estratégica no Meta e no Google.",
+      "ogDescription": "Publicidade estratégica e focada em performance para empresas ambiciosas nos EUA, Reino Unido, Canadá e Austrália."
+    },
+    "home": {
+      "title": "Adocial — Transforme investimento em anúncios em crescimento inteligente",
+      "description": "A Adocial ajuda empresas ambiciosas nos EUA, Reino Unido, Canadá, Austrália e outros mercados internacionais a gerar leads qualificados e escalar a receita com publicidade estratégica no Meta e no Google."
+    },
+    "services": {
+      "title": "Serviços",
+      "description": "Gestão de Meta Ads, gestão de Google Ads e rastreamento server-side com CAPI para empresas ambiciosas."
+    },
+    "approach": {
+      "title": "Nossa abordagem",
+      "description": "Estratégia antes do investimento, sprints criativos de 7 dias, rastreamento server-side e relatórios semanais transparentes: é assim que a Adocial conduz a aquisição paga."
+    },
+    "results": {
+      "title": "Resultados",
+      "description": "Cases com números de antes e depois de contas de Meta e Google Ads gerenciadas pela Adocial."
+    },
+    "pricing": {
+      "title": "Preços",
+      "description": "Gestão de anúncios por $300/mês fixos ou 10–15% do investimento, sem markup, com contratos renováveis de 30 dias. Simule seu ROI e veja as dúvidas frequentes."
+    },
+    "contact": {
+      "title": "Agende uma call estratégica gratuita",
+      "description": "Conte sobre o seu negócio e seus objetivos. Análise estratégica gratuita de 15 minutos para Meta Ads, Google Ads e rastreamento de conversões."
+    },
+    "legal": {
+      "title": "Termos e privacidade",
+      "description": "Privacidade, propriedade das contas e termos de contratação da Adocial."
+    },
+    "notFound": {
+      "title": "Página não encontrada",
+      "description": "A página que você procura não existe ou foi movida."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Idioma"
+    },
+    "ApproachSection": {
+      "cta": "Agende uma call estratégica gratuita"
+    },
+    "CaseStudies": {
+      "caseLabel": "Case {num} · {client}",
+      "readCase": "Ler o case",
+      "caseVisual": "Imagem do case",
+      "caseOfTotal": "Case {index} de {total}",
+      "clientResults": "Resultados de clientes",
+      "caseStudies": "Cases de sucesso",
+      "caseCounter": "Case {current} / {total}",
+      "fromBefore": "antes {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Rastreamento server-side",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Testes de criativos",
+      "youtubeAds": "YouTube Ads",
+      "audienceTargeting": "Segmentação de público",
+      "instagramAds": "Instagram Ads",
+      "clearReporting": "Relatórios claros"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Informe seu nome e e-mail.",
+      "errorInvalidEmail": "Informe um e-mail válido.",
+      "success": "Mensagem recebida! Respondemos em até 24 horas.",
+      "whatsappChat": "Chat no WhatsApp",
+      "fullFormLink": "Prefere o formulário estratégico completo? →",
+      "name": "Nome*",
+      "email": "E-mail*",
+      "message": "Mensagem",
+      "termsLink": "termos e política de privacidade",
+      "sending": "Enviando…",
+      "consent": "Ao enviar, você concorda com nossos <link>termos e política de privacidade</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Serviços"
+    },
+    "EngineDashboard": {
+      "caption": "Estrutura de campanhas ativas",
+      "campaign": "Campanha",
+      "spend": "Investimento"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "Ainda tem dúvidas?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Plataformas compatíveis",
+      "howWeWork": "Como trabalhamos"
+    },
+    "IntroHero": {
+      "introduction": "Introdução"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · últimos 7 dias",
+      "pauseVideo": "Pausar vídeo",
+      "playVideo": "Reproduzir vídeo"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Olá, Adocial! Quero um plano para {spend}/mês de investimento em anúncios com meta de ROAS de {roas}x.",
+      "monthlyAdSpend": "Investimento mensal em anúncios",
+      "perMonth": "{amount} / mês",
+      "targetRoas": "ROAS-alvo",
+      "monthlyManagementFee": "Taxa mensal de gestão",
+      "typicalAgency": "Agência típica ({rate}% do investimento)",
+      "adocialFlatFee": "Taxa fixa da Adocial",
+      "feeSummary": "Uma taxa de agência de 15% sobre esse orçamento dá <strong>{agencyFee}/mês</strong>. A Adocial cobra um valor fixo de <strong>{flatFee}/mês</strong>, então você economiza cerca de <brand>{saving}</brand> por mês para reinvestir nos anúncios vencedores.",
+      "projectedMonthlyReturns": "Retorno mensal projetado",
+      "estimatedGrossSales": "Vendas brutas estimadas",
+      "marginLift": "Margem após o investimento",
+      "returnPerDollar": "Retorno por $1 investido",
+      "feeSavedVsAgency": "Economia vs. agência de 15%",
+      "feeSavedPerYear": "Economia por ano"
+    },
+    "ServicesStack": {
+      "readMore": "Saiba mais"
+    },
+    "VideoButton": {
+      "closeVideo": "Fechar vídeo"
+    },
+    "WhySection": {
+      "typicalAgencies": "Agências típicas",
+      "typicalAgenciesSr": "Agências típicas:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Navegação do site",
+      "primaryNavigation": "Navegação principal",
+      "home": "Página inicial da Adocial",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu",
+      "letsTalk": "Vamos conversar"
+    },
+    "ThemeToggle": {
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema",
+      "ariaLabel": "Tema: {name}. Mudar para {next}",
+      "title": "Tema: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Voltar ao topo"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "E-mail",
+      "newsletterLabel": "Auditoria gratuita da sua conta de anúncios. Deixe seu e-mail.",
+      "newsletterPlaceholder": "voce@empresa.com",
+      "newsletterSent": "abrindo o formulário…",
+      "mark": "A partir de $300/mês · Sem fidelidade",
+      "aside": "Atendemos US · UK · AU",
+      "auditCta": "auditoria.",
+      "talkCta": "conversa.",
+      "chat": "whatsapp",
+      "privacy": "privacidade",
+      "terms": "termos",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Agendar call"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Voltar ao topo",
+      "home": "{name}, início",
+      "copyAddress": "Copiar {email}",
+      "copyEmail": "Copiar e-mail",
+      "emailCopied": "e-mail copiado",
+      "onTheList": "você está na lista",
+      "subscribe": "Inscrever-se",
+      "localTime": "Horário local · {zone}",
+      "repin": "Fixar de novo: rasgar uma nova borda",
+      "pullPin": "Tirar o alfinete"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Um globo com {count} rotas a partir de {hub}",
+      "noteFrom": "{note} a partir de {hub}",
+      "route": "De {hub} para {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Informe seu nome e e-mail corporativo.",
+      "errorInvalidEmail": "Informe um e-mail válido.",
+      "successToast": "Solicitação recebida! Respondemos em até 24 horas.",
+      "successBody": "Obrigado, <strong>{name}</strong>. Um media buyer sênior da Adocial vai analisar a economia do seu negócio e entrar em contato pelo <strong>{email}</strong> em até 24 horas.",
+      "chatWhatsApp": "Conversar no WhatsApp",
+      "sendAnother": "Enviar outra solicitação",
+      "nameLabel": "Seu nome",
+      "namePlaceholder": "Ana Souza",
+      "emailLabel": "E-mail corporativo",
+      "emailPlaceholder": "voce@empresa.com",
+      "websiteLabel": "Site",
+      "websitePlaceholder": "suamarca.com",
+      "budgetLabel": "Orçamento mensal de anúncios",
+      "goalsLabel": "Seus objetivos",
+      "goalsPlaceholder": "Conte um pouco sobre seus objetivos…",
+      "required": "Obrigatório",
+      "sending": "Enviando…"
+    },
+    "LegalPage": {
+      "eyebrow": "Informações",
+      "heading": "Termos e privacidade",
+      "copy": "Como a {legalName} trata seus dados, suas contas de anúncios e nosso acordo de trabalho.",
+      "sections": {
+        "privacy": {
+          "title": "1. Privacidade",
+          "body": "A Adocial coleta apenas os dados de contato comerciais que você decide enviar pelos nossos formulários de solicitação estratégica e de contato. Nunca vendemos, alugamos ou compartilhamos dados de contato de clientes ou dados de performance publicitária com terceiros."
+        },
+        "ownership": {
+          "title": "2. Propriedade das contas e segurança dos dados",
+          "body": "Você mantém acesso total de administrador às suas contas de anúncios, pixels e ativos criativos o tempo todo. O acesso é concedido pelas permissões oficiais de parceiro de cada plataforma — nenhuma senha é compartilhada."
+        },
+        "terms": {
+          "title": "3. Termos de contratação",
+          "body": "Nada de fidelidade de 12 meses. Trabalhamos com contratos renováveis de 30 dias, entregas transparentes e conquistamos sua confiança todo mês."
+        },
+        "contact": {
+          "title": "4. Contato",
+          "body": "Para dúvidas sobre privacidade, pedidos de exclusão de dados ou termos de parceria, escreva para {email}."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Não incluso: "
+    },
+    "HeroSection": {
+      "principlesLabel": "Nossos princípios de trabalho"
+    },
+    "NotFoundView": {
+      "eyebrow": "Erro",
+      "heading": "Página não encontrada",
+      "copy": "A página que você procura não existe ou foi movida.",
+      "backHome": "Voltar para o início"
+    },
+    "ServicesSection": {
+      "bookCall": "Agende uma call estratégica gratuita"
+    },
+    "StatementReveal": {
+      "label": "O que fazemos",
+      "accentWords": "pessoas certas, leads qualificados melhores decisões"
+    },
+    "StepsSection": {
+      "eyebrow": "Pipeline de execução ao vivo",
+      "heading": "Da auditoria à escala.",
+      "deliverable": "Entregável"
+    },
+    "StrategySection": {
+      "visualLabel": "Sistema de crescimento da Adocial: público, campanhas, mensuração e otimização",
+      "growthSystem": "Sistema de<br></br>crescimento"
+    },
+    "ServiceRows": {
+      "label": "Serviços"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Rastreamento e otimização"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Pilar anterior",
+      "next": "Próximo pilar",
+      "listLabel": "Como trabalhamos com você",
+      "show": "Mostrar {title}",
+      "learnMore": "Saiba mais"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Etapas do processo",
+      "previous": "Etapa anterior",
+      "next": "Próxima etapa",
+      "deliverable": "Entregável",
+      "outcome": "Resultado"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Pesquisa e Performance Max",
+        "tag": "Alta intenção"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ e escala",
+        "tag": "Volume e escala"
+      },
+      {
+        "name": "Instagram Ads",
+        "spec": "Reels e criativos visuais",
+        "tag": "Força de marca"
+      },
+      {
+        "name": "YouTube Ads",
+        "spec": "Campanhas de vídeo para ação",
+        "tag": "LTV alto"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "E-commerce DTC",
+        "lift": "+1.180% de receita",
+        "title": "Superando o teto de $50k/mês com Advantage+ e CAPI",
+        "client": "Nordic Home & Decor",
+        "challenge": "Travado em ROAS de 1.9x, com 40% de perda de sinal após as atualizações do iOS e fadiga de anúncios.",
+        "solution": "Reconstruímos a CAPI server-side na Cloudflare, rodamos sprints de hooks UGC de 7 dias e escalamos os orçamentos de Advantage+.",
+        "metrics": [
+          {
+            "label": "Investimento mensal"
+          },
+          {
+            "label": "ROAS consolidado",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Vendas mensais"
+          }
+        ],
+        "quote": "A Adocial levou nosso ROAS de 1.9x para 4.4x enquanto multiplicávamos por 5 o investimento mensal, tudo dentro do nosso próprio Meta Business Portfolio.",
+        "author": "Marcus Vance",
+        "role": "Fundador e CEO, Nordic Home"
+      },
+      {
+        "sector": "Moda DTC",
+        "lift": "+417% de investimento lucrativo",
+        "title": "Triplicando o lucro líquido com testes de Reels UGC 9:16",
+        "client": "Aura Apparel Co.",
+        "challenge": "CPC alto e baixa conversão com anúncios estáticos genéricos de catálogo.",
+        "solution": "Todo o investimento em criativos migrou para sprints de hooks UGC 9:16 com criadores e deduplicação de eventos via CAPI.",
+        "metrics": [
+          {
+            "label": "Investimento mensal"
+          },
+          {
+            "label": "ROAS consolidado",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "AOV do 1º pedido"
+          }
+        ],
+        "quote": "Nosso ROAS foi de instáveis 1.8x para sólidos 4.1x, com total clareza financeira.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "SaaS B2B",
+        "lift": "−64% no custo de aquisição",
+        "title": "CPA qualificado 64% menor com pesquisa de alta intenção",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Pagavam mais de $140 por demo agendada, com 60% de no-show vindo de consultas em correspondência ampla.",
+        "solution": "Eliminamos o vazamento da correspondência ampla, montamos listas de palavras-chave negativas, alinhamos o Smart Bidding às demos agendadas e integramos o HubSpot.",
+        "metrics": [
+          {
+            "label": "Custo por demo"
+          },
+          {
+            "label": "Comparecimento"
+          },
+          {
+            "label": "Valor do pipeline",
+            "before": "$80k/mês",
+            "after": "$260k/mês"
+          }
+        ],
+        "quote": "Reduzir nosso CPA qualificado de $142 para $49 mudou nossa economia unitária. A agenda de vendas está cheia há 5 meses.",
+        "author": "Sarah Jenkins",
+        "role": "VP de Marketing, TalentFlow"
+      },
+      {
+        "sector": "Fintech B2B",
+        "lift": "+518% de ARR no pipeline",
+        "title": "De 18 para 94 calls de vendas por mês no Google Pesquisa",
+        "client": "LedgerPulse Global",
+        "challenge": "Orçamento desperdiçado em buscas informativas, sem gerar pipeline de demos.",
+        "solution": "Níveis rígidos de correspondência exata, exclusões de intenção negativa e eventos de receita offline vindos do CRM.",
+        "metrics": [
+          {
+            "label": "Demos agendadas",
+            "before": "18/mês",
+            "after": "94/mês"
+          },
+          {
+            "label": "CPA qualificado"
+          },
+          {
+            "label": "ARR no pipeline",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "A arquitetura de Google Ads da Adocial zerou nossos leads ruins e encheu o pipeline de compradores com alta intenção.",
+        "author": "Liam O'Connor",
+        "role": "Head de Growth, LedgerPulse"
+      },
+      {
+        "sector": "Saúde e performance",
+        "lift": "ROAS de 4.8x sustentado",
+        "title": "Escala com LTV alto usando hooks em vídeo e criativo dinâmico",
+        "client": "VitaPeak Nutrition",
+        "challenge": "Fadiga criativa em 5 dias e CAC 80% mais alto.",
+        "solution": "Testes criativos modulares semanais (3 hooks × 2 corpos × 2 CTAs) com cortes automáticos por fadiga.",
+        "metrics": [
+          {
+            "label": "Vida útil do criativo",
+            "before": "5 dias",
+            "after": "28 dias",
+            "change": "5.6x"
+          },
+          {
+            "label": "ROAS de compra",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Lucro no 1º pedido",
+            "before": "Break-even",
+            "after": "+32% líquido",
+            "change": "Dia 1"
+          }
+        ],
+        "quote": "As auditorias semanais no Loom são incríveis. Parece que temos um VP de Performance Marketing dedicado à nossa conta.",
+        "author": "David Chen",
+        "role": "Cofundador, VitaPeak"
+      },
+      {
+        "sector": "Bens de consumo e bem-estar",
+        "lift": "−48% no CAC",
+        "title": "CAC de novos clientes 48% menor com sprints de ângulos",
+        "client": "PureBotanics Lab",
+        "challenge": "As mudanças de privacidade do iOS tornaram a aquisição de clientes inviável.",
+        "solution": "CAPI server-side, testes de vídeo por ângulo e atribuição multitoque.",
+        "metrics": [
+          {
+            "label": "CAC consolidado"
+          },
+          {
+            "label": "Retenção"
+          },
+          {
+            "label": "Receita bruta",
+            "before": "$32k/mês",
+            "after": "$148k/mês"
+          }
+        ],
+        "quote": "Entregaram exatamente o que prometeram: acesso total à nossa conta de anúncios, zero enrolação e crescimento real de receita.",
+        "author": "Sophia Sterling",
+        "role": "Diretora-geral, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "NOSSOS CLIENTES",
+      "headingLines": [
+        "Marcas que",
+        "confiam na Adocial",
+        "para crescer mais rápido"
+      ],
+      "heading": "Marcas que confiam em nós",
+      "headingMuted": "para crescer mais rápido.",
+      "segments": [
+        {
+          "title": "Marcas de e-commerce",
+          "copy": "Campanhas lucrativas no Meta e no Google para lojas virtuais, construídas sobre margens reais."
+        },
+        {
+          "title": "Negócios locais",
+          "copy": "Um fluxo constante de leads qualificados para empresas de serviços em mercados locais concorridos."
+        },
+        {
+          "title": "Startups em crescimento",
+          "copy": "Estratégia, lançamento e otimização semanal para startups que precisam que o crescimento pago se acumule, e não estagne."
+        },
+        {
+          "title": "Criadores e marcas pessoais",
+          "copy": "Anúncios que ampliam o alcance, constroem audiência e transformam atenção em vendas."
+        },
+        {
+          "title": "Empresas SaaS",
+          "copy": "Tráfego de alta intenção e cadastros de teste com aquisição baseada nos dados do seu funil."
+        },
+        {
+          "title": "Lojas virtuais globais",
+          "copy": "Campanhas que escalam entre países, com criativos localizados e relatórios claros."
+        },
+        {
+          "title": "Produtos digitais e cursos",
+          "copy": "Funis de lançamento e perpétuos que vendem cursos, assinaturas e ofertas digitais."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Por que a Adocial",
+      "heading": "Zero caixa-preta.",
+      "copy": "Você sempre vai saber o que estamos testando, por que isso importa e para onde vai cada dólar.",
+      "otherLabel": "(Agências típicas)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Métricas de vaidade",
+        "Planilhas misteriosas",
+        "Campanhas genéricas",
+        "Contratos de fidelidade de 12 meses",
+        "Contas de anúncios da agência"
+      ],
+      "ours": [
+        "Ações relevantes e relatórios claros",
+        "Vídeos semanais no Loom",
+        "Estratégia antes do investimento",
+        "Contratos renováveis de 30 dias",
+        "Contas 100% do cliente"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "EUA (EST/PST) • Reino Unido (GMT) • AU (AEST)",
+      "responseTime": "Resposta média em menos de 2 horas"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Contato",
+      "badge": "Análise estratégica gratuita de 15 minutos",
+      "heading": "Vamos falar sobre",
+      "headingMuted": "sua estratégia de anúncios.",
+      "panelHeading": "Tem uma meta de crescimento? Montamos o plano para chegar lá.",
+      "panelCopy": "Conte sobre o seu negócio e aonde você quer levá-lo.",
+      "reach": [
+        {
+          "title": "Fale com a gente",
+          "note": "Resposta média em menos de 2 horas."
+        },
+        {
+          "title": "Mande um e-mail",
+          "note": "Para briefings, auditorias e dúvidas."
+        },
+        {
+          "title": "Onde atuamos",
+          "note": "Atendemos clientes em três regiões."
+        }
+      ],
+      "helpLabel": "Como podemos ajudar?",
+      "copy": "Zero pressão de vendas. Avaliamos suas margens unitárias e verificamos se a mídia paga pode escalar sua oferta.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "EUA e Canadá (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Reino Unido (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Austrália (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Europa / Outros países"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook e Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Pesquisa e PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta e Google omnichannel"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Otimização de rastreamento e CAPI"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / mês"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / mês"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / mês"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / mês (Enterprise)"
+        }
+      ],
+      "messagePlaceholder": "ex.: escalar o CPA no Meta, configurar CAPI server-side ou captar tráfego de pesquisa de alta intenção no Google...",
+      "submit": "Enviar solicitação",
+      "trust": [
+        "Nenhuma senha compartilhada",
+        "Contas 100% do cliente"
+      ],
+      "successTitle": "Solicitação estratégica recebida"
+    },
+    "CTA": {
+      "eyebrow": "Comece seu próximo capítulo",
+      "heading": "Pronto para fazer seu investimento em anúncios",
+      "headingAccent": "render mais?",
+      "copy": "Conte sobre o seu negócio e o que você quer alcançar. Vamos ver se uma abordagem de publicidade mais cuidadosa pode ajudar.",
+      "primary": "Iniciar uma conversa",
+      "secondary": "Enviar e-mail",
+      "guarantees": [
+        "Auditoria de 15 minutos sem compromisso",
+        "Sem contratos longos (prazo de 30 dias)",
+        "Acesso às contas 100% seu"
+      ]
+    },
+    "ENGINE": {
+      "title": "Motor de inteligência Adocial",
+      "badge": "CAPI ao vivo",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "Sinal da CAPI"
+      ],
+      "kpis": [
+        {
+          "label": "Investimento 30 dias",
+          "note": "Escalado com margem"
+        },
+        {
+          "label": "Receita",
+          "note": "Verificada com dados próprios"
+        },
+        {
+          "label": "ROAS consolidado",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "Em todo o funil"
+        },
+        {
+          "label": "Qualidade de correspondência",
+          "delta": "Ótima",
+          "note": "Zero perda no iOS"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 melhores hooks em vídeo",
+          "roas": "4.90x"
+        },
+        {
+          "name": "Sprint de ângulos UGC #12",
+          "detail": "Problema-solução vs unboxing",
+          "roas": "4.15x"
+        },
+        {
+          "name": "Catálogo MOFU / BOFU",
+          "detail": "Visualizou 30d · compradores excluídos",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "Você é dono de 100% dos dados da sua conta de anúncios. Zero markup sobre o investimento."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Perguntas e respostas",
+      "heading": "Algumas coisas que você",
+      "headingAccent": "talvez esteja se perguntando.",
+      "copy": "Cada negócio é diferente. Veja um pouco mais sobre como podemos começar a trabalhar juntos."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Quais plataformas de anúncios vocês gerenciam?",
+        "answer": "A Adocial é focada em Meta Ads (Facebook e Instagram) e Google Ads, com rastreamento e otimização de campanhas como parte de uma abordagem de performance bem pensada."
+      },
+      {
+        "question": "Com que tipo de empresa vocês trabalham?",
+        "answer": "Trabalhamos com pequenas e médias empresas ambiciosas, marcas de e-commerce e empresas de serviços. Uma primeira conversa nos ajuda a entender se faz sentido trabalharmos juntos."
+      },
+      {
+        "question": "Quanto devo investir em anúncios?",
+        "answer": "Depende do seu mercado, objetivos, oferta e economia do negócio. Vamos discutir um orçamento inicial realista para a sua situação, em vez de sugerir um número universal."
+      },
+      {
+        "question": "Em quanto tempo vejo resultados?",
+        "answer": "O prazo varia conforme a plataforma, a oferta, o público, o orçamento e a qualidade do rastreamento. Nosso foco é estabelecer uma linha de base útil, aprender com os primeiros sinais e comunicar o progresso com honestidade."
+      },
+      {
+        "question": "Como damos acesso às nossas contas de anúncios?",
+        "answer": "Você nunca compartilha uma senha. Você convida nosso ID de parceiro da agência para o seu Meta Business Portfolio ou Gerenciador do Google Ads com permissões de media buyer, e mantém a propriedade total da conta e do orçamento."
+      },
+      {
+        "question": "Como funciona a mensalidade fixa de $300/mês?",
+        "answer": "Você contrata a Adocial como seu gestor de tráfego remoto. Criamos, monitoramos, testamos e otimizamos suas campanhas. O Meta ou o Google cobram o investimento direto no seu cartão, sem markup da agência, com contratos renováveis de 30 dias."
+      },
+      {
+        "question": "Qual a diferença entre a CAPI server-side e um pixel comum?",
+        "answer": "Os pixels de navegador perdem de 30 a 45% dos dados de conversão por causa do iOS 14.5+, bloqueadores de anúncios e limites de cookies. A CAPI server-side envia eventos próprios do seu servidor para o Meta e o Google, recuperando a atribuição e reduzindo o CAC consolidado."
+      },
+      {
+        "question": "Em quanto tempo as campanhas entram no ar?",
+        "answer": "Após a call de descoberta e a auditoria da conta, o rastreamento é verificado e as novas estruturas de campanha entram no ar em 3 a 5 dias úteis."
+      },
+      {
+        "question": "Como começamos?",
+        "answer": "Envie uma mensagem ou agende uma call de apresentação. Vamos conhecer seu negócio, discutir seus objetivos e definir os próximos passos mais sensatos."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Vamos conversar",
+      "bio": "Publicidade de performance bem pensada, feita para escalar marcas ambiciosas com clareza, testes rigorosos e receita previsível.",
+      "navigation": [
+        {
+          "label": "Serviços"
+        },
+        {
+          "label": "Abordagem"
+        },
+        {
+          "label": "Resultados"
+        },
+        {
+          "label": "Preços"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook e IG)"
+        },
+        {
+          "label": "Google Pesquisa e PMax"
+        },
+        {
+          "label": "YouTube Action Ads"
+        },
+        {
+          "label": "Rastreamento de conversões e CAPI"
+        }
+      ],
+      "tagline": "Agência de publicidade de performance",
+      "ctaHeading": "Vamos transformar seu investimento em anúncios em crescimento mensurável.",
+      "ctaLabel": "Agendar call estratégica",
+      "statement": "O jeito mais claro de crescer com anúncios no Meta e no Google.",
+      "columns": [
+        {
+          "title": "Serviços",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook e IG)"
+            },
+            {
+              "label": "Google Pesquisa e PMax"
+            },
+            {
+              "label": "YouTube Action Ads"
+            },
+            {
+              "label": "Rastreamento de conversões e CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Empresa",
+          "links": [
+            {
+              "label": "Nossa abordagem"
+            },
+            {
+              "label": "Resultados"
+            },
+            {
+              "label": "Preços e ROI"
+            },
+            {
+              "label": "Perguntas frequentes"
+            },
+            {
+              "label": "Nossas ideias"
+            },
+            {
+              "label": "Contato"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Serviços"
+      },
+      {
+        "label": "Abordagem"
+      },
+      {
+        "label": "Resultados"
+      },
+      {
+        "label": "Preços"
+      }
+    ],
+    "HERO": {
+      "badge": "Publicidade de performance",
+      "headingLead": "Transforme investimento em",
+      "rotatingWords": [
+        {
+          "prefix": "crescimento",
+          "accent": "inteligente."
+        },
+        {
+          "prefix": "receita",
+          "accent": "real."
+        },
+        {
+          "prefix": "escala e",
+          "accent": "lucro."
+        },
+        {
+          "prefix": "ROI",
+          "accent": "mensurável."
+        }
+      ],
+      "copy": "Ajudamos empresas ambiciosas a alcançar as pessoas certas, gerar leads qualificados e tomar melhores decisões com publicidade estratégica e focada em performance.",
+      "primaryCta": {
+        "label": "Agende uma call gratuita"
+      },
+      "secondaryCta": {
+        "label": "Conheça nossos serviços"
+      },
+      "video": {
+        "label": "Assistir ao vídeo"
+      },
+      "note": "Estratégia clara. Testes bem pensados. Relatórios transparentes.",
+      "principles": [
+        "Guiado por sinais",
+        "Orientado a testes",
+        "Clareza humana"
+      ],
+      "trust": [
+        "Compra de mídia certificada pela Meta",
+        "Google Premier Partner",
+        "Mais de $3.4M em investimento auditado"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "A confiança de marcas em crescimento no mundo todo"
+      },
+      "intro": {
+        "greeting": "Meta e Google Ads",
+        "lede": "Publicidade de performance que traz leads qualificados, não só cliques."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram Ads",
+          "YouTube Ads",
+          "TikTok Ads",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Leads qualificados",
+          "CAPI server-side",
+          "Integração Shopify e CRM",
+          "Testes de criativos",
+          "Atribuição",
+          "ROAS",
+          "Escala"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Integrações",
+        "heading": "Todas as plataformas",
+        "headingMuted": "onde seus anúncios rodam e são medidos",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Search"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Maps"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Termos que você",
+        "headingMuted": "pode nos cobrar.",
+        "promiseLabel": "A promessa Adocial",
+        "headline": {
+          "label": "Contas de anúncios, pixels e criativos do cliente. Tudo fica com você, sempre."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Rastreamento server-side",
+            "tag": "Ativo"
+          },
+          {
+            "value": "Semanal",
+            "label": "Vídeos no Loom",
+            "tag": "Sem rodeios"
+          },
+          {
+            "value": "Zero",
+            "label": "Senhas compartilhadas",
+            "tag": "Seguro"
+          },
+          {
+            "value": "Seu cartão",
+            "label": "O orçamento é seu",
+            "tag": "Direto"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 dias",
+            "label": "Sprints criativos"
+          },
+          {
+            "value": "30 dias",
+            "label": "Contratos renováveis"
+          },
+          {
+            "value": "<2 h",
+            "label": "Tempo médio de resposta"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Contas de anúncios, pixels e criativos do cliente"
+          },
+          {
+            "value": "7 dias",
+            "label": "Sprints criativos com novos ângulos e hooks"
+          },
+          {
+            "value": "30 dias",
+            "label": "Contratos renováveis. Sem fidelidade longa"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Canais",
+        "heading": "Canais que",
+        "headingMuted": "operamos todos os dias."
+      },
+      "why": {
+        "eyebrow": "Por que a Adocial",
+        "heading": "Por que as marcas nos escolhem",
+        "headingMuted": "e continuam com a gente?",
+        "sub": "Tudo o que você precisa. Em um só lugar."
+      },
+      "offer": {
+        "eyebrow": "O que oferecemos",
+        "heading": "Três serviços.",
+        "headingMuted": "Um sistema de crescimento."
+      },
+      "process": {
+        "eyebrow": "Como funciona",
+        "heading": "Da auditoria",
+        "headingMuted": "à escala.",
+        "tags": [
+          "Auditoria",
+          "Estratégia",
+          "Lançamento",
+          "Escala"
+        ],
+        "stat": {
+          "label": "Precisão do sinal",
+          "text": "Verificada com CAPI server-side."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Quatro etapas",
+            "title": "Um time, da auditoria à escala"
+          },
+          "toolkit": {
+            "eyebrow": "02 · Dias 4-5",
+            "title": "Estratégia e arquitetura"
+          },
+          "audit": {
+            "eyebrow": "01 · Dias 1-3",
+            "title": "Auditoria e diagnóstico",
+            "note": "Vazamentos apontados na 1ª semana"
+          },
+          "signal": {
+            "eyebrow": "03 · Sprints semanais",
+            "title": "Lançamento e verificação de sinal"
+          },
+          "report": {
+            "eyebrow": "04 · Contínuo",
+            "title": "Escalar, otimizar e reportar",
+            "badge": "Loom semanal"
+          },
+          "video": {
+            "eyebrow": "Em ação",
+            "title": "Uma campanha ao vivo"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Contratação",
+        "heading": "Uma contratação",
+        "headingMuted": "simples e transparente.",
+        "priceLead": "Gestão fixa a partir de",
+        "priceStrong": "$300/mês",
+        "priceUnit": "/ contratos renováveis de 30 dias · zero markup",
+        "included": "O que está incluído:",
+        "note": "O orçamento depende do seu mercado, oferta e economia do negócio. Na call, recomendamos um ponto de partida realista.",
+        "cta": "Agendar call"
+      },
+      "insights": {
+        "cta": "Fale com a gente"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "heading": "Tudo o que você",
+        "headingMuted": "precisa saber.",
+        "asideTitle": "Procurando algo específico?",
+        "asideCopy": "Toda boa campanha começa com uma estratégia clara. Vamos conversar sobre a sua.",
+        "asideCta": "Agendar call",
+        "emailLead": "Prefere e-mail? Escreva para",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Contato",
+        "heading": "Como podemos",
+        "headingMuted": "ajudar você?",
+        "interestLabel": "Tenho interesse em",
+        "submit": "Enviar mensagem",
+        "consent": "Ao enviar, você concorda com nossos"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Ver todos os cases"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "O que fazemos",
+      "heading": "Três serviços.",
+      "headingMuted": "Um sistema de crescimento.",
+      "cta": {
+        "label": "Ver todos os serviços"
+      },
+      "short": {
+        "meta": "Campanhas no Facebook e Instagram pensadas para os seus objetivos.",
+        "google": "Capte buscas de alta intenção com lances mais inteligentes.",
+        "tracking": "CAPI server-side e relatórios em que você pode confiar."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Medir com propósito",
+        "title": "Faça os números contarem uma história mais clara.",
+        "text": "Um bom relatório deve ajudar você a entender o que aconteceu, o que isso pode significar e o que testar em seguida.",
+        "chips": [
+          "O que aconteceu",
+          "O que significa",
+          "O que testar depois"
+        ]
+      },
+      {
+        "label": "Testar com intenção",
+        "title": "Criativo é uma conversa, não um chute.",
+        "text": "Teste hipóteses claras, aprenda como as pessoas reagem e use esses aprendizados para fortalecer a próxima iteração.",
+        "chips": [
+          "A mensagem",
+          "O público",
+          "O aprendizado"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Como pensamos",
+      "heading": "Além do clique.",
+      "headingAccent": "Mais perto do que importa.",
+      "copy": "Conectamos os detalhes de uma campanha ao panorama geral: intenção do cliente, criativos úteis e decisões que fazem o negócio avançar."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Transforme investimento em anúncios em crescimento inteligente.",
+        "cta": "Agendar call estratégica"
+      },
+      "/services": {
+        "title": "Meta, Google e rastreamento server-side, gerenciados de ponta a ponta.",
+        "cta": "Ver serviços"
+      },
+      "/approach": {
+        "title": "Auditar, construir, lançar, escalar. Um processo feito para ROAS.",
+        "cta": "Ver nossa abordagem"
+      },
+      "/results": {
+        "title": "Seis contas. Números reais de antes e depois.",
+        "cta": "Ver resultados"
+      },
+      "/pricing": {
+        "title": "$300/mês fixos ou 10-15% do investimento. Sem markup.",
+        "cta": "Ver preços e ROI"
+      },
+      "/contact": {
+        "title": "Conte seus objetivos. Respondemos em até 2 horas.",
+        "cta": "Iniciar uma conversa"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Início"
+      },
+      {
+        "label": "Serviços"
+      },
+      {
+        "label": "Abordagem"
+      },
+      {
+        "label": "Resultados"
+      },
+      {
+        "label": "Preços"
+      },
+      {
+        "label": "Contato"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "Anúncios são ignorados no scroll.",
+        "Os seus não serão."
+      ],
+      "copy": "Uma auditoria gratuita dos seus anúncios no Meta e no Google. Sem papo de vendas.",
+      "primary": {
+        "label": "Agendar call gratuita"
+      },
+      "secondary": {
+        "label": "Ver os resultados antes"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Redes de anúncios oficiais",
+      "copy": "Uma estratégia coesa e orientada por dados nos canais que mais convertem"
+    },
+    "PLATFORM_TRUST": [
+      "CAPI server-side e sinal de dados próprios",
+      "Compradores certificados Meta e Google Premier",
+      "Atribuição multitoque, sem contagem dupla"
+    ],
+    "PRICING": {
+      "eyebrow": "Preços transparentes",
+      "heading": "Investimento previsível.",
+      "headingMuted": "Zero markup.",
+      "copy": "Convide nosso media buyer para sua conta do Meta ou Google Ads. Criamos, testamos e otimizamos lá dentro, e o investimento em anúncios continua no seu cartão.",
+      "plans": [
+        {
+          "kicker": "Mensalidade fixa",
+          "name": "Gestor de anúncios dedicado",
+          "unit": "/ mês",
+          "blurb": "Seu gestor de tráfego remoto, trabalhando direto na sua conta do Meta ou Google Ads.",
+          "features": [
+            "Adicionado como gestor no seu Meta (FB e IG) ou Google Ads",
+            "Qualquer tipo de campanha: leads, vendas, conversas no WhatsApp, ligações, tráfego",
+            "100% do investimento cobrado no seu cartão, zero markup",
+            "Segmentação, copy, configuração de criativos e rastreamento via CAPI",
+            "Monitoramento diário, ajustes de orçamento e pausa de anúncios fracos",
+            "Relatórios semanais e auditorias em vídeo por WhatsApp ou Loom",
+            "30 dias renováveis. Cancele ou pause quando quiser"
+          ],
+          "cta": "Contratar um gestor dedicado"
+        },
+        {
+          "kicker": "Participação na performance",
+          "name": "Parceiro de performance",
+          "unit": "/ do investimento",
+          "blurb": "Gestão flexível em meio período, atrelada ao seu volume de investimento.",
+          "features": [
+            "Pague 10–15% com base no investimento mensal real",
+            "Gestão completa dentro das suas contas do Meta ou Google",
+            "Investimento cobrado direto no seu meio de pagamento",
+            "Funil completo: prospecção, remarketing e lookalikes",
+            "Testes contínuos de criativos, hooks e ângulos",
+            "Ritmo diário de orçamento para os conjuntos vencedores",
+            "Acesso direto e prioritário pelo WhatsApp"
+          ],
+          "cta": "Iniciar parceria de performance",
+          "badge": "Recomendado"
+        }
+      ],
+      "guarantees": [
+        "Conta de anúncios 100% sua",
+        "O orçamento fica no seu cartão",
+        "Contratos renováveis de 30 dias",
+        "Relatórios semanais transparentes"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "O sistema operacional da Adocial",
+      "heading": "Trabalho bem pensado.",
+      "headingAccent": "Construído passo a passo.",
+      "copy": "Você sempre vai saber o que estamos testando, por que isso importa e para onde vai cada dólar. Sem métricas de vaidade, sem planilhas misteriosas e zero caixa-preta.",
+      "cta": {
+        "label": "Converse sobre seus objetivos"
+      },
+      "capacity": "Aceitando 2 novos parceiros este mês"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "Contas 100% suas",
+        "unit": "por cento seu",
+        "note": "Acesso total de administrador",
+        "value": "Sempre",
+        "text": "Você mantém acesso total de administrador às suas contas de anúncios, pixels e ativos criativos o tempo todo."
+      },
+      {
+        "title": "Briefings semanais no Loom",
+        "unit": "vídeo por semana",
+        "note": "Vídeo no Loom",
+        "value": "Semanal",
+        "text": "Toda semana, seu media buyer grava um vídeo honesto explicando as métricas e os próximos testes."
+      },
+      {
+        "title": "Sprints criativos de 7 dias",
+        "unit": "dias por sprint",
+        "note": "Criativos novos a cada",
+        "value": "7 dias",
+        "text": "Iteração criativa contínua, com novos ângulos, hooks e formatos a cada 7 dias."
+      },
+      {
+        "title": "Comprador sênior dedicado",
+        "unit": "comprador sênior na sua conta",
+        "note": "Sem repasse para juniores",
+        "value": "1 a 1",
+        "text": "Um media buyer sênior cuida da sua conta de ponta a ponta. Sem repasse para juniores e sem intermediários."
+      },
+      {
+        "title": "Sem fidelidade longa",
+        "unit": "meses de fidelidade",
+        "note": "Contrato renovável",
+        "value": "30 dias",
+        "text": "Nada de fidelidade de 12 meses. Trabalhamos com contratos renováveis de 30 dias e conquistamos sua confiança todo mês."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "Dias 1-3",
+        "title": "Auditoria e diagnóstico",
+        "summary": "Descobrir onde o orçamento vaza e onde está a escala escondida.",
+        "deliverable": "Auditoria de 24 pontos e roadmap de crescimento",
+        "outcome": "Identifica 20–35% de investimento desperdiçado",
+        "points": [
+          "Auditoria de desperdício e saúde do pixel",
+          "Modelo de CAC consolidado e ROAS de equilíbrio",
+          "Análise dos criativos da concorrência",
+          "Acesso por convite, nunca por senha"
+        ],
+        "description": "Analisamos seu investimento anterior, a saúde do pixel, os benchmarks de CAC e o histórico de criativos para apontar exatamente onde o orçamento está sendo desperdiçado e onde há potencial de escala imediato."
+      },
+      {
+        "timing": "Dias 4-5",
+        "title": "Estratégia e arquitetura",
+        "summary": "Estrutura de funil completo baseada na sua economia unitária.",
+        "deliverable": "Mapa de crescimento multiplataforma",
+        "outcome": "Campanhas no ar em 3–5 dias úteis",
+        "points": [
+          "Estrutura de funil completo no Meta e no Google",
+          "Exclusões de público e ângulos de oferta",
+          "Orçamentos de teste ajustados às suas margens",
+          "Integração com Shopify, HubSpot e CRM planejada"
+        ],
+        "description": "Desenhamos estruturas de campanha de funil completo no Meta e no Google, configurando exclusões de público, ângulos de oferta personalizados e orçamentos de teste ajustados à sua economia unitária."
+      },
+      {
+        "timing": "Sprints semanais",
+        "title": "Lançamento e verificação de sinal",
+        "summary": "Entre no ar com um rastreamento server-side confiável.",
+        "deliverable": "CAPI na Cloudflare + contêiner de servidor do GTM",
+        "outcome": "99.4% de correspondência de eventos",
+        "points": [
+          "CAPI server-side para Meta e Google",
+          "Deduplicação de eventos, EMQ 9.0+",
+          "Sprints de 7 dias: 3 hooks × 2 corpos × 2 CTAs",
+          "Hooks feitos para prender por 3 segundos"
+        ],
+        "description": "Todas as campanhas são lançadas com rastreamento CAPI server-side de dados próprios, verificado para 100% de precisão de sinal. Colocamos no ar ângulos criativos de alta conversão e captamos dados para o algoritmo."
+      },
+      {
+        "timing": "Contínuo",
+        "title": "Escalar, otimizar e reportar",
+        "summary": "Cortar o que perde, escalar o que ganha e reportar toda semana sem rodeios.",
+        "deliverable": "Auditorias semanais no Loom + portal no Slack",
+        "outcome": "Criativos duram 3x mais",
+        "points": [
+          "Orçamentos escalados em passos de 15–20%",
+          "Cortes por fadiga param cedo o que não performa",
+          "Limites de lance e palavras-chave negativas no Google",
+          "Loom de 10 minutos com os números reais"
+        ],
+        "description": "Cortamos rápido os conjuntos de anúncios sem lucro, reforçamos os hooks vencedores e entregamos vídeos semanais no Loom com métricas transparentes e sem jargão."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Performance auditada",
+      "heading": "Resultados documentados",
+      "headingMuted": "em contas de clientes.",
+      "copy": "Cada campanha roda dentro da própria conta de anúncios do cliente, então ele vê cada número abaixo.",
+      "challengeLabel": "Desafio",
+      "solutionLabel": "Solução",
+      "filters": [
+        "Todos",
+        "E-commerce DTC",
+        "Leads B2B",
+        "Marcas de consumo"
+      ],
+      "cta": "Auditar minha conta grátis",
+      "ownership": "Todos os dados, pixels, conversões e criativos continuam sendo seus."
+    },
+    "ROI": {
+      "eyebrow": "Simulador de ROI",
+      "heading": "Projete seu retorno",
+      "headingMuted": "sem markup escondido.",
+      "copy": "Defina um orçamento mensal e um ROAS-alvo para ver as vendas projetadas, o ganho de margem e quanto uma taxa fixa de $300/mês economiza em relação a uma agência que cobra 15%.",
+      "roas": {
+        "marks": [
+          "2.5x equilíbrio",
+          "4.2x média Adocial",
+          "6.0x alta escala"
+        ]
+      },
+      "cta": "Montar este plano no WhatsApp",
+      "note": "As projeções são ilustrativas e não garantem resultados."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Gestão de Meta Ads",
+        "description": "Alcance as pessoas certas no Facebook e no Instagram com segmentação bem pensada, experimentação criativa e campanhas construídas em torno dos objetivos do seu negócio.",
+        "summary": "Planejamento de campanhas de funil completo, testes de criativos dinâmicos, segmentação de públicos de alta intenção e escala algorítmica em todo o ecossistema da Meta.",
+        "linkLabel": "Conhecer Meta Ads",
+        "tags": [
+          "Funil completo",
+          "Criativos dinâmicos",
+          "Segmentação de público"
+        ],
+        "points": [
+          "Segmentação de público em todo o funil",
+          "Testes dinâmicos de hooks, corpo e CTAs",
+          "Cortes por fadiga e ritmo de orçamento",
+          "Frameworks nativos de Reels 9:16 e UGC"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "ROAS médio"
+          },
+          {
+            "label": "Hooks × ângulos por sprint"
+          }
+        ]
+      },
+      {
+        "number": "02 / PESQUISA",
+        "title": "Gestão de Google Ads",
+        "description": "Encontre clientes no momento de alta intenção com campanhas de pesquisa focadas, decisões de palavras-chave mais inteligentes e otimização contínua de lances e landing pages.",
+        "summary": "Captura de buscas de alta intenção, refinamento com palavras-chave negativas, alinhamento do Smart Bidding e feeds de públicos comerciais pensados para gerar leads.",
+        "linkLabel": "Conhecer Google Ads",
+        "tags": [
+          "Pesquisa de alta intenção",
+          "Palavras-chave negativas",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Palavras-chave negativas, sem vazamento de correspondência ampla",
+          "Níveis de correspondência exata que filtram buscas ruins",
+          "Performance Max em Pesquisa, Maps e YouTube",
+          "Smart Bidding com CPA-alvo e ROAS-alvo"
+        ],
+        "stats": [
+          {
+            "label": "Índice de qualidade em correspondência exata"
+          },
+          {
+            "label": "Gasto em buscas ruins"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELIGÊNCIA",
+        "title": "Rastreamento e otimização",
+        "description": "Entenda o que está funcionando com mensuração clara, relatórios úteis, testes estruturados e próximos passos práticos baseados em dados.",
+        "summary": "Implementação da API de Conversões server-side, verificação de eventos multitoque, zero perda de dados no iOS e testes estruturados para decisões de orçamento baseadas em dados.",
+        "linkLabel": "Conhecer otimização",
+        "tags": [
+          "CAPI server-side",
+          "Verificação multitoque",
+          "Testes estruturados"
+        ],
+        "points": [
+          "Tokens de servidor próprios que driblam bloqueadores e iOS",
+          "Deduplicação multitoque, sem contagem dupla",
+          "Eventos offline de Shopify, HubSpot e CRM",
+          "Auditorias semanais no Loom de dentro da sua conta"
+        ],
+        "stats": [
+          {
+            "label": "Qualidade de correspondência de eventos"
+          },
+          {
+            "value": "38ms",
+            "label": "Latência da CAPI no servidor"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Comece agora",
+      "headingLead": "Pronto para",
+      "headingAccent": "escalar",
+      "headingTail": "seu investimento em anúncios?",
+      "copy": "Se você quer crescimento mensurável, com uma conta que é sua e um time que reporta toda semana, você está no lugar certo.",
+      "cta": {
+        "label": "Agende uma call de 30 min"
+      },
+      "kicker": [
+        "Contratos renováveis de 30 dias",
+        "Zero markup",
+        "A conta de anúncios é sua"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "O que fazemos",
+      "heading": "Bons anúncios não são sorte.",
+      "headingAccent": "São construídos com intenção.",
+      "copy": "Do primeiro clique à ação que importa, unimos estratégia, testes de criativos e mensuração para tornar cada decisão mais consciente."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Serviços",
+      "heading": "Três serviços.",
+      "headingMuted": "Um sistema de crescimento.",
+      "copy": "Meta, Google e rastreamento server-side, conduzidos como um só plano pelo mesmo time.",
+      "cta": "Agendar call",
+      "clientsCta": {
+        "title": "Não sabe se é para você?",
+        "text": "Conte sobre o seu negócio. Diremos com honestidade se anúncios pagos fazem sentido."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Um único plano Advantage+"
+      },
+      "google": {
+        "badge": "+422% de demos",
+        "source": "LedgerPulse Global · Google Pesquisa"
+      },
+      "tracking": {
+        "badge": "ROAS consolidado de 4.4x",
+        "source": "Nordic Home & Decor · CAPI server-side"
+      },
+      "reporting": {
+        "title": "Relatórios e escala",
+        "description": "Todo serviço termina no mesmo lugar: um relatório semanal que você lê em cinco minutos e uma decisão clara sobre para onde vai o próximo dólar.",
+        "tags": [
+          "Relatórios semanais transparentes",
+          "Decisões de realocação",
+          "Escalar só o que é comprovado"
+        ],
+        "rows": [
+          {
+            "label": "Investimento mensal"
+          },
+          {
+            "label": "ROAS consolidado"
+          },
+          {
+            "label": "Vendas mensais"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 dias"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Transforme investimento em anúncios em crescimento inteligente",
+      "tagline": "Publicidade de performance para empresas ambiciosas",
+      "description": "A Adocial ajuda empresas ambiciosas nos EUA, Reino Unido, Canadá, Austrália e outros mercados internacionais a gerar leads qualificados e escalar a receita com publicidade estratégica no Meta e no Google.",
+      "ogDescription": "Publicidade estratégica e focada em performance para empresas ambiciosas nos EUA, Reino Unido, Canadá e Austrália.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Agência de publicidade de performance",
+        "Gestão de Meta Ads",
+        "Gestão de Google Ads",
+        "Agência de mídia paga EUA",
+        "Facebook Ads Reino Unido Canadá Austrália",
+        "Otimização da taxa de conversão",
+        "CAPI server-side"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "O diferencial Adocial",
+      "heading": "Todo clique tem uma história.",
+      "headingAccent": "Vamos entendê-la.",
+      "copy": "A publicidade funciona melhor quando cada parte se conecta: uma oferta clara, o público certo, uma landing page útil e uma mensuração que ajuda você a aprender.",
+      "coreLabel": "Sistema de crescimento",
+      "nodes": [
+        {
+          "title": "Público",
+          "text": "Alcance com propósito"
+        },
+        {
+          "title": "Campanhas",
+          "text": "Testar e aprender"
+        },
+        {
+          "title": "Mensuração",
+          "text": "Medir o que importa"
+        },
+        {
+          "title": "Otimização",
+          "text": "Melhorar com insights"
+        }
+      ],
+      "features": [
+        {
+          "title": "Estratégia antes do investimento",
+          "text": "Comece pelos objetivos do negócio e pela intenção do cliente, não por uma campanha genérica."
+        },
+        {
+          "title": "Meça o que importa",
+          "text": "Foque em ações relevantes e relatórios claros, e não apenas em métricas de vaidade."
+        },
+        {
+          "title": "Aprender e melhorar sempre",
+          "text": "Use testes estruturados e revisões regulares para tomar decisões mais bem informadas."
+        }
+      ]
+    }
+  }
+}

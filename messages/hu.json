@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "site": {
+      "title": "Adocial — Hirdetési keretből okosabb növekedés",
+      "titleTemplate": "%s | Adocial — Teljesítményalapú hirdetési ügynökség",
+      "description": "Az Adocial segít az ambiciózus vállalkozásoknak az USA-ban, az Egyesült Királyságban, Kanadában, Ausztráliában és nemzetközi piacokon minősített leadeket szerezni és növelni a bevételt stratégiai Meta- és Google-hirdetésekkel.",
+      "ogDescription": "Stratégiai, teljesítményközpontú hirdetés ambiciózus vállalkozásoknak az USA-ban, az Egyesült Királyságban, Kanadában és Ausztráliában."
+    },
+    "home": {
+      "title": "Adocial — Hirdetési keretből okosabb növekedés",
+      "description": "Az Adocial segít az ambiciózus vállalkozásoknak az USA-ban, az Egyesült Királyságban, Kanadában, Ausztráliában és nemzetközi piacokon minősített leadeket szerezni és növelni a bevételt stratégiai Meta- és Google-hirdetésekkel."
+    },
+    "services": {
+      "title": "Szolgáltatások",
+      "description": "Meta Ads-kezelés, Google Ads-kezelés, valamint szerveroldali mérés és CAPI ambiciózus vállalkozásoknak."
+    },
+    "approach": {
+      "title": "Módszerünk",
+      "description": "Stratégia a költés előtt, 7 napos kreatív sprintek, szerveroldali mérés és heti átlátható riportok: így kezeli az Adocial a fizetett ügyfélszerzést."
+    },
+    "results": {
+      "title": "Eredmények",
+      "description": "Esettanulmányok előtte–utána számokkal az Adocial által kezelt Meta- és Google Ads-fiókokból."
+    },
+    "pricing": {
+      "title": "Árak",
+      "description": "Havi $300 fix kampánykezelési díj vagy a hirdetési költés 10–15%-a, felár nélkül, 30 napos gördülő szerződéssel. Számolja ki a ROI-t, és olvassa el a gyakori kérdéseket."
+    },
+    "contact": {
+      "title": "Foglaljon ingyenes stratégiai hívást",
+      "description": "Meséljen vállalkozásáról és céljairól. Ingyenes, 15 perces stratégiai átvilágítás Meta Ads, Google Ads és konverziómérés témában."
+    },
+    "legal": {
+      "title": "Jogi információk és adatvédelem",
+      "description": "Az Adocial adatvédelme, fióktulajdonjog és együttműködési feltételek."
+    },
+    "notFound": {
+      "title": "Az oldal nem található",
+      "description": "A keresett oldal nem létezik, vagy áthelyeztük."
+    }
+  },
+  "ui": {
+    "LanguageSwitcher": {
+      "label": "Nyelv"
+    },
+    "ApproachSection": {
+      "cta": "Ingyenes stratégiai hívás"
+    },
+    "CaseStudies": {
+      "caseLabel": "{num}. eset · {client}",
+      "readCase": "Esettanulmány",
+      "caseVisual": "Esettanulmány képe",
+      "caseOfTotal": "{index}. eset / {total}",
+      "clientResults": "Ügyféleredmények",
+      "caseStudies": "Esettanulmányok",
+      "caseCounter": "Eset {current} / {total}",
+      "fromBefore": "korábban {before}"
+    },
+    "ChannelsOrbit": {
+      "googleAds": "Google Ads",
+      "serverSideTracking": "Szerveroldali mérés",
+      "metaAds": "Meta Ads",
+      "creativeTesting": "Kreatívtesztelés",
+      "youtubeAds": "YouTube Ads",
+      "audienceTargeting": "Közönségcélzás",
+      "instagramAds": "Instagram Ads",
+      "clearReporting": "Átlátható riportok"
+    },
+    "ContactBlock": {
+      "errorNameEmail": "Kérjük, adja meg nevét és e-mail-címét.",
+      "errorInvalidEmail": "Kérjük, érvényes e-mail-címet adjon meg.",
+      "success": "Üzenetét megkaptuk! 24 órán belül válaszolunk.",
+      "whatsappChat": "WhatsApp-chat",
+      "fullFormLink": "Inkább a teljes stratégiai űrlapot töltené ki? →",
+      "name": "Név*",
+      "email": "E-mail*",
+      "message": "Üzenet",
+      "termsLink": "felhasználási feltételeinket és adatvédelmi szabályzatunkat",
+      "sending": "Küldés…",
+      "consent": "Az elküldéssel elfogadja <link>felhasználási feltételeinket és adatvédelmi szabályzatunkat</link>."
+    },
+    "EngageTabs": {
+      "servicesLabel": "Szolgáltatások"
+    },
+    "EngineDashboard": {
+      "caption": "Aktív kampánystruktúra",
+      "campaign": "Kampány",
+      "spend": "Költés"
+    },
+    "FaqBlock": {
+      "stillHaveQuestions": "További kérdése van?"
+    },
+    "IntegrationsWall": {
+      "supportedPlatforms": "Támogatott platformok",
+      "howWeWork": "Hogyan dolgozunk"
+    },
+    "IntroHero": {
+      "introduction": "Bemutatkozás"
+    },
+    "ProcessBoard": {
+      "roasLast7Days": "ROAS · utolsó 7 nap",
+      "pauseVideo": "Videó szüneteltetése",
+      "playVideo": "Videó lejátszása"
+    },
+    "RoiCalculator": {
+      "whatsappMessage": "Üdv, Adocial! Tervet szeretnék havi {spend} hirdetési költésre, {roas}x ROAS-céllal.",
+      "monthlyAdSpend": "Havi hirdetési költés",
+      "perMonth": "{amount} / hó",
+      "targetRoas": "Cél-ROAS",
+      "monthlyManagementFee": "Havi kezelési díj",
+      "typicalAgency": "Átlagos ügynökség (a költés {rate}%-a)",
+      "adocialFlatFee": "Adocial fix díj",
+      "feeSummary": "Ekkora keretnél egy 15%-os ügynökségi díj <strong>{agencyFee}/hó</strong>. Az Adocial fix <strong>{flatFee}/hó</strong>, így havonta kb. <brand>{saving}</brand> marad Önnél, amit a nyerő hirdetésekbe forgathat vissza.",
+      "projectedMonthlyReturns": "Várható havi hozam",
+      "estimatedGrossSales": "Becsült bruttó árbevétel",
+      "marginLift": "Árrésnövekedés a költés után",
+      "returnPerDollar": "Hozam elköltött $1-onként",
+      "feeSavedVsAgency": "Megtakarítás a 15%-os ügynökséghez képest",
+      "feeSavedPerYear": "Éves díjmegtakarítás"
+    },
+    "ServicesStack": {
+      "readMore": "Tovább"
+    },
+    "VideoButton": {
+      "closeVideo": "Videó bezárása"
+    },
+    "WhySection": {
+      "typicalAgencies": "Átlagos ügynökségek",
+      "typicalAgenciesSr": "Átlagos ügynökségek:"
+    },
+    "SiteHeader": {
+      "siteNavigation": "Webhely-navigáció",
+      "primaryNavigation": "Fő navigáció",
+      "home": "Adocial kezdőlap",
+      "openMenu": "Menü megnyitása",
+      "closeMenu": "Menü bezárása",
+      "letsTalk": "Beszéljünk"
+    },
+    "ThemeToggle": {
+      "light": "Világos",
+      "dark": "Sötét",
+      "system": "Rendszer",
+      "ariaLabel": "Téma: {name}. Váltás erre: {next}",
+      "title": "Téma: {name}"
+    },
+    "FooterClient": {
+      "backToTop": "Vissza a tetejére"
+    },
+    "TearFooter": {
+      "eyebrow": "meta & google ads",
+      "email": "E-mail",
+      "newsletterLabel": "Ingyenes hirdetésifiók-audit. Hagyja meg e-mail-címét.",
+      "newsletterPlaceholder": "you@company.com",
+      "newsletterSent": "űrlap megnyitása…",
+      "mark": "$300/hó-tól · Hűségidő nélkül",
+      "aside": "Ügyfeleink: US · UK · AU",
+      "auditCta": "audit.",
+      "talkCta": "beszéljünk.",
+      "chat": "whatsapp",
+      "privacy": "adatvédelem",
+      "terms": "feltételek",
+      "copyright": "© {year} Adocial",
+      "bookCall": "Hívás foglalása"
+    },
+    "PushpinTearFooter": {
+      "backToTop": "Vissza a tetejére",
+      "home": "{name}, kezdőlap",
+      "copyAddress": "{email} másolása",
+      "copyEmail": "E-mail másolása",
+      "emailCopied": "e-mail kimásolva",
+      "onTheList": "feliratkozott",
+      "subscribe": "Feliratkozás",
+      "localTime": "Helyi idő · {zone}",
+      "repin": "Újratűzés: új szél letépése",
+      "pullPin": "Rajzszög kihúzása"
+    },
+    "RouteGlobe": {
+      "ariaLabel": "Földgömb {count} útvonallal innen: {hub}",
+      "noteFrom": "{note} innen: {hub}",
+      "route": "{hub} – {place}"
+    },
+    "ContactPage": {
+      "errorMissing": "Kérjük, adja meg nevét és munkahelyi e-mail-címét.",
+      "errorInvalidEmail": "Kérjük, érvényes e-mail-címet adjon meg.",
+      "successToast": "Stratégiai kérését megkaptuk! 24 órán belül válaszolunk.",
+      "successBody": "Köszönjük, <strong>{name}</strong>! Az Adocial egyik senior médiavásárlója áttekinti vállalkozása gazdasági mutatóit, és 24 órán belül felveszi Önnel a kapcsolatot a(z) <strong>{email}</strong> címen.",
+      "chatWhatsApp": "Írjon WhatsAppon",
+      "sendAnother": "Új kérés küldése",
+      "nameLabel": "Az Ön neve",
+      "namePlaceholder": "Kovács Anna",
+      "emailLabel": "Munkahelyi e-mail",
+      "emailPlaceholder": "you@company.com",
+      "websiteLabel": "Weboldal",
+      "websitePlaceholder": "yourbrand.com",
+      "budgetLabel": "Havi hirdetési keret",
+      "goalsLabel": "Céljai",
+      "goalsPlaceholder": "Írjon röviden a céljairól…",
+      "required": "Kötelező",
+      "sending": "Küldés…"
+    },
+    "LegalPage": {
+      "eyebrow": "Tájékoztatás",
+      "heading": "Jogi információk és adatvédelem",
+      "copy": "Hogyan kezeli a(z) {legalName} az Ön adatait, hirdetési fiókjait és közös megállapodásunkat.",
+      "sections": {
+        "privacy": {
+          "title": "1. Adatvédelem",
+          "body": "Az Adocial kizárólag azokat az üzleti kapcsolattartási adatokat gyűjti, amelyeket Ön a stratégiai és kapcsolatfelvételi űrlapjainkon keresztül elküld. Az ügyfelek kapcsolattartási adatait és hirdetési teljesítményadatait soha nem adjuk el, nem adjuk bérbe, és nem osztjuk meg harmadik féllel."
+        },
+        "ownership": {
+          "title": "2. Fióktulajdonjog és adatbiztonság",
+          "body": "Hirdetési fiókjaihoz, pixeleihez és kreatív anyagaihoz mindvégig teljes körű adminisztrátori hozzáféréssel rendelkezik. A hozzáférést hivatalos platformpartneri jogosultságokon keresztül kapjuk — jelszót soha nem kérünk."
+        },
+        "terms": {
+          "title": "3. Együttműködési feltételek",
+          "body": "Nincs 12 hónapos kötöttség. 30 napos gördülő megállapodásokkal, átlátható teljesítéssel dolgozunk, és minden hónapban újra kiérdemeljük a bizalmát."
+        },
+        "contact": {
+          "title": "4. Kapcsolat",
+          "body": "Adatvédelmi kérdésekkel, adattörlési kérelmekkel vagy partnerségi feltételekkel kapcsolatban írjon a(z) {email} címre."
+        }
+      }
+    },
+    "ComparisonSection": {
+      "notIncluded": "Nem tartalmazza: "
+    },
+    "HeroSection": {
+      "principlesLabel": "Működési elveink"
+    },
+    "NotFoundView": {
+      "eyebrow": "Hiba",
+      "heading": "Az oldal nem található",
+      "copy": "A keresett oldal nem létezik, vagy áthelyeztük.",
+      "backHome": "Vissza a kezdőlapra"
+    },
+    "ServicesSection": {
+      "bookCall": "Ingyenes stratégiai hívás"
+    },
+    "StatementReveal": {
+      "label": "Amit csinálunk",
+      "accentWords": "megfelelő embereket, minősített leadeket tisztább döntéseket"
+    },
+    "StepsSection": {
+      "eyebrow": "Élő végrehajtási folyamat",
+      "heading": "Az audittól a skálázásig.",
+      "deliverable": "Átadott eredmény"
+    },
+    "StrategySection": {
+      "visualLabel": "Az Adocial növekedési rendszere: közönség, kampányok, mérés és optimalizálás",
+      "growthSystem": "Növekedési<br></br>rendszer"
+    },
+    "ServiceRows": {
+      "label": "Szolgáltatások"
+    },
+    "ServicesHero": {
+      "tile": {
+        "meta": "Meta Ads",
+        "google": "Google Ads",
+        "tracking": "Mérés és optimalizálás"
+      }
+    },
+    "PillarCarousel": {
+      "previous": "Előző pillér",
+      "next": "Következő pillér",
+      "listLabel": "Hogyan dolgozunk Önnel",
+      "show": "{title} megjelenítése",
+      "learnMore": "Részletek"
+    },
+    "ProcessSteps": {
+      "tabsLabel": "Folyamatlépések",
+      "previous": "Előző lépés",
+      "next": "Következő lépés",
+      "deliverable": "Átadott eredmény",
+      "outcome": "Eredmény"
+    }
+  },
+  "data": {
+    "AD_PLATFORMS": [
+      {
+        "name": "Google Ads",
+        "spec": "Keresés és Performance Max",
+        "tag": "Erős vásárlási szándék"
+      },
+      {
+        "name": "Meta Ads",
+        "spec": "Advantage+ és skálázás",
+        "tag": "Volumen és skála"
+      },
+      {
+        "name": "Instagram Ads",
+        "spec": "Reels és vizuális kreatívok",
+        "tag": "Márkalendület"
+      },
+      {
+        "name": "YouTube Ads",
+        "spec": "Videós akciókampányok",
+        "tag": "Magas LTV"
+      }
+    ],
+    "CASE_STUDIES": [
+      {
+        "sector": "DTC e-kereskedelem",
+        "lift": "+1,180% bevétel",
+        "title": "Túl a havi $50k-s plafonon Advantage+ és CAPI segítségével",
+        "client": "Nordic Home & Decor",
+        "challenge": "1.9x ROAS-on ragadt, 40%-os jelvesztéssel az iOS-frissítések után és hirdetésfáradással.",
+        "solution": "Újraépített szerveroldali CAPI Cloudflare-en, 7 napos UGC-hook sprintek, skálázott Advantage+ keretek.",
+        "metrics": [
+          {
+            "label": "Havi költés"
+          },
+          {
+            "label": "Összesített ROAS",
+            "before": "1.9x",
+            "after": "4.4x"
+          },
+          {
+            "label": "Havi árbevétel"
+          }
+        ],
+        "quote": "Az Adocial 1.9x-ről 4.4x-re emelte a ROAS-unkat, miközben ötszörösére nőtt a havi költésünk — mindezt a saját Meta Business Portfolionkban.",
+        "author": "Marcus Vance",
+        "role": "Alapító és CEO, Nordic Home"
+      },
+      {
+        "sector": "DTC ruházat",
+        "lift": "+417% nyereséges költés",
+        "title": "Háromszoros nettó profit 9:16-os Reels UGC-tesztekkel",
+        "client": "Aura Apparel Co.",
+        "challenge": "Magas CPC és gyenge konverzió az általános, statikus katalógushirdetéseken.",
+        "solution": "A teljes kreatív keretet 9:16-os, alkotói UGC-hook sprintekre csoportosítottuk, CAPI-eseménydeduplikációval.",
+        "metrics": [
+          {
+            "label": "Havi költés"
+          },
+          {
+            "label": "Összesített ROAS",
+            "before": "1.8x",
+            "after": "4.1x"
+          },
+          {
+            "label": "Első rendelés AOV"
+          }
+        ],
+        "quote": "A ROAS-unk az ingadozó 1.8x-ről stabil 4.1x-re nőtt, teljes pénzügyi átláthatóság mellett.",
+        "author": "Elena Gomez",
+        "role": "CMO, Aura Apparel"
+      },
+      {
+        "sector": "B2B SaaS",
+        "lift": "−64% ügyfélszerzési költség",
+        "title": "64%-kal alacsonyabb minősített CPA célzott, erős szándékú kereséssel",
+        "client": "TalentFlow Enterprise",
+        "challenge": "Több mint $140 foglalt demónként, 60%-os megjelenési hiánnyal a tág egyezésű lekérdezések miatt.",
+        "solution": "Megszüntettük a tág egyezés pazarlását, negatív kulcsszavas finomhangolást építettünk, a Smart Biddinget a foglalt demókra állítottuk, és összekötöttük a HubSpotot.",
+        "metrics": [
+          {
+            "label": "Költség demónként"
+          },
+          {
+            "label": "Megjelenési arány"
+          },
+          {
+            "label": "Pipeline-érték",
+            "before": "$80k/hó",
+            "after": "$260k/hó"
+          }
+        ],
+        "quote": "Hogy a minősített CPA-nk $142-ről $49-ra csökkent, az átírta az egységgazdaságtanunkat. Az értékesítési naptárunk 5 hónapja tele van.",
+        "author": "Sarah Jenkins",
+        "role": "Marketing alelnök, TalentFlow"
+      },
+      {
+        "sector": "B2B fintech",
+        "lift": "+518% pipeline ARR",
+        "title": "Havi 18 helyett 94 lefoglalt értékesítési hívás Google Keresésből",
+        "client": "LedgerPulse Global",
+        "challenge": "Információs keresésekre elfolyó keret, demó-pipeline nélkül.",
+        "solution": "Szigorú pontos egyezésű szintek, nem vásárlói szándékok kizárása és offline CRM-bevételi események.",
+        "metrics": [
+          {
+            "label": "Foglalt demók",
+            "before": "18/hó",
+            "after": "94/hó"
+          },
+          {
+            "label": "Minősített CPA"
+          },
+          {
+            "label": "Pipeline ARR",
+            "before": "$110k",
+            "after": "$680k"
+          }
+        ],
+        "quote": "Az Adocial Google Ads-struktúrája nullára vitte a szemét leadeket, és erős vásárlási szándékú ügyfelekkel töltötte meg a pipeline-t.",
+        "author": "Liam O'Connor",
+        "role": "Növekedési vezető, LedgerPulse"
+      },
+      {
+        "sector": "Egészség és teljesítmény",
+        "lift": "Tartós 4.8x ROAS",
+        "title": "Magas LTV-jű skálázás videós hookokkal és dinamikus kreatívokkal",
+        "client": "VitaPeak Nutrition",
+        "challenge": "5 nap alatt kifáradó kreatívok és 80%-kal megugró CAC.",
+        "solution": "Heti moduláris kreatívtesztek (3 hook × 2 törzs × 2 CTA) automatikus fáradás-leállítással.",
+        "metrics": [
+          {
+            "label": "Kreatív élettartama",
+            "before": "5 nap",
+            "after": "28 nap",
+            "change": "5.6x"
+          },
+          {
+            "label": "Vásárlási ROAS",
+            "before": "2.3x",
+            "after": "4.8x"
+          },
+          {
+            "label": "Első rendelés profitja",
+            "before": "Nullszaldó",
+            "after": "+32% nettó",
+            "change": "Már az 1. napon"
+          }
+        ],
+        "quote": "A heti Loom-auditok fantasztikusak. Olyan, mintha saját performance marketing alelnökünk dolgozna a fiókunkon.",
+        "author": "David Chen",
+        "role": "Társalapító, VitaPeak"
+      },
+      {
+        "sector": "FMCG és wellness",
+        "lift": "−48% ügyfél-CAC",
+        "title": "48%-kal alacsonyabb új ügyfél CAC szögsprintekkel",
+        "client": "PureBotanics Lab",
+        "challenge": "Az iOS adatvédelmi változásai miatt veszteséges lett az ügyfélszerzés.",
+        "solution": "Szerveroldali CAPI, szögalapú videótesztek és több érintési pontos attribúció.",
+        "metrics": [
+          {
+            "label": "Összesített CAC"
+          },
+          {
+            "label": "Megtartás"
+          },
+          {
+            "label": "Bruttó bevétel",
+            "before": "$32k/hó",
+            "after": "$148k/hó"
+          }
+        ],
+        "quote": "Pontosan azt hozták, amit ígértek: teljes hozzáférés a hirdetési fiókunkhoz, nulla mellébeszélés és valódi bevételnövekedés.",
+        "author": "Sophia Sterling",
+        "role": "Ügyvezető igazgató, PureBotanics"
+      }
+    ],
+    "CLIENTS": {
+      "eyebrow": "ÜGYFELEINK",
+      "headingLines": [
+        "Márkák, amelyek",
+        "az Adocialra bízzák",
+        "a gyorsabb növekedést"
+      ],
+      "heading": "Márkák, amelyek ránk bízzák",
+      "headingMuted": "a gyorsabb növekedést.",
+      "segments": [
+        {
+          "title": "E-kereskedelmi márkák",
+          "copy": "Nyereséges Meta- és Google-kampányok webshopoknak, valós árrésekre építve."
+        },
+        {
+          "title": "Helyi vállalkozások",
+          "copy": "Folyamatos minősített leadek szolgáltató cégeknek telített helyi piacokon."
+        },
+        {
+          "title": "Gyorsan növő startupok",
+          "copy": "Stratégia, indítás és heti optimalizálás startupoknak, akiknek a fizetett növekedésnek gyorsulnia kell, nem elakadnia."
+        },
+        {
+          "title": "Alkotók és személyes márkák",
+          "copy": "Hirdetések, amelyek növelik az elérést, közönséget építenek, és a figyelmet eladássá alakítják."
+        },
+        {
+          "title": "SaaS-cégek",
+          "copy": "Erős szándékú forgalom és próbaverziós regisztrációk az Ön tölcsérének adataira épülő ügyfélszerzéssel."
+        },
+        {
+          "title": "Nemzetközi webshopok",
+          "copy": "Országokon átívelő kampányok lokalizált kreatívokkal és átlátható riportokkal."
+        },
+        {
+          "title": "Digitális termékek és kurzusok",
+          "copy": "Induló és örökzöld tölcsérek kurzusok, tagságok és digitális ajánlatok értékesítésére."
+        }
+      ]
+    },
+    "COMPARISON": {
+      "eyebrow": "Miért az Adocial",
+      "heading": "Nincs fekete doboz.",
+      "copy": "Mindig tudni fogja, mit tesztelünk, miért fontos, és hová megy minden dollár.",
+      "otherLabel": "(Átlagos ügynökségek)",
+      "oursLabel": "(Adocial)",
+      "other": [
+        "Hiúsági mutatók",
+        "Rejtélyes táblázatok",
+        "Sablonkampányok",
+        "12 hónapos hűségszerződés",
+        "Ügynökségi tulajdonú fiókok"
+      ],
+      "ours": [
+        "Valódi konverziók és átlátható riportok",
+        "Heti Loom-videós áttekintés",
+        "Stratégia a költés előtt",
+        "30 napos gördülő megállapodás",
+        "100%-ban ügyféltulajdonú fiókok"
+      ]
+    },
+    "CONTACT": {
+      "officeTimezones": "US (EST/PST) • UK (GMT) • AU (AEST)",
+      "responseTime": "Átlagos válaszidő 2 órán belül"
+    },
+    "CONTACT_PAGE": {
+      "eyebrow": "Kapcsolat",
+      "badge": "Ingyenes, 15 perces stratégiai átvilágítás",
+      "heading": "Beszéljünk",
+      "headingMuted": "a hirdetési stratégiájáról.",
+      "panelHeading": "Van növekedési célja? Megtervezzük, hogyan érje el.",
+      "panelCopy": "Meséljen vállalkozásáról, és arról, hová szeretné eljuttatni.",
+      "reach": [
+        {
+          "title": "Írjon nekünk",
+          "note": "Átlagos válaszidő 2 órán belül."
+        },
+        {
+          "title": "E-mail",
+          "note": "Briefekhez, auditokhoz és kérdésekhez."
+        },
+        {
+          "title": "Ahol dolgozunk",
+          "note": "Három régió ügyfeleit szolgáljuk ki."
+        }
+      ],
+      "helpLabel": "Miben segíthetünk?",
+      "copy": "Semmi értékesítési nyomás. Megvizsgáljuk az egységárréseket, és eldöntjük, skálázható-e az ajánlata fizetett hirdetésekkel.",
+      "timezones": [
+        {
+          "value": "US (EST/PST)",
+          "label": "USA és Kanada (EST / PST)"
+        },
+        {
+          "value": "UK (GMT)",
+          "label": "Egyesült Királyság (GMT / BST)"
+        },
+        {
+          "value": "AU (AEST)",
+          "label": "Ausztrália (AEST / AWST)"
+        },
+        {
+          "value": "Europe / Other",
+          "label": "Európa / egyéb nemzetközi"
+        }
+      ],
+      "channels": [
+        {
+          "value": "Meta Ads (FB/IG)",
+          "label": "Meta Ads (Facebook és Instagram)"
+        },
+        {
+          "value": "Google Ads (Search/PMax)",
+          "label": "Google Ads (Keresés és PMax)"
+        },
+        {
+          "value": "Both (Meta & Google)",
+          "label": "Meta és Google omnichannel"
+        },
+        {
+          "value": "Tracking & CAPI Only",
+          "label": "Mérés és CAPI optimalizálás"
+        }
+      ],
+      "budgets": [
+        {
+          "value": "$2,000 - $5,000/mo",
+          "label": "$2,000 – $5,000 / hó"
+        },
+        {
+          "value": "$5,000 - $15,000/mo",
+          "label": "$5,000 – $15,000 / hó"
+        },
+        {
+          "value": "$15,000 - $50,000/mo",
+          "label": "$15,000 – $50,000 / hó"
+        },
+        {
+          "value": "$50,000+/mo",
+          "label": "$50,000+ / hó (vállalati)"
+        }
+      ],
+      "messagePlaceholder": "Pl. Meta CPA skálázása, szerveroldali CAPI beállítása vagy erős szándékú Google-keresési forgalom megszerzése...",
+      "submit": "Stratégiai kérés küldése",
+      "trust": [
+        "Jelszómegosztás nélkül",
+        "100%-ban ügyféltulajdonú fiókok"
+      ],
+      "successTitle": "Stratégiai kérését megkaptuk"
+    },
+    "CTA": {
+      "eyebrow": "Kezdje a következő fejezetet",
+      "heading": "Készen áll, hogy hirdetési kerete",
+      "headingAccent": "okosabban dolgozzon?",
+      "copy": "Meséljen vállalkozásáról és céljairól. Nézzük meg együtt, segíthet-e egy átgondoltabb hirdetési megközelítés.",
+      "primary": "Beszélgessünk",
+      "secondary": "E-mail az Adocialnak",
+      "guarantees": [
+        "15 perces, kötelezettség nélküli audit",
+        "Nincs hosszú szerződés (30 napos feltételek)",
+        "100%-ban ügyféltulajdonú fiókhozzáférés"
+      ]
+    },
+    "ENGINE": {
+      "title": "Adocial intelligens motor",
+      "badge": "Élő CAPI",
+      "channels": [
+        "Meta Ads",
+        "Google Ads",
+        "CAPI-jel"
+      ],
+      "kpis": [
+        {
+          "label": "30 napos költés",
+          "note": "Árrést tartó skálázás"
+        },
+        {
+          "label": "Bevétel",
+          "note": "First-party ellenőrzött"
+        },
+        {
+          "label": "Összesített ROAS",
+          "value": "4.42x",
+          "delta": "vs 3.2x",
+          "note": "A teljes tölcséren"
+        },
+        {
+          "label": "Egyezési minőség",
+          "delta": "Kiváló",
+          "note": "Nulla iOS-kiesés"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Advantage+ Shopping",
+          "detail": "8 legjobb videós hook",
+          "roas": "4.90x"
+        },
+        {
+          "name": "UGC-szög sprint #12",
+          "detail": "Probléma–megoldás vs kicsomagolás",
+          "roas": "4.15x"
+        },
+        {
+          "name": "MOFU / BOFU katalógus",
+          "detail": "30 napon belül megtekintők · vásárlók kizárva",
+          "roas": "6.24x"
+        }
+      ],
+      "footnote": "A hirdetési fiók adatai 100%-ban az Öné. Nulla felár a hirdetési költésen."
+    },
+    "FAQ_INTRO": {
+      "eyebrow": "Kérdések és válaszok",
+      "heading": "Néhány dolog, amin",
+      "headingAccent": "talán gondolkodik.",
+      "copy": "Minden vállalkozás más. Íme egy kicsit több arról, hogyan indulhat a közös munka."
+    },
+    "FAQ_ITEMS": [
+      {
+        "question": "Mely hirdetési platformokat kezelik?",
+        "answer": "Az Adocial a Meta Ads (Facebook és Instagram) és a Google Ads platformokra fókuszál, a kampánymérést és -optimalizálást egy átgondolt teljesítményalapú megközelítés részeként kezelve."
+      },
+      {
+        "question": "Milyen vállalkozásokkal dolgoznak?",
+        "answer": "Ambiciózus kis- és középvállalkozásokkal, e-kereskedelmi márkákkal és szolgáltató cégekkel. Az első beszélgetés segít eldönteni, jól illünk-e egymáshoz."
+      },
+      {
+        "question": "Mennyit költsek hirdetésre?",
+        "answer": "Ez a piacától, céljaitól, ajánlatától és gazdasági mutatóitól függ. Univerzális szám helyett az Ön helyzetére szabott, reális induló keretet javaslunk."
+      },
+      {
+        "question": "Mikor látok eredményeket?",
+        "answer": "Az időzítés függ a platformtól, az ajánlattól, a közönségtől, a kerettől és a mérés minőségétől. Hasznos kiindulási alapot állítunk fel, tanulunk a korai jelekből, és őszintén kommunikáljuk az előrehaladást."
+      },
+      {
+        "question": "Hogyan adhatunk hozzáférést a hirdetési fiókjainkhoz?",
+        "answer": "Jelszót soha nem kell megosztania. Ügynökségi partnerazonosítónkat médiavásárlói jogosultsággal meghívja a Meta Business Portfoliójába vagy Google Ads-kezelőjébe, a fiók és a keret pedig teljes egészében az Öné marad."
+      },
+      {
+        "question": "Hogyan működik a havi $300-os fix díj?",
+        "answer": "Az Adocialt távoli hirdetéskezelőként alkalmazza. Mi felépítjük, figyeljük, teszteljük és optimalizáljuk kampányait. A hirdetési költést a Meta vagy a Google közvetlenül az Ön kártyájára terheli, ügynökségi felár nélkül, 30 napos gördülő feltételekkel."
+      },
+      {
+        "question": "Miben más a szerveroldali CAPI, mint egy hagyományos pixel?",
+        "answer": "A böngészős pixelek a konverziós adatok 30–45%-át elveszítik az iOS 14.5+, a reklámblokkolók és a cookie-korlátozások miatt. A szerveroldali CAPI az Ön szerveréről küld first-party eseményeket a Metának és a Google-nek, így helyreállítja az attribúciót és csökkenti az összesített CAC-t."
+      },
+      {
+        "question": "Milyen gyorsan indulnak a kampányok?",
+        "answer": "Az ismerkedő hívás és a fiókaudit után ellenőrizzük a mérést, és az új kampánystruktúrák 3–5 munkanapon belül élesednek."
+      },
+      {
+        "question": "Hogyan kezdhetünk?",
+        "answer": "Küldjön üzenetet, vagy foglaljon egy bemutatkozó hívást. Megismerjük vállalkozását, átbeszéljük céljait, és felvázoljuk az ésszerű következő lépéseket."
+      }
+    ],
+    "FOOTER": {
+      "ctaEyebrow": "Beszéljünk",
+      "bio": "Átgondolt teljesítményalapú hirdetés, amely átláthatósággal, alapos teszteléssel és kiszámítható bevétellel skálázza az ambiciózus márkákat.",
+      "navigation": [
+        {
+          "label": "Szolgáltatások"
+        },
+        {
+          "label": "Módszer"
+        },
+        {
+          "label": "Eredmények"
+        },
+        {
+          "label": "Árak"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Meta Ads (Facebook és IG)"
+        },
+        {
+          "label": "Google Keresés és PMax"
+        },
+        {
+          "label": "YouTube akcióhirdetések"
+        },
+        {
+          "label": "Konverziómérés és CAPI"
+        }
+      ],
+      "tagline": "Teljesítményalapú hirdetési ügynökség",
+      "ctaHeading": "Alakítsuk hirdetési keretét mérhető növekedéssé.",
+      "ctaLabel": "Stratégiai hívás foglalása",
+      "statement": "A legátláthatóbb út a növekedéshez Meta- és Google-hirdetésekkel.",
+      "columns": [
+        {
+          "title": "Szolgáltatások",
+          "links": [
+            {
+              "label": "Meta Ads (Facebook és IG)"
+            },
+            {
+              "label": "Google Keresés és PMax"
+            },
+            {
+              "label": "YouTube akcióhirdetések"
+            },
+            {
+              "label": "Konverziómérés és CAPI"
+            }
+          ]
+        },
+        {
+          "title": "Cégünk",
+          "links": [
+            {
+              "label": "Módszerünk"
+            },
+            {
+              "label": "Eredmények"
+            },
+            {
+              "label": "Árak és ROI"
+            },
+            {
+              "label": "GYIK"
+            },
+            {
+              "label": "Gondolataink"
+            },
+            {
+              "label": "Kapcsolat"
+            }
+          ]
+        }
+      ]
+    },
+    "HEADER_NAV_LINKS": [
+      {
+        "label": "Szolgáltatások"
+      },
+      {
+        "label": "Módszer"
+      },
+      {
+        "label": "Eredmények"
+      },
+      {
+        "label": "Árak"
+      }
+    ],
+    "HERO": {
+      "badge": "Teljesítményalapú hirdetés",
+      "headingLead": "Hirdetési keretből",
+      "rotatingWords": [
+        {
+          "prefix": "okosabb",
+          "accent": "növekedés."
+        },
+        {
+          "prefix": "valódi",
+          "accent": "bevétel."
+        },
+        {
+          "prefix": "skála és",
+          "accent": "profit."
+        },
+        {
+          "prefix": "mérhető",
+          "accent": "ROI."
+        }
+      ],
+      "copy": "Stratégiai, teljesítményközpontú hirdetésekkel segítjük az ambiciózus vállalkozásokat, hogy elérjék a megfelelő embereket, minősített leadeket szerezzenek, és tisztább döntéseket hozzanak.",
+      "primaryCta": {
+        "label": "Ingyenes stratégiai hívás"
+      },
+      "secondaryCta": {
+        "label": "Szolgáltatásaink"
+      },
+      "video": {
+        "label": "Videó megtekintése"
+      },
+      "note": "Világos stratégia. Átgondolt tesztelés. Átlátható riportok.",
+      "principles": [
+        "Jelvezérelt",
+        "Tesztalapú",
+        "Emberi érthetőség"
+      ],
+      "trust": [
+        "Meta-minősített médiavásárlás",
+        "Google Premier Partner",
+        "$3.4M+ auditált költés"
+      ]
+    },
+    "HOME": {
+      "statementProof": {
+        "label": "Növekvő márkák bíznak bennünk világszerte"
+      },
+      "intro": {
+        "greeting": "Meta & Google Ads",
+        "lede": "Teljesítményalapú hirdetés, amely minősített leadeket hoz, nem csak kattintásokat."
+      },
+      "tapes": {
+        "dark": [
+          "Google Ads",
+          "Meta Ads",
+          "Instagram Ads",
+          "YouTube Ads",
+          "TikTok Ads",
+          "Performance Max",
+          "Advantage+"
+        ],
+        "brand": [
+          "Minősített leadek",
+          "Szerveroldali CAPI",
+          "Shopify- és CRM-szinkron",
+          "Kreatívtesztelés",
+          "Attribúció",
+          "ROAS",
+          "Skálázás"
+        ]
+      },
+      "integrations": {
+        "eyebrow": "Integrációk",
+        "heading": "Minden platform,",
+        "headingMuted": "ahol hirdetései futnak és mérnek",
+        "items": [
+          {
+            "name": "Meta"
+          },
+          {
+            "name": "Google Ads"
+          },
+          {
+            "name": "Facebook"
+          },
+          {
+            "name": "Google Keresés"
+          },
+          {
+            "name": "Instagram"
+          },
+          {
+            "name": "YouTube"
+          },
+          {
+            "name": "Messenger"
+          },
+          {
+            "name": "Gmail"
+          },
+          {
+            "name": "WhatsApp"
+          },
+          {
+            "name": "Google Térkép"
+          },
+          {
+            "name": "TikTok"
+          },
+          {
+            "name": "Google Analytics"
+          },
+          {
+            "name": "Shopify"
+          },
+          {
+            "name": "Tag Manager"
+          }
+        ]
+      },
+      "proof": {
+        "heading": "Számon kérhető",
+        "headingMuted": "feltételekre építve.",
+        "promiseLabel": "Az Adocial ígérete",
+        "headline": {
+          "label": "Hirdetési fiókok, pixelek és kreatívok az ügyfél tulajdonában. Minden az Öné marad, mindig."
+        },
+        "chips": [
+          {
+            "value": "CAPI",
+            "label": "Szerveroldali mérés",
+            "tag": "Élő"
+          },
+          {
+            "value": "Hetente",
+            "label": "Loom-áttekintések",
+            "tag": "Közérthetően"
+          },
+          {
+            "value": "Nulla",
+            "label": "Megosztott jelszó",
+            "tag": "Biztonságos"
+          },
+          {
+            "value": "Az Ön kártyája",
+            "label": "A keret Önnél marad",
+            "tag": "Közvetlen"
+          }
+        ],
+        "bar": [
+          {
+            "value": "7 napos",
+            "label": "Kreatív sprintek"
+          },
+          {
+            "value": "30 napos",
+            "label": "Gördülő megállapodások"
+          },
+          {
+            "value": "<2 óra",
+            "label": "Átlagos válaszidő"
+          }
+        ],
+        "terms": [
+          {
+            "label": "Ügyféltulajdonú hirdetési fiókok, pixelek és kreatívok"
+          },
+          {
+            "value": "7 napos",
+            "label": "Kreatív sprintek új szögekkel és hookokkal"
+          },
+          {
+            "value": "30 napos",
+            "label": "Gördülő megállapodás. Nincs hosszú kötöttség"
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "Csatornák",
+        "heading": "Csatornák, amelyeket",
+        "headingMuted": "nap mint nap kezelünk."
+      },
+      "why": {
+        "eyebrow": "Miért az Adocial",
+        "heading": "Miért választanak minket a márkák,",
+        "headingMuted": "és miért maradnak?",
+        "sub": "Minden, amire szüksége van. Egy helyen."
+      },
+      "offer": {
+        "eyebrow": "Amit kínálunk",
+        "heading": "Három szolgáltatás.",
+        "headingMuted": "Egy növekedési rendszer."
+      },
+      "process": {
+        "eyebrow": "Hogyan működik",
+        "heading": "Az audittól",
+        "headingMuted": "a skálázásig.",
+        "tags": [
+          "Audit",
+          "Stratégia",
+          "Indítás",
+          "Skálázás"
+        ],
+        "stat": {
+          "label": "Jelpontosság",
+          "text": "Szerveroldali CAPI-val ellenőrizve."
+        },
+        "bento": {
+          "stages": {
+            "eyebrow": "Négy szakasz",
+            "title": "Egy csapat az audittól a skálázásig"
+          },
+          "toolkit": {
+            "eyebrow": "02 · 4–5. nap",
+            "title": "Stratégia és architektúra"
+          },
+          "audit": {
+            "eyebrow": "01 · 1–3. nap",
+            "title": "Audit és feltárás",
+            "note": "Szivárgások jelezve már az első héten"
+          },
+          "signal": {
+            "eyebrow": "03 · Heti sprintek",
+            "title": "Indítás és jelellenőrzés"
+          },
+          "report": {
+            "eyebrow": "04 · Folyamatos",
+            "title": "Skálázás, optimalizálás és riport",
+            "badge": "Heti Loom"
+          },
+          "video": {
+            "eyebrow": "Működés közben",
+            "title": "Egy élő kampány"
+          }
+        }
+      },
+      "engage": {
+        "eyebrow": "Együttműködés",
+        "heading": "Egyszerű és",
+        "headingMuted": "átlátható együttműködés.",
+        "priceLead": "Fix kezelési díj",
+        "priceStrong": "$300/hó-tól",
+        "priceUnit": "/ 30 napos gördülő feltételek · nulla felár a költésen",
+        "included": "Mit tartalmaz:",
+        "note": "A keret függ a piacától, ajánlatától és gazdasági mutatóitól. A hívás során reális kiindulópontot javaslunk.",
+        "cta": "Hívás foglalása"
+      },
+      "insights": {
+        "cta": "Beszéljünk"
+      },
+      "faq": {
+        "eyebrow": "GYIK",
+        "heading": "Minden, amit",
+        "headingMuted": "tudni érdemes.",
+        "asideTitle": "Valami konkrétat keres?",
+        "asideCopy": "Minden jó kampány világos stratégiával kezdődik. Beszéljük át az Önét.",
+        "asideCta": "Hívás foglalása",
+        "emailLead": "Inkább e-mailben? Itt elér minket:",
+        "featured": [
+          "faq-retainer",
+          "faq-access",
+          "faq-capi",
+          "faq-launch",
+          "faq-1",
+          "faq-3",
+          "faq-4",
+          "faq-5"
+        ]
+      },
+      "contact": {
+        "eyebrow": "Kapcsolat",
+        "heading": "Miben",
+        "headingMuted": "segíthetünk?",
+        "interestLabel": "Érdeklődési terület",
+        "submit": "Üzenet küldése",
+        "consent": "Az elküldéssel elfogadja"
+      }
+    },
+    "HOME_RESULTS": {
+      "cta": {
+        "label": "Összes esettanulmány"
+      }
+    },
+    "HOME_SERVICES": {
+      "eyebrow": "Amit csinálunk",
+      "heading": "Három szolgáltatás.",
+      "headingMuted": "Egy növekedési rendszer.",
+      "cta": {
+        "label": "Összes szolgáltatás"
+      },
+      "short": {
+        "meta": "Az Ön céljaira épülő Facebook- és Instagram-kampányok.",
+        "google": "Erős szándékú keresések megszerzése okosabb licitálással.",
+        "tracking": "Megbízható szerveroldali CAPI és riportok."
+      }
+    },
+    "INSIGHTS": [
+      {
+        "label": "Értelmes mérés",
+        "title": "A számok meséljenek világosabb történetet.",
+        "text": "A jó riport segít megérteni, mi történt, mit jelenthet, és mit érdemes legközelebb tesztelni.",
+        "chips": [
+          "Mi történt",
+          "Mit jelent",
+          "Mit teszteljünk"
+        ]
+      },
+      {
+        "label": "Céltudatos tesztelés",
+        "title": "A kreatív párbeszéd, nem találgatás.",
+        "text": "Teszteljen világos hipotéziseket, tanulja meg, hogyan reagálnak az emberek, és használja fel a tanulságokat, hogy a következő változat erősebb legyen.",
+        "chips": [
+          "Az üzenet",
+          "A közönség",
+          "A tanulság"
+        ]
+      }
+    ],
+    "INSIGHTS_INTRO": {
+      "eyebrow": "Ahogy gondolkodunk",
+      "heading": "Túl a kattintáson.",
+      "headingAccent": "Közelebb ahhoz, ami számít.",
+      "copy": "A kampány részleteit összekapcsoljuk a nagy képpel: a vásárlói szándékkal, a hasznos kreatívokkal és az üzletet előrevivő döntésekkel."
+    },
+    "MENU_PREVIEWS": {
+      "/": {
+        "title": "Hirdetési keretből okosabb növekedés.",
+        "cta": "Stratégiai hívás foglalása"
+      },
+      "/services": {
+        "title": "Meta, Google és szerveroldali mérés, teljes körűen kezelve.",
+        "cta": "Szolgáltatások"
+      },
+      "/approach": {
+        "title": "Audit, építés, indítás, skálázás. ROAS-ra tervezett folyamat.",
+        "cta": "Módszerünk"
+      },
+      "/results": {
+        "title": "Hat fiók. Valódi előtte–utána számok.",
+        "cta": "Eredmények"
+      },
+      "/pricing": {
+        "title": "$300/hó fix, vagy a költés 10-15%-a. Felár nélkül.",
+        "cta": "Árak és ROI"
+      },
+      "/contact": {
+        "title": "Ossza meg céljait. 2 órán belül válaszolunk.",
+        "cta": "Beszélgessünk"
+      }
+    },
+    "MOBILE_DRAWER_LINKS": [
+      {
+        "label": "Kezdőlap"
+      },
+      {
+        "label": "Szolgáltatások"
+      },
+      {
+        "label": "Módszer"
+      },
+      {
+        "label": "Eredmények"
+      },
+      {
+        "label": "Árak"
+      },
+      {
+        "label": "Kapcsolat"
+      }
+    ],
+    "ORBIT_CTA": {
+      "headingLines": [
+        "A hirdetéseket továbbgörgetik.",
+        "Az Önét nem fogják."
+      ],
+      "copy": "Ingyenes audit Meta- és Google-hirdetéseiről. Értékesítési duma nélkül.",
+      "primary": {
+        "label": "Ingyenes hívás foglalása"
+      },
+      "secondary": {
+        "label": "Előbb az eredmények"
+      },
+      "tiles": [
+        "/images/orbit/meta.webp",
+        "/images/orbit/youtube.webp",
+        "/images/orbit/growth-chart.webp",
+        "/images/orbit/facebook.webp",
+        "/images/menu/services.webp",
+        "/images/orbit/instagram.webp",
+        "/images/menu/contact-chat-v2.webp",
+        "/images/services/tracking-card.webp",
+        "/images/orbit/target.webp",
+        "/images/faq/faq-book.webp",
+        "/images/menu/pricing.webp",
+        "/images/orbit/handshake.webp",
+        "/images/orbit/verified-badge.webp"
+      ]
+    },
+    "PLATFORMS_INTRO": {
+      "eyebrow": "Hivatalos hirdetési hálózatok",
+      "copy": "Egy egységes, adatvezérelt stratégia a jól konvertáló csatornákon"
+    },
+    "PLATFORM_TRUST": [
+      "Szerveroldali CAPI és first-party jelek",
+      "Meta-minősített és Google Premier vásárlók",
+      "Több érintési pontos attribúció, dupla számolás nélkül"
+    ],
+    "PRICING": {
+      "eyebrow": "Átlátható árak",
+      "heading": "Kiszámítható befektetés.",
+      "headingMuted": "Nulla felár a költésen.",
+      "copy": "Hívja meg médiavásárlónkat Meta- vagy Google Ads-fiókjába. Belülről építünk, tesztelünk és optimalizálunk, a hirdetési költés pedig az Ön kártyáján marad.",
+      "plans": [
+        {
+          "kicker": "Fix havidíj",
+          "name": "Dedikált hirdetéskezelő",
+          "unit": "/ hó",
+          "blurb": "Távoli hirdetéskezelője, aki közvetlenül az Ön Meta- vagy Google Ads-fiókjában dolgozik.",
+          "features": [
+            "Kezelőként hozzáadva a Meta (FB és IG) vagy Google Ads-fiókjához",
+            "Bármilyen kampánytípus: leadek, eladások, WhatsApp-chatek, hívások, forgalom",
+            "A költés 100%-a az Ön kártyájára terhelve, felár nélkül",
+            "Célzás, szövegírás, kreatívbeállítás és CAPI-mérés",
+            "Napi monitorozás, keretmódosítás, gyenge hirdetések leállítása",
+            "Heti riportok és videós auditok WhatsAppon vagy Loomon",
+            "30 napos gördülő. Bármikor lemondható vagy szüneteltethető"
+          ],
+          "cta": "Dedikált kezelőt kérek"
+        },
+        {
+          "kicker": "Teljesítményarányos",
+          "name": "Teljesítménypartner",
+          "unit": "/ a hirdetési költésből",
+          "blurb": "Rugalmas, részmunkaidős kezelés a költés volumenéhez igazítva.",
+          "features": [
+            "10–15% díj a tényleges havi hirdetési költés alapján",
+            "Teljes kezelés az Ön Meta- vagy Google-fiókjaiban",
+            "A költés közvetlenül az Ön fizetési módjára terhelve",
+            "Teljes tölcsér: új közönség, remarketing és hasonmás közönségek",
+            "Folyamatos kreatív-, hook- és szögtesztelés",
+            "Napi keretelosztás a nyerő hirdetéscsoportok felé",
+            "Elsőbbségi közvetlen elérés WhatsAppon"
+          ],
+          "cta": "Teljesítménypartnerség indítása",
+          "badge": "Ajánlott"
+        }
+      ],
+      "guarantees": [
+        "100%-os hirdetésifiók-tulajdon",
+        "A keret az Ön kártyáján marad",
+        "30 napos gördülő megállapodás",
+        "Heti átlátható riportok"
+      ]
+    },
+    "PROCESS_INTRO": {
+      "eyebrow": "Az Adocial működési rendszere",
+      "heading": "Átgondolt munka.",
+      "headingAccent": "Lépésről lépésre felépítve.",
+      "copy": "Mindig tudni fogja, mit tesztelünk, miért fontos, és hová megy minden dollár. Nincsenek hiúsági mutatók, rejtélyes táblázatok és fekete doboz.",
+      "cta": {
+        "label": "Beszéljük át céljait"
+      },
+      "capacity": "Ebben a hónapban 2 új partnert fogadunk"
+    },
+    "PROCESS_PILLARS": [
+      {
+        "title": "100%-os fióktulajdon",
+        "unit": "százalékban az Öné",
+        "note": "Teljes admin hozzáférés",
+        "value": "Mindig",
+        "text": "Hirdetési fiókjaihoz, pixeleihez és kreatív anyagaihoz mindvégig teljes körű adminisztrátori hozzáféréssel rendelkezik."
+      },
+      {
+        "title": "Heti Loom-videós beszámolók",
+        "unit": "videó hetente",
+        "note": "Loom-áttekintés",
+        "value": "Hetente",
+        "text": "Médiavásárlója minden héten őszinte videós áttekintést készít a mutatókról és a következő tesztekről."
+      },
+      {
+        "title": "7 napos kreatív sprintek",
+        "unit": "nap sprintenként",
+        "note": "Friss kreatív minden",
+        "value": "7 nap",
+        "text": "Folyamatos kreatív fejlesztés: új szögek, hookok és formátumok 7 naponta."
+      },
+      {
+        "title": "Dedikált senior vásárló",
+        "unit": "senior vásárló a fiókján",
+        "note": "Nincs junioroknak átadás",
+        "value": "1:1",
+        "text": "Egy senior médiavásárló felel a fiókjáért az elejétől a végéig. Nincs junioroknak átadás, és nincsenek közvetítő ügyfélmenedzserek."
+      },
+      {
+        "title": "Nincs hosszú kötöttség",
+        "unit": "hónap kötöttség",
+        "note": "Gördülő megállapodás",
+        "value": "30 nap",
+        "text": "Nincs 12 hónapos kötöttség. 30 napos gördülő megállapodásokkal dolgozunk, és minden hónapban újra kiérdemeljük a bizalmát."
+      }
+    ],
+    "PROCESS_STEPS": [
+      {
+        "timing": "1–3. nap",
+        "title": "Audit és feltárás",
+        "summary": "Megtaláljuk, hol szivárog a keret, és hol rejtőzik skálázási lehetőség.",
+        "deliverable": "24 pontos audit és növekedési ütemterv",
+        "outcome": "20–35% elpazarolt költés feltárása",
+        "points": [
+          "Pazarló költések és pixelállapot auditja",
+          "Összesített CAC és nullszaldós ROAS modell",
+          "Versenytársak kreatívjainak elemzése",
+          "Hozzáférés meghívással, soha jelszóval"
+        ],
+        "description": "Elemezzük korábbi költéseit, pixelállapotát, CAC-benchmarkjait és kreatív előzményeit, hogy pontosan meghatározzuk, hol pazarlódik a keret, és hol van azonnali skálázási potenciál."
+      },
+      {
+        "timing": "4–5. nap",
+        "title": "Stratégia és architektúra",
+        "summary": "Teljes tölcséres struktúra az Ön egységgazdaságtanára építve.",
+        "deliverable": "Többplatformos növekedési térkép",
+        "outcome": "Élő kampányok 3–5 munkanapon belül",
+        "points": [
+          "Teljes tölcséres struktúra Metán és Google-ön",
+          "Közönségkizárások és ajánlati szögek",
+          "Árréshez igazított tesztkeretek",
+          "Shopify-, HubSpot- és CRM-szinkron tervezve"
+        ],
+        "description": "Teljes tölcséres kampánystruktúrákat tervezünk Metán és Google-ön, közönségkizárásokkal, egyedi ajánlati szögekkel és az Ön egységgazdaságtanához igazított tesztkeretekkel."
+      },
+      {
+        "timing": "Heti sprintek",
+        "title": "Indítás és jelellenőrzés",
+        "summary": "Élesítés megbízható szerveroldali méréssel.",
+        "deliverable": "Cloudflare CAPI + GTM szerverkonténer",
+        "outcome": "99.4%-os eseményegyezési arány",
+        "points": [
+          "Szerveroldali CAPI Metához és Google-höz",
+          "Eseménydeduplikáció, EMQ 9.0+",
+          "7 napos sprintek: 3 hook × 2 törzs × 2 CTA",
+          "3 másodperces figyelemre tervezett hookok"
+        ],
+        "description": "Minden kampány first-party CAPI szervermérés mellett indul, 100%-os jelpontossággal ellenőrizve. Jól konvertáló kreatív szögeket vetünk be, és gyűjtjük az algoritmus számára szükséges adatokat."
+      },
+      {
+        "timing": "Folyamatos",
+        "title": "Skálázás, optimalizálás és riport",
+        "summary": "Gyengék le, nyerők fel, heti riport közérthetően.",
+        "deliverable": "Heti Loom-auditok + Slack-portál",
+        "outcome": "3x hosszabb kreatív élettartam",
+        "points": [
+          "Keretnövelés 15–20%-os lépésekben",
+          "Fáradás-leállítók korán kiszűrik a gyengéket",
+          "Licitkorlátok és negatív kulcsszavak a Google-ön",
+          "10 perces Loom a nyers számokról"
+        ],
+        "description": "A veszteséges hirdetéscsoportokat gyorsan leállítjuk, a nyerő hookokra rátesszük a hangsúlyt, és heti Loom-videós áttekintéseket adunk átlátható, szakzsargonmentes mutatókkal."
+      }
+    ],
+    "PROOF": {
+      "eyebrow": "Auditált teljesítmény",
+      "heading": "Dokumentált eredmények",
+      "headingMuted": "ügyfélfiókokban.",
+      "copy": "Minden kampány az ügyfél saját hirdetési fiókjában fut, így az alábbi számokat ő maga is látja.",
+      "challengeLabel": "Kihívás",
+      "solutionLabel": "Megoldás",
+      "filters": [
+        "Összes",
+        "DTC e-kereskedelem",
+        "B2B leadgenerálás",
+        "Fogyasztói márkák"
+      ],
+      "cta": "Ingyenes fiókauditot kérek",
+      "ownership": "Minden adat, pixel, konverzió és kreatív az Ön tulajdonában marad."
+    },
+    "ROI": {
+      "eyebrow": "ROI-szimulátor",
+      "heading": "Tervezze meg a hozamot",
+      "headingMuted": "rejtett felár nélkül.",
+      "copy": "Adja meg a havi keretet és a cél-ROAS-t, és nézze meg a várható árbevételt, az árrésnövekedést, valamint hogy mennyit spórol a havi $300-os fix díj egy 15%-os ügynökségi díjhoz képest.",
+      "roas": {
+        "marks": [
+          "2.5x nullszaldó",
+          "4.2x Adocial-átlag",
+          "6.0x erős skála"
+        ]
+      },
+      "cta": "Tervezzük meg WhatsAppon",
+      "note": "Az előrejelzések szemléltető jellegűek, nem garantálnak eredményt."
+    },
+    "SERVICES": [
+      {
+        "number": "01 / META",
+        "title": "Meta Ads-kezelés",
+        "description": "Érje el a megfelelő embereket Facebookon és Instagramon átgondolt célzással, kreatív kísérletezéssel és üzleti céljaira épülő kampányokkal.",
+        "summary": "Teljes tölcséres kampánytervezés, dinamikus kreatívtesztelés, erős szándékú közönségszegmentálás és algoritmikus skálázás a Meta ökoszisztémájában.",
+        "linkLabel": "Meta Ads részletei",
+        "tags": [
+          "Teljes tölcséres tervezés",
+          "Dinamikus kreatívteszt",
+          "Közönségszegmentálás"
+        ],
+        "points": [
+          "Teljes tölcséres közönségszegmentálás",
+          "Dinamikus kreatívtesztek: hook, törzs és CTA",
+          "Fáradás-leállítók és keretütemezés",
+          "Natív 9:16-os Reels- és UGC-keretrendszerek"
+        ],
+        "stats": [
+          {
+            "value": "4.6x",
+            "label": "Átl. ROAS"
+          },
+          {
+            "label": "Hookok × szögek sprintenként"
+          }
+        ]
+      },
+      {
+        "number": "02 / SEARCH",
+        "title": "Google Ads-kezelés",
+        "description": "Találkozzon az ügyfelekkel, amikor erős a vásárlási szándék: fókuszált keresési kampányokkal, okosabb kulcsszódöntésekkel, valamint folyamatos licit- és landingoldal-optimalizálással.",
+        "summary": "Erős szándékú keresések megszerzése, negatív kulcsszavas finomhangolás, Smart Bidding-összehangolás és leadszerzésre tervezett kereskedelmi közönségfeedek.",
+        "linkLabel": "Google Ads részletei",
+        "tags": [
+          "Erős szándékú keresés",
+          "Negatív kulcsszavak",
+          "Smart Bidding"
+        ],
+        "points": [
+          "Negatív kulcsszavas finomhangolás, tág egyezéses pazarlás nélkül",
+          "Pontos egyezésű szintek a szemét lekérdezések ellen",
+          "Performance Max a Keresésben, Térképen és YouTube-on",
+          "Smart Bidding cél-CPA-ra és cél-ROAS-ra"
+        ],
+        "stats": [
+          {
+            "label": "Pontos egyezésű minőségi mutató"
+          },
+          {
+            "label": "Szemét lekérdezésekre költve"
+          }
+        ]
+      },
+      {
+        "number": "03 / INTELLIGENCE",
+        "title": "Mérés és optimalizálás",
+        "description": "Értse meg, mi működik, világos méréssel, hasznos riportokkal, strukturált tesztekkel és adatokra épülő gyakorlati következő lépésekkel.",
+        "summary": "Szerveroldali Conversion API bevezetése, több érintési pontos eseményellenőrzés, nulla iOS-adatvesztés és strukturált tesztelés adatvezérelt keretdöntésekhez.",
+        "linkLabel": "Optimalizálás részletei",
+        "tags": [
+          "Szerveroldali CAPI",
+          "Többpontos ellenőrzés",
+          "Strukturált tesztelés"
+        ],
+        "points": [
+          "First-party szervertokenek a reklámblokkolókon és iOS-en túl",
+          "Többpontos deduplikáció, dupla számolás nélkül",
+          "Shopify-, HubSpot- és CRM-offline események",
+          "Heti Loom-auditok az Ön fiókjából"
+        ],
+        "stats": [
+          {
+            "label": "Eseményegyezési minőség"
+          },
+          {
+            "value": "38ms",
+            "label": "Szerveroldali CAPI-késleltetés"
+          }
+        ]
+      }
+    ],
+    "SERVICES_CTA": {
+      "eyebrow": "Kezdjük el",
+      "headingLead": "Készen áll",
+      "headingAccent": "skálázni",
+      "headingTail": "hirdetési keretét?",
+      "copy": "Ha mérhető növekedést szeretne, saját tulajdonú fiókkal és egy hetente beszámoló csapattal, jó helyen jár.",
+      "cta": {
+        "label": "30 perces hívás foglalása"
+      },
+      "kicker": [
+        "30 napos gördülő feltételek",
+        "Nulla felár a költésen",
+        "A hirdetési fiók az Öné"
+      ]
+    },
+    "SERVICES_INTRO": {
+      "eyebrow": "Amit csinálunk",
+      "heading": "A jó hirdetés nem szerencse.",
+      "headingAccent": "Tudatosan épül.",
+      "copy": "Az első kattintástól az értékes konverzióig a stratégiát, a kreatívtesztelést és a mérést egyesítjük, hogy minden döntés megfontoltabb legyen."
+    },
+    "SERVICES_PAGE": {
+      "eyebrow": "Szolgáltatások",
+      "heading": "Három szolgáltatás.",
+      "headingMuted": "Egy növekedési rendszer.",
+      "copy": "Meta, Google és szerveroldali mérés, egyetlen tervként, ugyanattól a csapattól.",
+      "cta": "Hívás foglalása",
+      "clientsCta": {
+        "title": "Nem biztos benne, mi illik Önhöz?",
+        "text": "Meséljen vállalkozásáról. Őszintén megmondjuk, van-e értelme a fizetett hirdetésnek."
+      }
+    },
+    "SERVICE_SHOWCASE": {
+      "meta": {
+        "inputs": [
+          "Facebook",
+          "Instagram",
+          "Audience Network"
+        ],
+        "result": "Egy Advantage+ terv"
+      },
+      "google": {
+        "badge": "+422% demó",
+        "source": "LedgerPulse Global · Google Keresés"
+      },
+      "tracking": {
+        "badge": "4.4x összesített ROAS",
+        "source": "Nordic Home & Decor · szerveroldali CAPI"
+      },
+      "reporting": {
+        "title": "Riport és skálázás",
+        "description": "Minden szolgáltatás ugyanoda fut ki: egy öt perc alatt átolvasható heti riport, és egy világos döntés arról, hová menjen a következő dollár.",
+        "tags": [
+          "Heti átlátható riportok",
+          "Keretátcsoportosítási döntések",
+          "Csak a bizonyítottat skálázzuk"
+        ],
+        "rows": [
+          {
+            "label": "Havi költés"
+          },
+          {
+            "label": "Összesített ROAS"
+          },
+          {
+            "label": "Havi árbevétel"
+          }
+        ],
+        "source": "Nordic Home & Decor · 90 nap"
+      }
+    },
+    "SITE_META": {
+      "name": "Adocial",
+      "title": "Adocial — Hirdetési keretből okosabb növekedés",
+      "tagline": "Teljesítményalapú hirdetés ambiciózus vállalkozásoknak",
+      "description": "Az Adocial segít az ambiciózus vállalkozásoknak az USA-ban, az Egyesült Királyságban, Kanadában, Ausztráliában és nemzetközi piacokon minősített leadeket szerezni és növelni a bevételt stratégiai Meta- és Google-hirdetésekkel.",
+      "ogDescription": "Stratégiai, teljesítményközpontú hirdetés ambiciózus vállalkozásoknak az USA-ban, az Egyesült Királyságban, Kanadában és Ausztráliában.",
+      "keywords": [
+        "Adocial",
+        "Adocial.com",
+        "Teljesítményalapú hirdetési ügynökség",
+        "Meta Ads-kezelés",
+        "Google Ads-kezelés",
+        "Fizetett hirdetési ügynökség USA",
+        "Facebook-hirdetések UK Kanada Ausztrália",
+        "Konverzióoptimalizálás",
+        "Szerveroldali CAPI"
+      ]
+    },
+    "STRATEGY": {
+      "eyebrow": "Az Adocial különbség",
+      "heading": "Minden kattintásnak története van.",
+      "headingAccent": "Értsük meg.",
+      "copy": "A hirdetés akkor működik a legjobban, ha minden elem összekapcsolódik: világos ajánlat, megfelelő közönség, hasznos landingélmény és tanulást segítő mérés.",
+      "coreLabel": "Növekedési rendszer",
+      "nodes": [
+        {
+          "title": "Közönség",
+          "text": "Céltudatos elérés"
+        },
+        {
+          "title": "Kampányok",
+          "text": "Tesztelés és tanulás"
+        },
+        {
+          "title": "Mérés",
+          "text": "Ami számít"
+        },
+        {
+          "title": "Optimalizálás",
+          "text": "Fejlesztés belátással"
+        }
+      ],
+      "features": [
+        {
+          "title": "Stratégia a költés előtt",
+          "text": "Üzleti célokból és vásárlói szándékból indulunk, nem sablonkampányból."
+        },
+        {
+          "title": "Mérje, ami számít",
+          "text": "Valódi konverziókra és átlátható riportokra fókuszálunk, nem csak hiúsági mutatókra."
+        },
+        {
+          "title": "Folyamatos tanulás és fejlődés",
+          "text": "Strukturált tesztekkel és rendszeres áttekintésekkel megalapozottabb döntéseket hozunk."
+        }
+      ]
+    }
+  }
+}

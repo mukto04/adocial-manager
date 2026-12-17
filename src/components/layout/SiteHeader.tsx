@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { MenuPreview } from "@/components/layout/MenuPreview";
-import { CONTACT, MOBILE_DRAWER_LINKS, SITE_META } from "@/data/siteData";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import { useSiteData } from "@/i18n/site-data";
 import { cn } from "@/lib/utils";
 
 /*
@@ -31,6 +32,8 @@ function MenuGlyph({ open }: { open: boolean }) {
 }
 
 export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
+  const t = useTranslations("ui.SiteHeader");
+  const { CONTACT, MOBILE_DRAWER_LINKS, SITE_META } = useSiteData();
   const [open, setOpen] = useState(false);
   // Menu preview images load on first intent (hover/focus/open), not on every page load.
   const [previewReady, setPreviewReady] = useState(false);
@@ -133,7 +136,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
         aria-hidden="true"
         onClick={close}
         className={cn(
-          "fixed inset-0 z-[90] bg-ink/45 transition-opacity duration-500",
+          "fixed inset-0 z-[90] bg-night/45 transition-opacity duration-500",
           open ? "opacity-100" : "pointer-events-none opacity-0",
         )}
       />
@@ -143,20 +146,20 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           ref={panelRef}
           role={open ? "dialog" : undefined}
           aria-modal={open || undefined}
-          aria-label={open ? "Site navigation" : undefined}
+          aria-label={open ? t("siteNavigation") : undefined}
           className={cn(
-            "pointer-events-auto mx-auto w-full border bg-white transition-[max-width,padding,border-radius,box-shadow,border-color,background-color] duration-[650ms] motion-reduce:transition-none",
+            "pointer-events-auto mx-auto w-full border bg-paper transition-[max-width,padding,border-radius,box-shadow,border-color,background-color] duration-[650ms] motion-reduce:transition-none",
             EASE,
             open
               ? "max-w-[1120px] max-h-[calc(100svh-24px)] overflow-y-auto overscroll-contain rounded-[20px] border-transparent p-5 md:p-7 shadow-[0_40px_80px_-30px_rgba(11,22,51,0.45)]"
-              : "max-w-[400px] rounded-[16px] border-line bg-white/90 px-4 py-1.5 backdrop-blur-md shadow-[0_12px_32px_-20px_rgba(11,22,51,0.35)]",
+              : "max-w-[400px] rounded-[16px] border-line bg-paper/90 px-4 py-1.5 backdrop-blur-md shadow-[0_12px_32px_-20px_rgba(11,22,51,0.35)]",
           )}
         >
           {/* Top row: stays put, stretches with the bar */}
           <div className="grid grid-cols-[1fr_auto_1fr] items-center">
             <Link
               href="/"
-              aria-label="Adocial home"
+              aria-label={t("home")}
               onClick={close}
               className="justify-self-start inline-flex items-center rounded-lg"
             >
@@ -175,9 +178,11 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 width={300}
                 height={78}
                 priority
-                className="h-[22px] md:h-6 w-auto object-contain"
+                className="h-[22px] md:h-6 w-auto object-contain dark:brightness-[1.35]"
               />
             </Link>
+            <div className="justify-self-end -me-2 flex items-center gap-0.5">
+            <ThemeToggle />
             <button
               ref={toggleRef}
               type="button"
@@ -187,13 +192,14 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               }}
               onPointerEnter={warm}
               onFocus={warm}
-              aria-label={open ? "Close menu" : "Open menu"}
+              aria-label={open ? t("closeMenu") : t("openMenu")}
               aria-expanded={open}
               aria-controls="site-menu"
-              className="justify-self-end -mr-2 inline-flex h-10 w-10 items-center justify-center rounded-[10px] text-ink transition-colors hover:bg-surface cursor-pointer"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-[10px] text-ink transition-colors hover:bg-surface cursor-pointer"
             >
               <MenuGlyph open={open} />
             </button>
+            </div>
           </div>
 
           {/* Expanding body: grid-rows 0fr → 1fr animates to content height */}
@@ -211,7 +217,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                  * current page): it sits on a soft pill with an arrow; the others
                  * step back to muted ink. No dividers.
                  */}
-                <nav aria-label="Primary navigation">
+                <nav aria-label={t("primaryNavigation")}>
                   <ul ref={listRef} className="relative -mx-4 flex flex-col gap-1">
                     {/* One shared highlight (pill + arrow) that glides to the lit row. */}
                     <span
@@ -224,7 +230,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                       style={hl ? { transform: `translateY(${hl.top}px)`, height: hl.height } : undefined}
                     >
                       <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-strong text-white">
-                        <ArrowUpRight className="h-4 w-4" />
+                        <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" />
                       </span>
                     </span>
                     {MOBILE_DRAWER_LINKS.map((item, i) => {
@@ -240,7 +246,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                             onFocus={() => setPreview(item.href)}
                             aria-current={active ? "page" : undefined}
                             data-href={item.href}
-                            className="relative flex items-center gap-4 rounded-[18px] py-2.5 pl-4 pr-16 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                            className="relative flex items-center gap-4 rounded-[18px] py-2.5 ps-4 pe-16 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
                           >
                             <span
                               className={cn(
@@ -251,7 +257,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                             >
                               {item.label}
                               {active && (
-                                <span className="ml-3 inline-block h-2 w-2 -translate-y-1 rounded-full bg-brand align-middle" aria-hidden="true" />
+                                <span className="ms-3 inline-block h-2 w-2 -translate-y-1 rounded-full bg-brand align-middle" aria-hidden="true" />
                               )}
                             </span>
                           </Link>
@@ -283,7 +289,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                     onClick={close}
                     className="inline-flex items-center gap-2 transition-colors hover:text-ink"
                   >
-                    Let’s talk
+                    {t("letsTalk")}
                     <span className="h-2 w-2 rounded-full bg-brand" aria-hidden="true" />
                   </Link>
                 </div>

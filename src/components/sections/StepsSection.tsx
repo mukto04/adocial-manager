@@ -1,17 +1,20 @@
-import { PROCESS_STEPS } from "@/data/siteData";
+import { useTranslations } from "next-intl";
+import { useSiteData, type SiteData } from "@/i18n/site-data";
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { cn } from "@/lib/utils";
 
 export function StepsSection() {
+  const { PROCESS_STEPS } = useSiteData();
+  const t = useTranslations("ui.StepsSection");
   return (
-    <section className="w-full bg-white py-[80px] px-5 md:px-[30px] 2xl:px-0">
+    <section className="w-full bg-paper py-[80px] px-5 md:px-[30px] 2xl:px-0">
       <div className="mx-auto max-w-[1320px]">
         <Reveal className="mb-14 md:mb-16">
           <SectionHeading
-            eyebrow="Live execution pipeline"
-            heading="From audit to scale."
+            eyebrow={t("eyebrow")}
+            heading={t("heading")}
           />
         </Reveal>
 
@@ -26,7 +29,8 @@ export function StepsSection() {
   );
 }
 
-function StepColumn({ step, idx }: { step: (typeof PROCESS_STEPS)[number]; idx: number }) {
+function StepColumn({ step, idx }: { step: SiteData["PROCESS_STEPS"][number]; idx: number }) {
+  const t = useTranslations("ui.StepsSection");
   const offset = idx % 2 === 1; // every second column drops down on desktop
   return (
     <>
@@ -54,8 +58,8 @@ function StepColumn({ step, idx }: { step: (typeof PROCESS_STEPS)[number]; idx: 
                 {step.number}
               </span>
               <div className="relative">
-                <p className="type-caption font-semibold uppercase tracking-[0.08em] text-brand-strong">
-                  Deliverable
+                <p className="type-caption font-semibold uppercase tracking-[0.08em] text-brand-ink">
+                  {t("deliverable")}
                 </p>
                 <p className="mt-1 type-body-medium text-ink">{step.deliverable}</p>
               </div>

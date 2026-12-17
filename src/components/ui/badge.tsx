@@ -7,7 +7,7 @@ const badgeVariants = cva(
   {
     variants: {
       variant: {
-        pill: "gap-2 bg-white border border-line rounded-full px-4 py-1.5 type-label-medium text-brand-strong",
+        pill: "gap-2 bg-paper border border-line rounded-full px-4 py-1.5 type-label-medium text-brand-ink",
         step: "bg-brand-strong text-white type-step rounded-[6px] px-2.5 py-1.5",
         tag: "bg-surface border border-line rounded-full px-3.5 py-1 type-label text-ink-secondary",
       },

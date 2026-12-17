@@ -86,7 +86,7 @@ function Book({
       // Never narrower than 15rem so labels fit on phones; never wider than the panel.
       style={{ width: `max(${pile.width}%, 15rem)`, translate: `${pile.x}px 0` }}
       className={cn(
-        "flex h-[46px] max-w-full items-center justify-between gap-4 rounded-[3px] px-5 will-change-transform md:h-[50px]",
+        "flex min-h-[46px] max-w-full items-center justify-between gap-4 rounded-[3px] px-5 py-2 will-change-transform md:min-h-[50px]",
         className,
       )}
     >
@@ -117,7 +117,7 @@ export function BookShelf({
   const shared = { count, play, reduce, delay };
 
   return (
-    <div ref={ref} className={cn("relative h-[280px] overflow-hidden rounded-[18px] bg-ink md:h-[300px]", className)}>
+    <div ref={ref} className={cn("relative h-[280px] overflow-hidden rounded-[18px] bg-night md:h-[300px]", className)}>
       <Image
         src="/images/patterns/insights-stripes.webp"
         alt=""
@@ -127,19 +127,19 @@ export function BookShelf({
         style={{ objectPosition: backdrop }}
       />
       {/* Darken the artwork, most of all at the floor where the pile sits. */}
-      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-ink/35 via-ink/50 to-ink/75" />
+      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-night/35 via-night/50 to-night/75" />
       <div className="absolute inset-x-0 bottom-0 flex flex-col items-center px-6 pb-6">
-        <Book as={m.div} slot={0} id={labelId} className="bg-white text-ink shadow-[0_12px_24px_-10px_rgba(0,0,0,0.8)]" {...shared}>
-          <span className="truncate type-body-medium">{label}</span>
-          <span aria-hidden="true" className="shrink-0 type-label-medium text-brand-strong">
+        <Book as={m.div} slot={0} id={labelId} className="bg-paper text-ink shadow-[0_12px_24px_-10px_rgba(0,0,0,0.8)]" {...shared}>
+          <span className="min-w-0 text-balance break-words leading-tight type-body-medium">{label}</span>
+          <span aria-hidden="true" className="shrink-0 type-label-medium text-brand-ink">
             &amp;
           </span>
         </Book>
         <ol aria-labelledby={labelId} className="flex w-full flex-col items-center">
           {steps.map((step, i) => (
-            <Book key={step} as={m.li} slot={i + 1} className="bg-ink text-brand-tint ring-1 ring-inset ring-white/15 shadow-[0_12px_24px_-10px_rgba(0,0,0,0.8)]" {...shared}>
-              <span className="truncate type-body-medium">{step}</span>
-              <span className="shrink-0 type-label-medium text-brand-tint/70">0{i + 1}</span>
+            <Book key={step} as={m.li} slot={i + 1} className="bg-night text-night-tint ring-1 ring-inset ring-white/15 shadow-[0_12px_24px_-10px_rgba(0,0,0,0.8)]" {...shared}>
+              <span className="min-w-0 text-balance break-words leading-tight type-body-medium">{step}</span>
+              <span className="shrink-0 type-label-medium text-night-tint/70">0{i + 1}</span>
             </Book>
           ))}
         </ol>

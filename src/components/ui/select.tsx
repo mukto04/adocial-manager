@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import * as SelectPrimitive from "@radix-ui/react-select";
-import { Check, ChevronDown } from "lucide-react";
+import { Check, ChevronDown, ChevronUp } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const Select = SelectPrimitive.Root;
@@ -16,7 +16,7 @@ const SelectTrigger = React.forwardRef<
   <SelectPrimitive.Trigger
     ref={ref}
     className={cn(
-      "flex h-[56px] w-full items-center justify-between rounded-[12px] bg-white border border-line-strong px-4 py-4 type-body text-ink data-[placeholder]:text-ink-secondary transition-colors focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/30 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer",
+      "flex h-[56px] w-full items-center justify-between rounded-[12px] bg-paper border border-line-strong px-4 py-4 type-body text-ink data-[placeholder]:text-ink-secondary transition-colors focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/30 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer",
       className
     )}
     {...props}
@@ -37,7 +37,7 @@ const SelectContent = React.forwardRef<
     <SelectPrimitive.Content
       ref={ref}
       className={cn(
-        "relative z-50 max-h-96 min-w-[8rem] overflow-hidden rounded-[12px] border border-line bg-white text-ink shadow-[0_20px_50px_-20px_rgba(11,22,51,0.35)]",
+        "relative z-50 flex max-h-[min(24rem,var(--radix-select-content-available-height))] min-w-[8rem] flex-col overflow-hidden rounded-[12px] border border-line bg-paper text-ink shadow-[0_20px_50px_-20px_rgba(11,22,51,0.35)]",
         position === "popper" &&
           "data-[side=bottom]:translate-y-1 data-[side=top]:-translate-y-1",
         className
@@ -45,15 +45,22 @@ const SelectContent = React.forwardRef<
       position={position}
       {...props}
     >
+      <SelectPrimitive.ScrollUpButton className="flex cursor-default items-center justify-center border-b border-line/60 py-1 text-ink-muted">
+        <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />
+      </SelectPrimitive.ScrollUpButton>
       <SelectPrimitive.Viewport
+        data-lenis-prevent=""
         className={cn(
-          "p-1",
+          "min-h-0 flex-1 overflow-y-auto overscroll-contain p-1",
           position === "popper" &&
-            "h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]"
+            "min-h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]"
         )}
       >
         {children}
       </SelectPrimitive.Viewport>
+      <SelectPrimitive.ScrollDownButton className="flex cursor-default items-center justify-center border-t border-line/60 py-1 text-ink-muted">
+        <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
+      </SelectPrimitive.ScrollDownButton>
     </SelectPrimitive.Content>
   </SelectPrimitive.Portal>
 ));
@@ -66,14 +73,14 @@ const SelectItem = React.forwardRef<
   <SelectPrimitive.Item
     ref={ref}
     className={cn(
-      "relative flex w-full cursor-pointer select-none items-center rounded-[8px] py-2.5 pl-3 pr-8 type-body-sm text-ink outline-none focus:bg-surface-strong focus:text-ink data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
+      "relative flex w-full cursor-pointer select-none items-center rounded-[8px] py-2.5 ps-3 pe-8 type-body-sm text-ink outline-none focus:bg-surface-strong focus:text-ink data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
       className
     )}
     {...props}
   >
-    <span className="absolute right-2 flex h-3.5 w-3.5 items-center justify-center">
+    <span className="absolute end-2 flex h-3.5 w-3.5 items-center justify-center">
       <SelectPrimitive.ItemIndicator>
-        <Check className="h-4 w-4 text-brand-strong" />
+        <Check className="h-4 w-4 text-brand-ink" />
       </SelectPrimitive.ItemIndicator>
     </span>
     <SelectPrimitive.ItemText>{children}</SelectPrimitive.ItemText>
