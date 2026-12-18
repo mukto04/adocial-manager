@@ -68,7 +68,7 @@ export function ServiceRows() {
                 <div className="flex items-center justify-between gap-3">
                   <span className="font-display text-figure-sm leading-none text-brand-ink">0{i + 1}</span>
                   {/* Same shiny pill as the landing hero eyebrow: glass, brand shadow, light sweep. */}
-                  <span className="eyebrow-sheen relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-paper bg-gradient-to-b from-paper to-brand-tint-soft py-1.5 pr-4 pl-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint dark:border-line-strong dark:shadow-[0_8px_24px_-12px_rgba(26,69,184,0.45),inset_0_1px_0_rgba(255,255,255,0.14)]">
+                  <span className="eyebrow-sheen relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-paper bg-gradient-to-b from-paper to-brand-tint-soft py-1.5 pr-4 pl-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint dark:border-line-strong dark:shadow-[0_8px_24px_-12px_rgba(50,130,254,0.35),inset_0_1px_0_rgba(255,255,255,0.14)]">
                     <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
                       <span className="absolute inset-0 rounded-full bg-brand opacity-40 blur-[3px]" />
                       <span className="relative h-2 w-2 rounded-full bg-brand" />

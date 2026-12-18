@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Nyelv"
+      "label": "Nyelv",
+      "search": "Nyelv keresése",
+      "clear": "Keresés törlése",
+      "empty": "Nem található nyelv"
     },
     "ApproachSection": {
       "cta": "Ingyenes stratégiai hívás"
@@ -137,6 +140,7 @@
       "letsTalk": "Beszéljünk"
     },
     "ThemeToggle": {
+      "group": "Téma",
       "light": "Világos",
       "dark": "Sötét",
       "system": "Rendszer",

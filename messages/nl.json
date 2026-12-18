@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Taal"
+      "label": "Taal",
+      "search": "Taal zoeken",
+      "clear": "Zoekopdracht wissen",
+      "empty": "Geen taal gevonden"
     },
     "ApproachSection": {
       "cta": "Plan een gratis strategiegesprek"
@@ -137,6 +140,7 @@
       "letsTalk": "Laten we praten"
     },
     "ThemeToggle": {
+      "group": "Thema",
       "light": "Licht",
       "dark": "Donker",
       "system": "Systeem",

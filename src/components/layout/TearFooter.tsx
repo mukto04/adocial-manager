@@ -1,14 +1,14 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import PushpinTearFooter from "@/components/ui/pushpin-tear-footer";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useSiteData } from "@/i18n/site-data";
+import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
+import { ThemeSwitch } from "@/components/layout/ThemeToggle";
 
-const LanguageSwitcher = dynamic(() => import("@/components/layout/LanguageSwitcher").then((m) => m.LanguageSwitcher));
 
 /**
  * Adocial's footer panel: the pushpin tear poster on brand-blue stock.
@@ -36,9 +36,9 @@ export function TearFooter() {
           <Image src="/images/logo/favicon.png" alt="" width={100} height={84} />
         </span>
       }
-      sheet="#275feb"
-      paper={dark ? "#0e1527" : "#f6f7f9"}
-      paperInk={dark ? "#e8edf7" : "#0b1633"}
+      sheet={dark ? "#3282fe" : "#275feb"}
+      paper={dark ? "#0e0e11" : "#f6f7f9"}
+      paperInk={dark ? "#f4f4f5" : "#0b1633"}
       seed={11}
       fontSans="var(--font-sans)"
       email={CONTACT.email}
@@ -74,6 +74,7 @@ export function TearFooter() {
       ]}
       copyright={t("copyright", { year })}
       footExtra={<LanguageSwitcher />}
+      footEnd={<ThemeSwitch />}
       credit={FOOTER.tagline}
       handle={{ label: t("bookCall"), href: "/contact" }}
     />

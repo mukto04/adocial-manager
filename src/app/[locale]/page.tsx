@@ -68,7 +68,9 @@ export default async function HomePage({
         </Suspense>
       </main>
       <Suspense>
-        <HydrateOnVisible className="below-fold-cv">
+        {/* No content-visibility here: its 900px guess differs from the footer's real
+            viewport height, so the page end would shift as it rendered. */}
+        <HydrateOnVisible>
           <SiteFooter cta={false} />
         </HydrateOnVisible>
       </Suspense>

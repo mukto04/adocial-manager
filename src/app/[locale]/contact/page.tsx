@@ -113,7 +113,7 @@ export default function ContactPage() {
                   const body = (
                     <>
                       <div className="flex items-start gap-4">
-                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-ink ring-1 ring-inset ring-brand/20 transition-colors duration-300 dark:bg-[#1b2e5e] dark:text-[#a8c2ff] dark:ring-brand/40 group-hover:bg-brand group-hover:text-white group-hover:ring-brand">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-ink ring-1 ring-inset ring-brand/20 transition-colors duration-300 dark:ring-brand/40 group-hover:bg-brand group-hover:text-white group-hover:ring-brand">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
                         <div className="min-w-0 flex-1 pe-12">

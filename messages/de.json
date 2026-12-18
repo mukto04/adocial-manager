@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Sprache"
+      "label": "Sprache",
+      "search": "Sprache suchen",
+      "clear": "Suche löschen",
+      "empty": "Keine Sprache gefunden"
     },
     "ApproachSection": {
       "cta": "Kostenloses Strategiegespräch buchen"
@@ -137,6 +140,7 @@
       "letsTalk": "Kontakt"
     },
     "ThemeToggle": {
+      "group": "Design",
       "light": "Hell",
       "dark": "Dunkel",
       "system": "System",

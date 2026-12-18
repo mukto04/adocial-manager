@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Language"
+      "label": "Language",
+      "search": "Search languages",
+      "clear": "Clear search",
+      "empty": "No language found"
     },
     "ApproachSection": {
       "cta": "Book a free strategy call"
@@ -137,6 +140,7 @@
       "letsTalk": "Let’s talk"
     },
     "ThemeToggle": {
+      "group": "Theme",
       "light": "Light",
       "dark": "Dark",
       "system": "System",

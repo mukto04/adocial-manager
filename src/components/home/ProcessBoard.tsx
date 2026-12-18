@@ -116,7 +116,7 @@ function SignalRing() {
           }}
         />
       </div>
-      <div className="relative h-[166px] w-[166px] rounded-full bg-paper dark:shadow-[0_0_44px_-14px_rgba(39,95,235,0.3)]">
+      <div className="relative h-[166px] w-[166px] rounded-full bg-paper dark:shadow-[0_0_44px_-14px_rgba(50,130,254,0.3)]">
 
         <svg viewBox="0 0 166 166" className="absolute inset-0" aria-hidden="true">
           <circle cx="83" cy="83" r={R} fill="none" stroke="var(--line)" strokeWidth="8" />
@@ -193,10 +193,10 @@ function StageAvatars() {
               transition={{ type: "spring", stiffness: 380, damping: 28 }}
               style={{ left: i * step, width: AVATAR, height: AVATAR, zIndex: on ? 20 : 10 - Math.abs(i - active) }}
               className={cn(
-                "absolute top-0 overflow-hidden rounded-full border-4 border-paper bg-paper transition-shadow duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:bg-[radial-gradient(circle_at_35%_28%,#1f3059_0%,#121c33_82%)]",
+                "absolute top-0 overflow-hidden rounded-full border-4 border-paper bg-paper transition-shadow duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:bg-[radial-gradient(circle_at_35%_28%,rgba(50,130,254,0.18)_0%,#121215_82%)]",
                 on
-                  ? "shadow-[0_18px_36px_-14px_rgba(11,22,51,0.5)] dark:shadow-[0_20px_38px_-12px_rgba(4,9,22,0.9)] dark:ring-1 dark:ring-brand/45"
-                  : "shadow-[0_12px_28px_-16px_rgba(11,22,51,0.45)] dark:shadow-[0_12px_28px_-14px_rgba(4,9,22,0.75)] dark:ring-1 dark:ring-white/10"
+                  ? "shadow-[0_18px_36px_-14px_rgba(11,22,51,0.5)] dark:shadow-[0_20px_38px_-12px_rgba(0,0,0,0.9)] dark:ring-1 dark:ring-brand/45"
+                  : "shadow-[0_12px_28px_-16px_rgba(11,22,51,0.45)] dark:shadow-[0_12px_28px_-14px_rgba(0,0,0,0.75)] dark:ring-1 dark:ring-white/10"
               )}
             >
               <span className="sr-only">{tag}</span>
@@ -273,11 +273,11 @@ const GLOBE_THEME: GlobeTheme = {
 };
 const GLOBE_THEME_DARK: GlobeTheme = {
   ground: "transparent",
-  land: "#b4bdd0",
-  arc: "#6f97ff",
-  glow: "rgb(111 151 255 / 0.14)",
-  text: "#8fb0ff",
-  muted: "#8e98ad",
+  land: "#d4d4d8",
+  arc: "#4d94ff",
+  glow: "rgb(50 130 254 / 0.14)",
+  text: "#7fb2ff",
+  muted: "#a1a1aa",
 };
 const GLOBE_HUB: Place = { name: "London", lon: -0.13, lat: 51.5 };
 const GLOBE_MARKETS: Place[] = [
@@ -395,7 +395,7 @@ function VideoCard({ index }: { index: number }) {
           type="button"
           onClick={() => setPlaying((p) => !p)}
           aria-label={playing ? t("pauseVideo") : t("playVideo")}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-night text-white transition-colors hover:bg-brand-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-night text-white transition-colors hover:bg-brand-strong dark:hover:bg-brand-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
         >
           {playing ? <Pause className="h-4 w-4" fill="currentColor" /> : <Play className="h-4 w-4" fill="currentColor" />}
         </button>

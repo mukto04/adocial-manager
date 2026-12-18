@@ -157,7 +157,7 @@ export function ProcessSteps() {
                     type="button"
                     onClick={() => go(active + 1)}
                     aria-label={t("next")}
-                    className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-brand text-white transition-colors hover:bg-brand-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+                    className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-brand text-white transition-colors hover:bg-brand-strong dark:hover:bg-brand-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
                   >
                     <ArrowRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
                   </button>

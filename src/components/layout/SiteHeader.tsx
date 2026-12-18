@@ -6,7 +6,6 @@ import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { MenuPreview } from "@/components/layout/MenuPreview";
-import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { useSiteData } from "@/i18n/site-data";
 import { cn } from "@/lib/utils";
 
@@ -183,7 +182,6 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               />
             </Link>
             <div className="justify-self-end -me-2 flex items-center gap-0.5">
-            <ThemeToggle />
             <button
               ref={toggleRef}
               type="button"
@@ -292,7 +290,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                   <Link
                     href="/contact"
                     onClick={close}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 type-label-medium text-white shadow-[0_10px_24px_-12px_rgba(39,95,235,0.65)] transition-colors hover:bg-brand-strong"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 type-label-medium text-white shadow-[0_10px_24px_-12px_rgba(39,95,235,0.65)] transition-colors hover:bg-brand-strong dark:hover:bg-brand-deep"
                   >
                     {t("letsTalk")}
                     <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" aria-hidden="true" />

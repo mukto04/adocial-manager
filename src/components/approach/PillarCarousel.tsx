@@ -215,10 +215,11 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                     {/* Name tag with a cursor-style pointer on xl+ where it hangs off the card's right edge;
                     below xl (< 1280px) keep it a clean rounded pill without the corner horn. */}
                     <div className="relative mt-5 w-fit max-w-full xl:mt-5 xl:-me-[84px] xl:self-end xl:z-10 xl:drop-shadow-[0_12px_20px_rgba(37,99,235,0.28)]">
-                      <svg viewBox="0 0 29 29" className="absolute -top-[5px] -start-[5px] hidden h-[29px] w-[29px] text-brand rtl:-scale-x-100 xl:block" aria-hidden="true">
-                        <path d="M0 0 Q14 0 29 5 L29 29 L5 29 Q0 14 0 0 Z" fill="currentColor" />
+                      {/* Collaborator cursor (Figma-style): arrow sits just above the tag's tight corner. */}
+                      <svg viewBox="0 0 20 22" className="absolute -top-[19px] -start-[17px] hidden h-[22px] w-[20px] text-brand drop-shadow-[0_2px_3px_rgba(0,0,0,0.25)] rtl:-scale-x-100 xl:block" aria-hidden="true">
+                        <path d="M2.2 1.6 18 9.2c.9.43.8 1.75-.16 2.03l-6.3 1.86-2.9 6.02c-.43.9-1.75.78-2.02-.18L1.04 2.86C.83 2.1 1.5 1.26 2.2 1.6Z" fill="currentColor" stroke="white" strokeWidth="1.4" strokeLinejoin="round" />
                       </svg>
-                      <h3 className="relative flex min-h-10 items-center rounded-full bg-brand px-4 py-1.5 type-label-medium text-white xl:h-12 xl:px-5 xl:py-0 xl:whitespace-nowrap">
+                      <h3 className="relative flex min-h-10 items-center rounded-full bg-brand px-4 py-1.5 type-label-medium text-white xl:h-11 xl:rounded-[14px] xl:rounded-ss-[4px] xl:px-5 xl:py-0 xl:whitespace-nowrap">
                         {p.title}
                       </h3>
                     </div>

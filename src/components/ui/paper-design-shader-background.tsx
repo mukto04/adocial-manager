@@ -13,7 +13,7 @@ const MeshGradient = dynamic(
 );
 
 const LIGHT_COLORS = ["#f3f5fa", "#cddcfc", "#eef2fb", "#b3c8f8"];
-const DARK_COLORS = ["#0e1527", "#1a2b57", "#10182b", "#22397a"];
+const DARK_COLORS = ["#09090b", "#0f1a2d", "#121215", "#102440"];
 
 // Interactions that upgrade the static backdrop to the live WebGL mesh.
 const WAKE_EVENTS = ["pointermove", "pointerdown", "touchstart", "wheel", "keydown", "scroll"] as const;
@@ -104,7 +104,7 @@ export function GradientBackground({
         className={cn(
           "absolute inset-0",
           "bg-[radial-gradient(60%_55%_at_8%_18%,#cddcfc_0%,transparent_70%),radial-gradient(55%_50%_at_92%_12%,#b3c8f8_0%,transparent_70%),radial-gradient(60%_55%_at_85%_88%,#cddcfc_0%,transparent_70%),radial-gradient(55%_50%_at_12%_90%,#b3c8f8_0%,transparent_70%)]",
-          "dark:bg-[radial-gradient(60%_55%_at_8%_18%,#1a2b57_0%,transparent_70%),radial-gradient(55%_50%_at_92%_12%,#22397a_0%,transparent_70%),radial-gradient(60%_55%_at_85%_88%,#1a2b57_0%,transparent_70%),radial-gradient(55%_50%_at_12%_90%,#22397a_0%,transparent_70%)]",
+          "dark:bg-[radial-gradient(60%_55%_at_8%_18%,rgba(50,130,254,0.14)_0%,transparent_70%),radial-gradient(55%_50%_at_92%_12%,rgba(50,130,254,0.22)_0%,transparent_70%),radial-gradient(60%_55%_at_85%_88%,rgba(50,130,254,0.14)_0%,transparent_70%),radial-gradient(55%_50%_at_12%_90%,rgba(50,130,254,0.22)_0%,transparent_70%)]",
         )}
       />
       {mountShader && (

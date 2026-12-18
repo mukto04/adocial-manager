@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Язык"
+      "label": "Язык",
+      "search": "Поиск языка",
+      "clear": "Очистить поиск",
+      "empty": "Язык не найден"
     },
     "ApproachSection": {
       "cta": "Бесплатная консультация"
@@ -137,6 +140,7 @@
       "letsTalk": "Обсудить"
     },
     "ThemeToggle": {
+      "group": "Тема",
       "light": "Светлая",
       "dark": "Тёмная",
       "system": "Системная",

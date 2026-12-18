@@ -6,6 +6,7 @@ import { Container } from "@/components/home/primitives";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { useSiteData } from "@/i18n/site-data";
+import { GradientBackground } from "@/components/ui/paper-design-shader-background";
 
 /*
  * Closing CTA with a slow ring of image tiles (motion measured from the
@@ -58,7 +59,9 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
     >
       {afterWhite && <CloudEdge from="white" to="canvas" />}
       <Container>
-        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft px-5 pt-12 pb-8 text-center md:pt-[235px] md:pb-[110px] lg:pt-[280px] lg:pb-[120px] xl:pt-[310px] xl:pb-[130px]">
+        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft dark:bg-background px-5 pt-12 pb-8 text-center md:pt-[235px] md:pb-[110px] lg:pt-[280px] lg:pb-[120px] xl:pt-[310px] xl:pb-[130px]">
+          {/* Dark: same ambient blue mesh as the hero, so the closing CTA bookends the page. */}
+          <GradientBackground className="hidden dark:block" />
           {/* Desktop ring: centred, 16px from the top, clipped by the card. */}
           <div
             aria-hidden="true"
@@ -68,7 +71,7 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
               {tiles.map((src, i) => (
                 <div
                   key={src + i}
-                  className="absolute top-0 left-[45%] aspect-square w-[10%] overflow-hidden rounded-[25%] bg-paper shadow-[0_18px_40px_-24px_rgba(11,22,51,0.45)]"
+                  className="absolute top-0 left-[45%] aspect-square w-[10%] overflow-hidden rounded-[25%] bg-white shadow-[0_18px_40px_-24px_rgba(11,22,51,0.45)]"
                   style={{ transformOrigin: "50% 500%", transform: `rotate(${i * step}deg)` }}
                 >
                   <Image src={src} alt="" width={120} height={120} className="h-full w-full object-cover" />
@@ -143,7 +146,7 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
                     {row.map((src, i) => (
                       <div
                         key={`${rowIdx}-${copy}-${i}`}
-                        className="relative h-[74px] w-[74px] shrink-0 overflow-hidden rounded-[22%] bg-paper shadow-[0_14px_28px_-18px_rgba(11,22,51,0.45)] dark:ring-1 dark:ring-white/10"
+                        className="relative h-[74px] w-[74px] shrink-0 overflow-hidden rounded-[22%] bg-white shadow-[0_14px_28px_-18px_rgba(11,22,51,0.45)] dark:ring-1 dark:ring-white/10"
                       >
                         <Image src={src} alt="" width={74} height={74} className="h-full w-full object-cover" />
                       </div>

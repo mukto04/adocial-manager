@@ -78,17 +78,18 @@ function OrbitItem({ item, index, progress }: { item: Item; index: number; progr
       className="absolute left-1/2 top-1/2 flex w-[100px] md:w-[148px] flex-col items-center text-center will-change-transform"
     >
       <span className="flex h-16 w-16 md:h-[90px] md:w-[90px] items-center justify-center rounded-[18px] md:rounded-[24px] border border-line bg-paper shadow-[0_8px_20px_-14px_rgba(11,22,51,0.2)] [&_svg]:h-8 [&_svg]:w-8 md:[&_svg]:h-11 md:[&_svg]:w-11">
-        {item.image ? (
-          <span className="art-well relative h-11 w-11 rounded-[10px] md:h-16 md:w-16 md:rounded-[14px]">
+        {/* Every icon sits on the same inner well: white in dark mode so logos and art read alike. */}
+        <span className="relative flex h-11 w-11 items-center justify-center rounded-[10px] md:h-16 md:w-16 md:rounded-[14px] dark:bg-white">
+          {item.image ? (
             <Image src={item.image} alt="" width={64} height={64} className="h-full w-full object-contain mix-blend-multiply" />
-          </span>
-        ) : item.platform === "meta" ? (
-          <Image src="/images/platforms/meta.webp" alt="" width={56} height={56} className="h-10 w-10 md:h-14 md:w-14 object-contain" />
-        ) : item.platform ? (
-          <PlatformIcon id={item.platform} />
-        ) : Icon ? (
-          <Icon className="text-brand-ink" strokeWidth={1.8} aria-hidden="true" />
-        ) : null}
+          ) : item.platform === "meta" ? (
+            <Image src="/images/platforms/meta.webp" alt="" width={56} height={56} className="h-8 w-8 md:h-12 md:w-12 object-contain" />
+          ) : item.platform ? (
+            <PlatformIcon id={item.platform} />
+          ) : Icon ? (
+            <Icon className="text-brand" strokeWidth={1.8} aria-hidden="true" />
+          ) : null}
+        </span>
       </span>
       <span className="mt-3 type-body-sm text-ink-secondary leading-tight">{item.label}</span>
     </m.div>

@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Bahasa"
+      "label": "Bahasa",
+      "search": "Cari bahasa",
+      "clear": "Hapus pencarian",
+      "empty": "Bahasa tidak ditemukan"
     },
     "ApproachSection": {
       "cta": "Jadwalkan konsultasi strategi gratis"
@@ -137,6 +140,7 @@
       "letsTalk": "Mari bicara"
     },
     "ThemeToggle": {
+      "group": "Tema",
       "light": "Terang",
       "dark": "Gelap",
       "system": "Sistem",

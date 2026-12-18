@@ -106,7 +106,7 @@ export function ClientsSection() {
           <Cell index={CLIENTS.segments.length} className="h-full lg:col-span-2">
             <div className="grid h-full grid-cols-1 gap-3 rounded-[24px] bg-brand p-3 text-white lg:grid-cols-[1.1fr_1fr]">
               {/* Art panel: matches ClientCard panel below lg; splits right side at 2-col lg+. */}
-              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-paper dark:bg-[radial-gradient(circle_at_45%_32%,#1d2c52_0%,var(--bg-canvas)_82%)] lg:order-last lg:aspect-auto lg:min-h-[240px]">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-paper dark:bg-[radial-gradient(circle_at_45%_32%,rgba(50,130,254,0.16)_0%,var(--bg-canvas)_82%)] lg:order-last lg:aspect-auto lg:min-h-[240px]">
                 <Image
                   src="/images/clients/chat-bubbles.webp"
                   alt=""

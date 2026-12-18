@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "زبان"
+      "label": "زبان",
+      "search": "جستجوی زبان",
+      "clear": "پاک کردن جستجو",
+      "empty": "زبانی یافت نشد"
     },
     "ApproachSection": {
       "cta": "رزرو جلسه رایگان استراتژی"
@@ -137,6 +140,7 @@
       "letsTalk": "بیایید صحبت کنیم"
     },
     "ThemeToggle": {
+      "group": "پوسته",
       "light": "روشن",
       "dark": "تیره",
       "system": "سیستم",

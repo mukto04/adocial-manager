@@ -219,6 +219,8 @@ export type PushpinTearFooterProps = {
   copyright?: string
   /** Extra control shown after the copyright (e.g. a language switcher). */
   footExtra?: React.ReactNode
+  /** Sits before the handle link on the right of the bottom row. */
+  footEnd?: React.ReactNode
   credit?: string
   handle?: TearLink
   sheet?: string
@@ -392,6 +394,8 @@ const CSS =
   ":where(.tpf) :focus-visible{outline:1.5px solid currentColor;outline-offset:4px;border-radius:4px}" +
   ".tpf .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}" +
   ".tpf-stage{position:absolute;left:0;top:0;max-width:none;display:block;pointer-events:none;z-index:0}" +
+  // unsized SVG would show as a 300x150 paper box; the sheet colour behind it is the right first frame
+  ".tpf-stage:not([viewBox]){visibility:hidden}" +
   ".tpf.is-hit .tpf-sheet-g{animation:tpf-hit .32s cubic-bezier(.3,.7,.4,1)}" +
   ".tpf-sheet{fill:var(--tpf-sheet)}.tpf-paper{fill:var(--tpf-paper)}.tpf-rim{fill:var(--tpf-rim)}" +
   ".tpf-ico{width:1.35em;height:1.35em;display:block;max-width:none;flex:none}" +
@@ -400,10 +404,10 @@ const CSS =
   ".tpf-z{position:absolute;z-index:2}" +
   ".tpf-ink{color:var(--tpf-on-paper)}" +
   // assembly: the sheet's chrome, then the paper's print (translate, so centring transforms survive)
-  ".tpf-h{transition:opacity .7s var(--ease),translate .8s var(--ease),filter .7s var(--ease);transition-delay:calc(var(--i,0)*45ms)}" +
-  ".tpf:not(.s1) .tpf-h{opacity:0;translate:0 10px;filter:blur(6px)}" +
-  ".tpf-p{transition:opacity .8s var(--ease),translate .9s var(--ease),filter .8s var(--ease);transition-delay:calc(480ms + var(--i,0)*70ms)}" +
-  ".tpf:not(.s3) .tpf-p{opacity:0;translate:0 18px;filter:blur(8px);transition-delay:0s}" +
+  ".tpf-h{transition:opacity .7s var(--ease),translate .8s var(--ease);transition-delay:calc(var(--i,0)*45ms)}" +
+  ".tpf:not(.s1) .tpf-h{opacity:0;translate:0 10px}" +
+  ".tpf-p{transition:opacity .8s var(--ease),translate .9s var(--ease);transition-delay:calc(480ms + var(--i,0)*70ms)}" +
+  ".tpf:not(.s3) .tpf-p{opacity:0;translate:0 18px;transition-delay:0s}" +
   // top bar
   ".tpf-top{left:0;right:0;top:10.8%;transform:translateY(-50%);display:flex;align-items:center;justify-content:space-between;padding:0 11%;font-size:var(--type-h5,1.5rem)}" +
   ".tpf-row{display:flex;align-items:center;gap:.55em}" +
@@ -505,9 +509,9 @@ const CSS =
   ".tpf-left{display:flex;align-items:center;gap:1.5em;min-width:0;grid-column:1;grid-row:1}" +
   ".tpf-copy{white-space:nowrap}.tpf-extra{display:flex}" +
   ".tpf-credit{grid-column:2;grid-row:1;font-size:var(--font-caption,.75rem);letter-spacing:.08em;text-transform:uppercase;opacity:.62;white-space:nowrap;text-align:center}" +
-  ".tpf-handle{grid-column:3;grid-row:1;justify-self:end;white-space:nowrap}" +
+  ".tpf-right{grid-column:3;grid-row:1;justify-self:end;display:flex;align-items:center;gap:1.25em}.tpf-handle{white-space:nowrap}" +
   // mid widths (< 1440px): keep link columns clear of the tear slope and side links clear of the wordmark
-  "@container (max-width: 1480px){.tpf-foot{grid-template-columns:1fr auto}.tpf-credit{grid-column:1/-1;grid-row:1}.tpf-left{grid-row:2}.tpf-handle{grid-column:2;grid-row:2}}" +
+  "@container (max-width: 1480px){.tpf-foot{grid-template-columns:1fr auto}.tpf-credit{grid-column:1/-1;grid-row:1}.tpf-left{grid-row:2}.tpf-right{grid-column:2;grid-row:2}}" +
   "@container (max-width: 1439px) and (min-width: 1101px){" +
   ".tpf-col{top:24.5%;gap:max(4px,.65cqmin)}.tpf-col.l{left:10%}.tpf-col.r{right:10%}.tpf-col ul{gap:max(3px,.45cqmin)}" +
   ".tpf-pin{top:66%}.tpf-brand{top:64%}.tpf-side.l{left:22%!important}.tpf-side.r{left:78%!important}.tpf-side:has(.tpf-side-img){top:73.5%}.tpf-foot{padding:0 10%;bottom:4.5%;row-gap:10px}" +
@@ -626,6 +630,7 @@ export default function PushpinTearFooter({
   sideLinks = DEFAULT_SIDES,
   copyright = "© 2026 Kedhareswer",
   footExtra,
+  footEnd,
   credit = "designed & built by hand",
   handle = { label: "@" + ME, href: HOME },
   sheet = "#1a7ff0",
@@ -750,9 +755,8 @@ export default function PushpinTearFooter({
     if (!s.raf && typeof requestAnimationFrame !== "undefined") s.raf = requestAnimationFrame(frame)
   }, [s, frame])
 
-  // size — only initialize tear SVG sizing once footer is visible/near viewport
+  // size: from mount, so the first visible frame already has the sheet drawn (wait pose)
   React.useEffect(() => {
-    if (!visible) return
     const el = rootRef.current
     if (!el) return
     const ro = new ResizeObserver(() => {
@@ -772,7 +776,7 @@ export default function PushpinTearFooter({
       cancelAnimationFrame(s.raf)
       s.raf = 0
     }
-  }, [s, kick, visible])
+  }, [s, kick])
 
   // visibility
   React.useEffect(() => {
@@ -950,9 +954,6 @@ export default function PushpinTearFooter({
               <image href={grain} width="160" height="160" />
             </pattern>
           )}
-          <filter id={uid + "d"} x="-5%" y="-5%" width="110%" height="120%">
-            <feDropShadow dx="0" dy="3" stdDeviation="3.5" floodColor="#0a1a3a" floodOpacity=".3" />
-          </filter>
           <filter id={uid + "f"} x="-30%" y="-30%" width="160%" height="170%">
             <feDropShadow dx="-2" dy="4" stdDeviation="4" floodColor="#0a1a3a" floodOpacity=".26" />
           </filter>
@@ -966,9 +967,13 @@ export default function PushpinTearFooter({
           <path id={uid + "s"} ref={sheetRef} />
         </defs>
         <rect className="tpf-paper" width="100%" height="100%" />
-        <rect width="100%" height="100%" fill={"url(#" + uid + "v)"} style={{ mixBlendMode: "multiply" }} />
+        <rect width="100%" height="100%" fill={"url(#" + uid + "v)"} />
         {grain && <rect width="100%" height="100%" fill={"url(#" + uid + "g)"} opacity=".32" />}
-        <g className="tpf-sheet-g" filter={"url(#" + uid + "d)"}>
+        {/* Edge shadow as two offset copies of the sheet: an SVG blur filter over a
+            full-screen, per-frame-changing path stalled scrolling on the way in. */}
+        <use href={"#" + uid + "s"} y="5" fill="#0a1a3a" opacity=".1" />
+        <use href={"#" + uid + "s"} y="2" fill="#0a1a3a" opacity=".18" />
+        <g className="tpf-sheet-g">
           <path ref={rimRef} className="tpf-rim" />
           <use href={"#" + uid + "s"} className="tpf-sheet" />
         </g>
@@ -1120,7 +1125,10 @@ export default function PushpinTearFooter({
           {footExtra && <span className="tpf-extra tpf-p" style={H(3)}>{footExtra}</span>}
         </span>
         {credit && <span className="tpf-credit tpf-p" style={H(4)}>{credit}</span>}
-        <A href={handle.href} className="tpf-handle tpf-p" style={H(5)}>{handle.label}</A>
+        <span className="tpf-right tpf-p" style={H(5)}>
+          {footEnd}
+          <A href={handle.href} className="tpf-handle">{handle.label}</A>
+        </span>
       </div>
     </footer>
   )

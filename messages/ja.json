@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "言語"
+      "label": "言語",
+      "search": "言語を検索",
+      "clear": "検索をクリア",
+      "empty": "該当する言語がありません"
     },
     "ApproachSection": {
       "cta": "無料の戦略相談を予約"
@@ -137,6 +140,7 @@
       "letsTalk": "相談する"
     },
     "ThemeToggle": {
+      "group": "テーマ",
       "light": "ライト",
       "dark": "ダーク",
       "system": "システム",

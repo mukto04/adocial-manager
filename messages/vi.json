@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Ngôn ngữ"
+      "label": "Ngôn ngữ",
+      "search": "Tìm ngôn ngữ",
+      "clear": "Xóa tìm kiếm",
+      "empty": "Không tìm thấy ngôn ngữ"
     },
     "ApproachSection": {
       "cta": "Đặt lịch tư vấn miễn phí"
@@ -137,6 +140,7 @@
       "letsTalk": "Trò chuyện nhé"
     },
     "ThemeToggle": {
+      "group": "Giao diện",
       "light": "Sáng",
       "dark": "Tối",
       "system": "Hệ thống",

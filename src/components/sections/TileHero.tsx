@@ -88,7 +88,7 @@ export function TileHero({
                   className={cn(
                     "relative block aspect-[3/4] overflow-hidden rounded-[20px] border border-line bg-[radial-gradient(circle_at_50%_45%,var(--paper)_0%,var(--bg-canvas)_75%)] isolate shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-[translate,box-shadow,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:-translate-y-0.5 group-hover:border-brand/25 group-hover:shadow-[0_10px_24px_-14px_rgba(37,99,235,0.22)] motion-reduce:transition-none sm:rounded-[24px]",
                     t.cutout
-                      ? "dark:bg-[radial-gradient(circle_at_45%_32%,#1d2c52_0%,var(--bg-canvas)_82%)] dark:border-line-strong/80"
+                      ? "dark:bg-[radial-gradient(circle_at_45%_32%,rgba(50,130,254,0.16)_0%,var(--bg-canvas)_82%)] dark:border-line-strong/80"
                       : "art-well",
                   )}
                 >

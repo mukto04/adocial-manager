@@ -5,7 +5,11 @@ import { useSiteData } from "@/i18n/site-data";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { SectionLabel } from "@/components/home/primitives";
 
-const TearFooter = dynamic(() => import("@/components/layout/TearFooter").then((m) => m.TearFooter));
+// Same-size placeholder while the chunk loads: rendering nothing would drop the
+// page height by a full viewport and jerk the scroll position.
+const TearFooter = dynamic(() => import("@/components/layout/TearFooter").then((m) => m.TearFooter), {
+  loading: () => <div className="tear-footer-ph" aria-hidden="true" />,
+});
 
 /*
  * Closing CTA band in ink navy (same as the dark cards), then the pushpin

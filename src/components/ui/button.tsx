@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
  * height, radius or type at the call site; width (`w-full`) is fine.
  */
 const buttonVariants = cva(
-  "group inline-flex h-12 w-fit shrink-0 items-center justify-center gap-3 rounded-full border px-6 type-button-sm whitespace-nowrap transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-white active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 cursor-pointer",
+  "group inline-flex h-12 w-fit shrink-0 items-center justify-center gap-3 rounded-full border px-6 type-button-sm whitespace-nowrap transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-background active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 cursor-pointer",
   {
     variants: {
       variant: {
@@ -19,13 +19,13 @@ const buttonVariants = cva(
           "bg-paper border-line-strong text-ink hover:border-brand-strong hover:text-brand-ink",
         // Brand pill, usually with a white <ArrowBadge />.
         pill:
-          "bg-brand border-brand text-white shadow-[0_12px_28px_-12px_rgba(39,95,235,0.6)] hover:bg-brand-strong hover:border-brand-strong",
+          "bg-brand border-brand text-white shadow-[0_12px_28px_-12px_rgba(39,95,235,0.6)] hover:bg-brand-strong dark:hover:bg-brand-deep hover:border-brand-strong dark:hover:border-brand-deep",
         // Soft tinted pill with a brand border and trailing arrow.
         "pill-outline":
           "bg-brand-tint-soft border-2 border-brand text-brand-ink hover:bg-brand-tint",
-        ink: "bg-night border-night text-white hover:bg-brand-strong hover:border-brand-strong",
+        ink: "bg-night border-night text-white hover:bg-brand-strong hover:border-brand-strong dark:bg-transparent dark:border-brand dark:text-brand-ink dark:hover:bg-brand-tint dark:hover:border-brand-deep dark:hover:text-white",
         // For dark or brand-coloured surfaces.
-        white: "bg-paper border-paper text-ink hover:bg-brand-tint hover:border-brand-tint",
+        white: "bg-paper border-paper text-ink hover:bg-brand-tint hover:border-brand-tint dark:bg-white dark:border-white dark:text-zinc-950 dark:hover:bg-zinc-200 dark:hover:border-zinc-200",
         // Text only; same box so it lines up with its neighbours.
         ghost: "border-transparent text-ink",
       },

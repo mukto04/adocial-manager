@@ -68,7 +68,8 @@ export function HydrateOnVisible({
 
   if (live) {
     return (
-      <div key="live" id={id} ref={ref} className={className}>
+      // data-live: lets CSS drop content-visibility once the real tree is mounted.
+      <div key="live" id={id} ref={ref} className={className} data-live="">
         {children}
       </div>
     );

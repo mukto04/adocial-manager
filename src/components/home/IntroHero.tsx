@@ -200,7 +200,7 @@ function MobileFanLoop({
           key={`${idx}-${p.id}`}
           className="w-[160px] sm:w-[224px] shrink-0"
         >
-          <div className="flex aspect-[4/5] flex-col items-center rounded-[24px] border border-paper/80 bg-paper/85 pt-7 sm:pt-10 shadow-[0_30px_60px_-34px_rgba(11,22,51,0.35)] backdrop-blur-sm">
+          <div className="flex aspect-[4/5] flex-col items-center rounded-[24px] border border-paper/80 bg-paper/85 pt-7 sm:pt-10 shadow-[0_30px_60px_-34px_rgba(11,22,51,0.35)] backdrop-blur-sm dark:border-transparent dark:bg-transparent dark:bg-gradient-to-b dark:from-[#17171c] dark:to-surface dark:shadow-[0_30px_60px_-28px_rgba(0,0,0,0.85),0_0_48px_-16px_rgba(50,130,254,0.22)]">
             <span className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center [&_svg]:h-full [&_svg]:w-full">
               {p.id === "meta" ? (
                 <Image
@@ -253,14 +253,14 @@ export function IntroHero() {
         className="relative z-10 flex flex-col items-center px-5 pt-[124px] md:pt-[150px] text-center"
       >
         <p
-          className="hero-in eyebrow-sheen relative inline-flex items-center gap-2.5 overflow-hidden rounded-full border border-paper/80 bg-paper/60 py-1 ps-1 pe-4 type-label-medium text-ink shadow-[0_8px_24px_-14px_rgba(26,69,184,0.45)] backdrop-blur-md"
+          className="hero-in eyebrow-sheen relative inline-flex items-center gap-2.5 overflow-hidden rounded-full border border-paper/80 bg-paper/60 py-1 ps-1 pe-4 type-label-medium text-ink shadow-[0_8px_24px_-14px_rgba(26,69,184,0.45)] backdrop-blur-md dark:border-transparent dark:bg-[#17171c] dark:shadow-[0_8px_24px_-12px_rgba(50,130,254,0.35)]"
           style={{ animationDelay: "0s" }}
         >
           <span className="flex -space-x-1.5" aria-hidden="true">
             {["google", "meta"].map((id) => (
               <span
                 key={id}
-                className="flex h-7 w-7 items-center justify-center rounded-full bg-paper ring-2 ring-paper/90 shadow-sm [&_svg]:h-4 [&_svg]:w-4"
+                className="flex h-7 w-7 items-center justify-center rounded-full bg-paper ring-2 ring-paper/90 shadow-sm dark:bg-surface dark:ring-[#17171c] [&_svg]:h-4 [&_svg]:w-4"
               >
                 <PlatformIcon id={id} />
               </span>
@@ -311,7 +311,7 @@ export function IntroHero() {
         <div className="hidden lg:block relative h-full">
           {AD_PLATFORMS.map((p, i) => (
             <FanCard key={p.id} index={i} spread={spread}>
-              <div className="flex aspect-[4/5] flex-col items-center rounded-[24px] border border-paper/80 bg-paper/85 pt-7 sm:pt-10 lg:pt-12 shadow-[0_30px_60px_-34px_rgba(11,22,51,0.35)] backdrop-blur-sm">
+              <div className="flex aspect-[4/5] flex-col items-center rounded-[24px] border border-paper/80 bg-paper/85 pt-7 sm:pt-10 lg:pt-12 shadow-[0_30px_60px_-34px_rgba(11,22,51,0.35)] backdrop-blur-sm dark:border-transparent dark:bg-transparent dark:bg-gradient-to-b dark:from-[#17171c] dark:to-surface dark:shadow-[0_30px_60px_-28px_rgba(0,0,0,0.85),0_0_48px_-16px_rgba(50,130,254,0.22)]">
                 <span className="flex h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 items-center justify-center [&_svg]:h-full [&_svg]:w-full">
                   {p.id === "meta" ? (
                     <Image

@@ -52,7 +52,7 @@ function ServiceCard({ s, i }: { s: Service; i: number }) {
         </span>
         <span className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-5">
           <span className="type-button-sm text-ink">{t("readMore")}</span>
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink transition-colors duration-300 group-hover:border-brand-strong group-hover:bg-brand-strong group-hover:text-white">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink transition-colors duration-300 group-hover:border-brand-strong group-hover:bg-brand-strong dark:hover:bg-brand-deep group-hover:text-white">
             <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
           </span>
         </span>

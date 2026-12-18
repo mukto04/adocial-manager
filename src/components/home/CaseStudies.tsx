@@ -72,12 +72,12 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
       </div>
 
       {/* Visual */}
-      <div className="art-well relative flex min-h-[320px] flex-col overflow-hidden rounded-[22px] bg-canvas bg-[radial-gradient(circle_at_55%_35%,var(--brand-tint-soft)_0%,transparent_65%)] md:min-h-[420px]">
-        <span className="pointer-events-none absolute top-4 end-5 font-display type-h1 leading-none text-ink/12 dark:text-[#0b1633]/12 tabular-nums md:top-5 md:end-6" aria-hidden="true">
+      <div className="relative isolate flex min-h-[320px] flex-col overflow-hidden rounded-[22px] bg-canvas dark:bg-paper dark:bg-none bg-[radial-gradient(circle_at_55%_35%,var(--brand-tint-soft)_0%,transparent_65%)] md:min-h-[420px]">
+        <span className="pointer-events-none absolute top-4 end-5 z-10 font-display type-h1 leading-none text-ink/12 dark:text-[#0b1633]/12 tabular-nums md:top-5 md:end-6" aria-hidden="true">
           {num}
         </span>
 
-        <div className="relative flex flex-1 items-center justify-center p-6 md:p-10">
+        <div className="relative flex flex-1 items-center justify-center p-6 md:p-10 dark:rounded-[22px] dark:bg-[#e4e4e7]">
           {c.image ? (
             <Image src={c.image} alt="" fill sizes="(min-width: 1024px) 560px, 90vw" className="object-contain p-6 mix-blend-multiply md:p-10" />
           ) : (
@@ -88,7 +88,7 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
           )}
         </div>
 
-        <div className="flex items-end justify-between gap-4 border-t border-line bg-paper/80 px-5 py-4 backdrop-blur-sm md:px-6 md:py-5">
+        <div className="flex items-end justify-between gap-4 border-t border-line bg-paper/80 px-5 py-4 backdrop-blur-sm dark:border-transparent dark:bg-paper dark:backdrop-blur-none md:px-6 md:py-5">
           <div>
             <p className="type-body-sm text-ink-secondary">{c.sector}</p>
             <p className="mt-1 type-h5 tabular-nums text-ink">
@@ -117,12 +117,9 @@ const GAP = 16; // px width of the drip (= grid gap)
 function CaseSelector({ cases }: { cases: CaseStudy[] }) {
   const [active, setActive] = useState(0);
   const reduce = useReducedMotion();
-  const { PROOF } = useSiteData();
   const t = useTranslations("ui.CaseStudies");
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const i = Math.min(active, cases.length - 1);
-  const c = cases[i];
-  const [liftValue, liftLabel] = splitLift(c.lift);
   const pad = (n: number) => String(n).padStart(2, "0");
 
   const onKey = (e: React.KeyboardEvent, idx: number) => {
@@ -208,14 +205,39 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
           aria-hidden="true"
           className="pointer-events-none absolute -top-1/3 right-0 h-[70%] w-[60%] rounded-full bg-[radial-gradient(closest-side,rgba(39,95,235,0.10),transparent)] blur-2xl"
         />
-        {/* New case fades in over the old one's slot: no exit phase, so no empty frame or height change. */}
-          <m.div
-            key={c.client}
-            initial={reduce ? false : { opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="relative flex h-full flex-col"
-          >
+        {/* Every case sits in the same grid cell, so the panel is always as tall as the
+            longest case: switching tabs never changes the height or shifts the page.
+            Only the active case is visible; the rest are hidden from AT and focus. */}
+        <div className="relative grid h-full [grid-template-areas:'case']">
+          {cases.map((cs, idx) => {
+            const on = idx === i;
+            return (
+              <m.div
+                key={cs.client}
+                aria-hidden={!on}
+                inert={!on}
+                initial={false}
+                animate={on ? { opacity: 1, y: 0 } : { opacity: 0, y: reduce ? 0 : 8 }}
+                transition={{ duration: on ? 0.3 : 0, ease: [0.22, 1, 0.36, 1] }}
+                className={cn("relative flex h-full flex-col [grid-area:case]", !on && "invisible pointer-events-none")}
+              >
+                <CaseBody c={cs} index={idx} total={cases.length} />
+              </m.div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function CaseBody({ c, index: i, total }: { c: CaseStudy; index: number; total: number }) {
+  const { PROOF } = useSiteData();
+  const t = useTranslations("ui.CaseStudies");
+  const [liftValue, liftLabel] = splitLift(c.lift);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return (
+    <>
             <div className="flex items-center justify-between gap-4">
               {/* Same shiny pill as the services eyebrows: glass, brand shadow, light sweep. */}
               <span className="eyebrow-sheen relative inline-flex min-w-0 items-center gap-2 overflow-hidden rounded-full border border-paper bg-gradient-to-b from-paper to-brand-tint-soft py-1.5 pe-4 ps-3 type-label-medium text-ink shadow-[0_8px_24px_-12px_rgba(26,69,184,0.5),inset_0_1px_0_rgba(255,255,255,1)] ring-1 ring-brand-tint">
@@ -226,7 +248,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
                 <span className="truncate">{c.sector}</span>
               </span>
               <span className="shrink-0 whitespace-nowrap type-label tabular-nums text-ink-muted">
-                {t("caseCounter", { current: pad(i + 1), total: pad(cases.length) })}
+                {t("caseCounter", { current: pad(i + 1), total: pad(total) })}
               </span>
             </div>
 
@@ -278,9 +300,7 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
               </Button>
               <p className="max-w-[34ch] type-label text-ink-muted">{PROOF.ownership}</p>
             </div>
-          </m.div>
-      </div>
-    </div>
+    </>
   );
 }
 

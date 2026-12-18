@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Idioma"
+      "label": "Idioma",
+      "search": "Pesquisar idioma",
+      "clear": "Limpar pesquisa",
+      "empty": "Nenhum idioma encontrado"
     },
     "ApproachSection": {
       "cta": "Agende uma call estratégica gratuita"
@@ -137,6 +140,7 @@
       "letsTalk": "Vamos conversar"
     },
     "ThemeToggle": {
+      "group": "Tema",
       "light": "Claro",
       "dark": "Escuro",
       "system": "Sistema",

@@ -30,3 +30,35 @@ export function ThemeToggle({ className }: { className?: string }) {
     </button>
   );
 }
+
+/**
+ * Footer theme switch: three-way segmented control (Light / Dark / System).
+ * Styled by `.adocial-tear-theme` (currentColor-based, like the language pill).
+ */
+export function ThemeSwitch({ className }: { className?: string }) {
+  const t = useTranslations("ui.ThemeToggle");
+  const { theme, setTheme } = useTheme();
+  return (
+    <div role="radiogroup" aria-label={t("group")} className={cn("adocial-tear-theme", className)}>
+      {ORDER.map((opt) => {
+        const Icon = ICON[opt];
+        const on = theme === opt;
+        const label = t(opt);
+        return (
+          <button
+            key={opt}
+            type="button"
+            role="radio"
+            aria-checked={on}
+            aria-label={label}
+            title={t("title", { name: label })}
+            data-on={on || undefined}
+            onClick={() => setTheme(opt)}
+          >
+            <Icon aria-hidden="true" />
+          </button>
+        );
+      })}
+    </div>
+  );
+}

@@ -41,7 +41,10 @@
   },
   "ui": {
     "LanguageSwitcher": {
-      "label": "Język"
+      "label": "Język",
+      "search": "Szukaj języka",
+      "clear": "Wyczyść wyszukiwanie",
+      "empty": "Nie znaleziono języka"
     },
     "ApproachSection": {
       "cta": "Umów bezpłatną konsultację"
@@ -137,6 +140,7 @@
       "letsTalk": "Porozmawiajmy"
     },
     "ThemeToggle": {
+      "group": "Motyw",
       "light": "Jasny",
       "dark": "Ciemny",
       "system": "Systemowy",
