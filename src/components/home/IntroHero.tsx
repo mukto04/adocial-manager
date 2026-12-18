@@ -8,7 +8,6 @@ import {
   m,
   useMotionValue,
   useReducedMotion,
-  useScroll,
   useTransform,
   type MotionValue,
 } from "framer-motion";
@@ -227,21 +226,29 @@ export function IntroHero() {
   const { AD_PLATFORMS, HERO, HOME } = useSiteData();
   const t = useTranslations("ui.IntroHero");
   const heroSubtitles = useMemo(() => [HOME.intro.lede, ...HERO.trust], [HOME, HERO]);
-  const heroH = useRef(900);
   const reduce = useReducedMotion();
+  // Window scroll normalized against cached viewport height: zero layout reads on mount.
+  const spread = useMotionValue(0);
   useEffect(() => {
-    const update = () => {
-      heroH.current = Math.max(560, window.innerHeight || 900);
+    if (reduce) {
+      spread.set(0);
+      return;
+    }
+    let heroH = Math.max(560, window.innerHeight || 900);
+    const onResize = () => {
+      heroH = Math.max(560, window.innerHeight || 900);
     };
-    update();
-    window.addEventListener("resize", update, { passive: true });
-    return () => window.removeEventListener("resize", update);
-  }, []);
-  // Window scroll normalized against viewport height avoids offsetParent/scrollHeight forced reflow on mount.
-  const { scrollY } = useScroll();
-  const frozen = useMotionValue(0);
-  const live = useTransform(scrollY, (y) => Math.min(1, Math.max(0, y / heroH.current)));
-  const spread = reduce ? frozen : live;
+    const onScroll = () => {
+      spread.set(Math.min(1, Math.max(0, window.scrollY / heroH)));
+    };
+    if (window.scrollY > 0) onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onResize, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onResize);
+    };
+  }, [reduce, spread]);
 
   const copyY = useTransform(spread, [0, 1], [0, -90]);
   const copyOpacity = useTransform(spread, [0, 0.6], [1, 0.2]);

@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "../components/ui/pushpin-tear-footer.css";
 
 /* Dark mode is class-driven (html.dark), set before paint by the inline script in layout.tsx. */
 @custom-variant dark (&:where(.dark, .dark *));
