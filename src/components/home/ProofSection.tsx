@@ -89,13 +89,13 @@ export function ProofSection() {
                 <path d="M608 296Q608 326 648 326H1060" stroke="url(#proof-trace-out)" strokeWidth="1.5" />
               </svg>
 
-              <dl className="relative z-10 flex w-full items-stretch">
+              <div className="relative z-10 flex w-full items-stretch">
                 {proof.bar.map((b, i) => {
                   const Icon = BAR_ICONS[i % BAR_ICONS.length];
                   return (
                     <div key={b.value} className="contents">
                       {i > 0 && <CircuitConnector />}
-                      <div className="relative flex w-[288px] shrink-0 snap-center flex-col-reverse items-center justify-center overflow-hidden rounded-[22px] border border-line bg-canvas px-7 py-9 text-center min-h-[228px] sm:w-[304px] md:w-auto md:flex-1 md:min-h-[252px] md:py-10 lg:min-h-[268px] dark:border-[#1f2d4d] dark:bg-[#0d1526]">
+                      <div className="relative flex w-[288px] shrink-0 snap-center flex-col items-center justify-center overflow-hidden rounded-[22px] border border-line bg-canvas px-7 py-9 text-center min-h-[228px] sm:w-[304px] md:w-auto md:flex-1 md:min-h-[252px] md:py-10 lg:min-h-[268px] dark:border-[#1f2d4d] dark:bg-[#0d1526]">
                         <Image
                           src="/images/patterns/insights-stripes.webp"
                           alt=""
@@ -103,21 +103,23 @@ export function ProofSection() {
                           sizes="(min-width: 768px) 320px, 304px"
                           className="pointer-events-none object-cover object-center opacity-[0.04] dark:opacity-[0.16] dark:mix-blend-screen"
                         />
-                        <dt className="relative z-10 mt-2 type-body-sm md:type-body text-ink-secondary">{b.label}</dt>
-                        <dd className="relative z-10 mt-4 font-display text-figure-sm font-semibold leading-none tracking-[-0.03em] text-ink md:type-stat">
-                          {b.value}
-                        </dd>
                         <span
                           aria-hidden="true"
                           className="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl text-brand-ink dark:text-white"
                         >
                           <Icon className="h-8 w-8 md:h-9 md:w-9 stroke-[1.6]" />
                         </span>
+                        <dl className="relative z-10 flex flex-col-reverse items-center">
+                          <dt className="mt-2 type-body-sm md:type-body text-ink-secondary">{b.label}</dt>
+                          <dd className="mt-4 font-display text-figure-sm font-semibold leading-none tracking-[-0.03em] text-ink md:type-stat">
+                            {b.value}
+                          </dd>
+                        </dl>
                       </div>
                     </div>
                   );
                 })}
-              </dl>
+              </div>
             </div>
           </div>
         </Reveal>

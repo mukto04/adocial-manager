@@ -9,10 +9,14 @@ interface Word {
 
 export function RotatingWord({ words, interval = 3200 }: { words: Word[]; interval?: number }) {
   const [index, setIndex] = useState(0);
+  const [rotated, setRotated] = useState(false);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = setInterval(() => setIndex((i) => (i + 1) % words.length), interval);
+    const id = setInterval(() => {
+      setRotated(true);
+      setIndex((i) => (i + 1) % words.length);
+    }, interval);
     return () => clearInterval(id);
   }, [words.length, interval]);
 
@@ -24,7 +28,7 @@ export function RotatingWord({ words, interval = 3200 }: { words: Word[]; interv
       <span className="sr-only">
         {words[0].prefix} {words[0].accent}
       </span>
-      <span key={index} aria-hidden="true" className="animate-word-in">
+      <span key={index} aria-hidden="true" className={rotated ? "animate-word-in" : undefined}>
         {word.prefix} <span className="text-accent-large">{word.accent}</span>
       </span>
     </>

@@ -1,6 +1,5 @@
 "use client";
 
-import { motion, type Variants } from "framer-motion";
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { BrandMark } from "@/components/home/BrandMark";
 import { CloudEdge } from "@/components/home/CloudEdge";
@@ -9,39 +8,21 @@ import { useTranslations } from "next-intl";
 import type { HOME } from "@/data/siteData";
 import { useSiteData } from "@/i18n/site-data";
 
-/* Hover motion measured from the reference: the label sits tilted -26deg,
- * ~28px low and slightly left at opacity 0, then springs upright with no
- * overshoot (~95% at 350ms). Leaving plays the same spring back. */
-const SPRING = { type: "spring", bounce: 0, visualDuration: 0.38 } as const;
-
-const tooltip: Variants = {
-  rest: { opacity: 0, rotate: -26, y: 28, x: -14, transition: SPRING },
-  hover: { opacity: 1, rotate: 0, y: 0, x: 0, transition: SPRING },
-};
-
 type Item = (typeof HOME.integrations.items)[number];
 
 function Tile({ item }: { item: Item }) {
   return (
-    <motion.li
-      initial="rest"
-      animate="rest"
-      whileHover="hover"
-      whileFocus="hover"
+    <li
       tabIndex={0}
       aria-label={item.name}
       className="group relative size-[68px] sm:size-[72px] md:size-[80px] lg:size-[86px] 2xl:size-[90px] rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
     >
-      {/* Label: anchored above the tile, arrow pointing down */}
+      {/* Label: anchored above the tile, arrow pointing down; tilted -26deg low at rest, springs upright on hover/focus. */}
       <span
         aria-hidden="true"
         className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2"
       >
-        <motion.span
-          variants={tooltip}
-          className="flex flex-col items-center"
-          style={{ originX: 0.5, originY: 1 }}
-        >
+        <span className="flex origin-[50%_100%] flex-col items-center opacity-0 -rotate-[26deg] translate-y-7 -translate-x-3.5 transition-[opacity,transform] duration-[380ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-100 group-hover:rotate-0 group-hover:translate-y-0 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:rotate-0 group-focus-visible:translate-y-0 group-focus-visible:translate-x-0 motion-reduce:transition-none">
           <span className="whitespace-nowrap rounded-full bg-brand-strong px-4 py-1.5 type-caption font-medium text-white">
             {item.name}
           </span>
@@ -57,7 +38,7 @@ function Tile({ item }: { item: Item }) {
               fill="currentColor"
             />
           </svg>
-        </motion.span>
+        </span>
       </span>
 
       {/* Tile surface: lifts to white on hover while the mark takes its brand colour */}
@@ -71,7 +52,7 @@ function Tile({ item }: { item: Item }) {
           className="relative size-6 text-ink transition-[color,transform] duration-[400ms] ease-out group-hover:scale-110 group-hover:text-(--brand-c) group-focus-visible:text-(--brand-c) sm:size-7 md:size-8 2xl:size-9"
         />
       </span>
-    </motion.li>
+    </li>
   );
 }
 

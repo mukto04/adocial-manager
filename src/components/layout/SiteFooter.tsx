@@ -1,9 +1,11 @@
+import dynamic from "next/dynamic";
 import { Link } from "@/i18n/navigation";
 import { Button, ArrowBadge } from "@/components/ui/button";
 import { useSiteData } from "@/i18n/site-data";
 import { Reveal, softReveal } from "@/components/motion/MotionPrimitives";
 import { SectionLabel } from "@/components/home/primitives";
-import { TearFooter } from "@/components/layout/TearFooter";
+
+const TearFooter = dynamic(() => import("@/components/layout/TearFooter").then((m) => m.TearFooter));
 
 /*
  * Closing CTA band in ink navy (same as the dark cards), then the pushpin

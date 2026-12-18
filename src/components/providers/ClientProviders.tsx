@@ -11,14 +11,41 @@ const Toaster = dynamic(
   { ssr: false }
 );
 
+const USER_SCROLL_EVENTS = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+
 const loadFeatures = () =>
-  import("framer-motion").then((mod) => mod.domAnimation);
+  new Promise<typeof import("framer-motion")["domAnimation"]>((resolve) => {
+    const load = () => import("framer-motion").then((mod) => resolve(mod.domAnimation));
+    const rIC =
+      typeof window !== "undefined"
+        ? (window.requestIdleCallback as ((cb: () => void, opts?: { timeout: number }) => number) | undefined)
+        : undefined;
+    if (rIC) rIC(load, { timeout: 600 });
+    else setTimeout(load, 250);
+  });
 
 export function ClientProviders({ children }: { children: React.ReactNode }) {
   // Scroll reveals start hidden only once React has hydrated. Until then (or if
   // JS fails to load), globals.css keeps every [data-reveal] block visible.
   useEffect(() => {
     document.documentElement.classList.add("motion-ready");
+  }, []);
+
+  // Landing on /#section: the browser jumps before content-visibility sections
+  // and late-hydrated sections settle their real heights, so re-align to the
+  // target a couple of times, unless the visitor has started scrolling.
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+    const align = () =>
+      document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
+    const timers = [100, 600, 1500].map((ms) => window.setTimeout(align, ms));
+    const stop = () => {
+      timers.forEach((t) => window.clearTimeout(t));
+      USER_SCROLL_EVENTS.forEach((type) => window.removeEventListener(type, stop));
+    };
+    USER_SCROLL_EVENTS.forEach((type) => window.addEventListener(type, stop, { passive: true }));
+    return stop;
   }, []);
 
   return (

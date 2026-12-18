@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { m, useReducedMotion } from "framer-motion";
 import { Activity, CreditCard, FileText, Lock, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -33,14 +33,14 @@ export function ProofChip({
   const Icon = ICONS[icon] ?? Activity;
 
   return (
-    <motion.div
+    <m.div
       className={cn("will-change-transform", className)}
       initial={{ opacity: 0, y: 24, rotate }}
       whileInView={{ opacity: 1, y: 0, rotate }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
     >
-      <motion.div
+      <m.div
         animate={reduce ? undefined : { y: [0, -10, 0] }}
         transition={{ duration: 5 + delay * 2, repeat: Infinity, ease: "easeInOut", delay }}
         className="flex items-center gap-3 rounded-2xl border border-line bg-paper p-2.5 pr-4 shadow-[0_18px_40px_-20px_rgba(11,22,51,0.25)]"
@@ -53,7 +53,7 @@ export function ProofChip({
           <span className="type-caption text-ink-secondary">{label}</span>
         </span>
         <span className="ml-2 rounded-full bg-brand-strong px-2 py-0.5 type-caption font-medium text-white">{tag}</span>
-      </motion.div>
-    </motion.div>
+      </m.div>
+    </m.div>
   );
 }

@@ -168,6 +168,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 alt=""
                 width={100}
                 height={84}
+                priority
                 className="h-7 w-auto object-contain"
               />
             </Link>

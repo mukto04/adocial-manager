@@ -71,7 +71,7 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
                   className="absolute top-0 left-[45%] aspect-square w-[10%] overflow-hidden rounded-[25%] bg-paper shadow-[0_18px_40px_-24px_rgba(11,22,51,0.45)]"
                   style={{ transformOrigin: "50% 500%", transform: `rotate(${i * step}deg)` }}
                 >
-                  <Image src={src} alt="" fill sizes="120px" className="object-cover" />
+                  <Image src={src} alt="" width={120} height={120} className="h-full w-full object-cover" />
                 </div>
               ))}
             </div>
@@ -145,7 +145,7 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
                         key={`${rowIdx}-${copy}-${i}`}
                         className="relative h-[74px] w-[74px] shrink-0 overflow-hidden rounded-[22%] bg-paper shadow-[0_14px_28px_-18px_rgba(11,22,51,0.45)] dark:ring-1 dark:ring-white/10"
                       >
-                        <Image src={src} alt="" fill sizes="74px" className="object-cover" />
+                        <Image src={src} alt="" width={74} height={74} className="h-full w-full object-cover" />
                       </div>
                     ))}
                   </div>

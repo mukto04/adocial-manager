@@ -750,8 +750,9 @@ export default function PushpinTearFooter({
     if (!s.raf && typeof requestAnimationFrame !== "undefined") s.raf = requestAnimationFrame(frame)
   }, [s, frame])
 
-  // size
+  // size — only initialize tear SVG sizing once footer is visible/near viewport
   React.useEffect(() => {
+    if (!visible) return
     const el = rootRef.current
     if (!el) return
     const ro = new ResizeObserver(() => {
@@ -771,7 +772,7 @@ export default function PushpinTearFooter({
       cancelAnimationFrame(s.raf)
       s.raf = 0
     }
-  }, [s, kick])
+  }, [s, kick, visible])
 
   // visibility
   React.useEffect(() => {
@@ -782,8 +783,9 @@ export default function PushpinTearFooter({
     return () => io.disconnect()
   }, [])
 
-  // grain tile, once
+  // grain tile, once when scrolled into view
   React.useEffect(() => {
+    if (!visible || grain) return
     const c = document.createElement("canvas")
     c.width = c.height = 160
     const g = c.getContext("2d")
@@ -797,7 +799,7 @@ export default function PushpinTearFooter({
     }
     g.putImageData(img, 0, 0)
     setGrain(c.toDataURL())
-  }, [])
+  }, [visible, grain])
 
   // the opening: chrome, pin, rip
   React.useEffect(() => {
@@ -1105,7 +1107,7 @@ export default function PushpinTearFooter({
           <span>{l.label}</span>
           {l.image ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={l.image} alt="" className="tpf-side-img" loading="lazy" decoding="async" />
+            <img src={l.image} alt="" width={48} height={58} className="tpf-side-img" loading="lazy" decoding="async" />
           ) : (
             <Icon name={l.icon} />
           )}

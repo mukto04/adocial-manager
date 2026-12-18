@@ -182,9 +182,9 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                           <Image
                             src={art}
                             alt=""
-                            fill
-                            sizes="150px"
-                            className="object-contain object-center transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transition-none"
+                            width={150}
+                            height={150}
+                            className="h-full w-full object-contain object-center transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transition-none"
                           />
                         </span>
                       </span>

@@ -203,9 +203,10 @@ function StageAvatars() {
               <Image
                 src={img.src}
                 alt=""
-                fill
-                sizes="120px"
+                width={120}
+                height={120}
                 className={cn(
+                  "h-full w-full",
                   img.cutout ? "object-contain p-3.5" : "object-cover",
                   "transition-[filter,opacity] duration-300 dark:drop-shadow-[0_6px_12px_rgba(0,0,0,0.45)]",
                   !on && "opacity-85 saturate-[0.75]"

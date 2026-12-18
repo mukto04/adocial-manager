@@ -26,7 +26,7 @@ export function Typewriter({
 }) {
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(() => phrases[0]?.length ?? 0);
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {

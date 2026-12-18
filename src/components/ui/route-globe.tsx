@@ -98,7 +98,8 @@ export function RouteGlobe({
     const reduced =
       motion === "reduced" ||
       matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const dots = landDots(window.innerWidth < 640 ? 18000 : 30000);
+    const dotCount = window.innerWidth < 640 ? 18000 : 30000;
+    let dots: ReturnType<typeof landDots> | null = null;
     const H = toVec(hub.lon, hub.lat);
     const routes = places.map((p, i) => ({
       p,
@@ -122,7 +123,7 @@ export function RouteGlobe({
       dpr = 1,
       raf = 0,
       alive = true,
-      visible = true;
+      visible = false;
     const t0 = performance.now();
     const pins: { p: Place; x: number; y: number; front: boolean }[] = [];
     const radius = () => Math.min(W, Hh) * scale;
@@ -146,6 +147,7 @@ export function RouteGlobe({
     };
 
     const draw = (now: number) => {
+      if (!dots) return;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, Hh);
       const r = radius(),
@@ -323,19 +325,27 @@ export function RouteGlobe({
     cv.addEventListener("pointercancel", onUp);
     cv.addEventListener("pointerleave", onLeave);
     const ro = new ResizeObserver(() => {
+      if (!visible) return;
       size();
       draw(performance.now());
     });
-    ro.observe(el);
-    const io = new IntersectionObserver(([e]) => {
-      visible = e.isIntersecting;
-      if (visible) start();
-    });
+    const io = new IntersectionObserver(
+      ([e]) => {
+        visible = e.isIntersecting;
+        if (visible) {
+          if (!dots) {
+            dots = landDots(dotCount);
+            ro.observe(el);
+          }
+          if (W === 0 || Hh === 0) size();
+          start();
+        }
+      },
+      { rootMargin: "400px" },
+    );
     io.observe(el);
-    const onVis = () => !document.hidden && start();
+    const onVis = () => !document.hidden && visible && start();
     document.addEventListener("visibilitychange", onVis);
-    size();
-    start();
     return () => {
       alive = false;
       cancelAnimationFrame(raf);

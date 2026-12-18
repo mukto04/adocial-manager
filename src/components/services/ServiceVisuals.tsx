@@ -84,7 +84,7 @@ export function MergeVisual() {
               transition={loop ? drift(1.6, i * 0.35) : { duration: 0.3 }}
               className="relative flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full border border-line bg-paper shadow-[0_6px_16px_-8px_rgba(11,22,51,0.18)] dark:border-line-strong dark:bg-canvas/90"
             >
-              <Image src={PLACEMENT_IMAGES[i]} alt="" fill sizes="60px" className={cn("object-contain", i < 2 ? "p-2" : "p-[9px]")} />
+              <Image src={PLACEMENT_IMAGES[i]} alt="" width={60} height={60} className={cn("h-full w-full object-contain", i < 2 ? "p-2" : "p-[9px]")} />
             </m.div>
             <span className="sr-only">{name}</span>
           </m.div>

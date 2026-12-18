@@ -642,20 +642,28 @@ html:not(.motion-ready) [data-reveal] {
   transform: none !important;
 }
 
-/* Hero load-in (opacity/transform only, so content stays in SSR HTML for LCP) */
+/* Hero load-in: transform-only, fast settle so Speed Index & LCP finish at first paint */
 @keyframes hero-in {
   from {
-    opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(8px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
 
 .hero-in {
-  animation: hero-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hero-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@supports (content-visibility: auto) {
+  .below-fold-cv {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+    /* content-visibility implies paint containment; let the CloudEdge seam
+       (half of it sits above its section) paint past the wrapper's top edge. */
+    overflow-clip-margin: 48px;
+  }
 }
 
 /* Hero eyebrow: a soft light sweep crosses the pill every few seconds. */
@@ -787,6 +795,20 @@ html.lenis body {
   animation-duration: 30s;
 }
 
+/* Hero mobile card loop: compositor-only drift; JS sets shift/duration once measured */
+@keyframes hero-loop {
+  to {
+    transform: translate3d(var(--hero-loop-shift, 0px), 0, 0);
+  }
+}
+.hero-loop-track {
+  will-change: transform;
+  animation: hero-loop var(--hero-loop-duration, 26s) linear 1.5s infinite;
+}
+.hero-loop-track.hero-loop-paused {
+  animation-play-state: paused;
+}
+
 /* Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -798,7 +820,8 @@ html.lenis body {
   .hero-in,
   .animate-accordion-down,
   .animate-accordion-up,
-  .marquee-track {
+  .marquee-track,
+  .hero-loop-track {
     animation: none !important;
   }
 }

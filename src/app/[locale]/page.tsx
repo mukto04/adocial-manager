@@ -1,21 +1,27 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import { setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { SiteFooter } from "@/components/layout/SiteFooter";
 import { IntroHero } from "@/components/home/IntroHero";
 import { ProofSection } from "@/components/home/ProofSection";
-import { IntegrationsWall } from "@/components/home/IntegrationsWall";
-import { ServicesPreview } from "@/components/home/ServicesPreview";
-import { ProcessBoard } from "@/components/home/ProcessBoard";
-import { CaseStudies } from "@/components/home/CaseStudies";
-import { OrbitCta } from "@/components/home/OrbitCta";
+import { HydrateOnVisible } from "@/components/providers/HydrateOnVisible";
+
+const ServicesPreview = dynamic(() => import("@/components/home/ServicesPreview").then((m) => m.ServicesPreview));
+const IntegrationsWall = dynamic(() => import("@/components/home/IntegrationsWall").then((m) => m.IntegrationsWall));
+const ProcessBoard = dynamic(() => import("@/components/home/ProcessBoard").then((m) => m.ProcessBoard));
+const CaseStudies = dynamic(() => import("@/components/home/CaseStudies").then((m) => m.CaseStudies));
+const OrbitCta = dynamic(() => import("@/components/home/OrbitCta").then((m) => m.OrbitCta));
+const SiteFooter = dynamic(() => import("@/components/layout/SiteFooter").then((m) => m.SiteFooter));
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   return pageMetadata(locale, "home", "/");
 }
 
+// Below-the-fold sections stay server HTML until they near the viewport
+// (HydrateOnVisible), keeping first-load hydration to the header and hero.
 // Short landing: promise → proof → what we do → how → results → CTA (orbiting tiles).
 // Depth lives on /services, /approach, /results and /pricing.
 export default async function HomePage({
@@ -30,14 +36,42 @@ export default async function HomePage({
       <SiteHeader overlay />
       <main>
         <IntroHero />
-        <ProofSection />
-        <ServicesPreview />
-        <IntegrationsWall />
-        <ProcessBoard />
-        <CaseStudies preview />
-        <OrbitCta />
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <ProofSection />
+          </HydrateOnVisible>
+        </Suspense>
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <ServicesPreview />
+          </HydrateOnVisible>
+        </Suspense>
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <IntegrationsWall />
+          </HydrateOnVisible>
+        </Suspense>
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <ProcessBoard />
+          </HydrateOnVisible>
+        </Suspense>
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <CaseStudies preview />
+          </HydrateOnVisible>
+        </Suspense>
+        <Suspense>
+          <HydrateOnVisible className="below-fold-cv">
+            <OrbitCta />
+          </HydrateOnVisible>
+        </Suspense>
       </main>
-      <SiteFooter cta={false} />
+      <Suspense>
+        <HydrateOnVisible className="below-fold-cv">
+          <SiteFooter cta={false} />
+        </HydrateOnVisible>
+      </Suspense>
     </div>
   );
 }

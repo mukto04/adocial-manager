@@ -34,16 +34,15 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
   const t = useTranslations("ui.CaseStudies");
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start 0.4"] });
   const p = useSpring(scrollYProgress, { stiffness: 180, damping: 28, mass: 0.6 });
-  const scale = useTransform(p, [0, 1], [0.86, 1]);
-  const y = useTransform(p, [0, 1], [120, 0]);
-  const opacity = useTransform(p, [0, 0.6], [0.25, 1]);
+  const scale = useTransform(p, [0, 1], [0.88, 1]);
+  const y = useTransform(p, [0, 1], [100, 0]);
   const [liftValue, liftLabel] = splitLift(c.lift);
   const num = String(index + 1).padStart(2, "0");
 
   return (
     <m.article
       ref={ref}
-      style={reduce ? undefined : { scale, y, opacity }}
+      style={reduce ? undefined : { scale, y }}
       className="grid origin-center grid-cols-1 gap-3 rounded-[28px] border border-line bg-paper p-3 shadow-[0_24px_48px_-36px_rgba(11,22,51,0.35)] will-change-transform md:p-4 lg:grid-cols-2 lg:gap-4"
     >
       {/* Copy */}
@@ -91,14 +90,14 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
 
         <div className="flex items-end justify-between gap-4 border-t border-line bg-paper/80 px-5 py-4 backdrop-blur-sm md:px-6 md:py-5">
           <div>
-            <p className="type-body-sm text-ink-muted">{c.sector}</p>
+            <p className="type-body-sm text-ink-secondary">{c.sector}</p>
             <p className="mt-1 type-h5 tabular-nums text-ink">
               {liftValue} <span className="type-body-sm text-ink-secondary">{liftLabel}</span>
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-1.5 pb-1.5" aria-label={t("caseOfTotal", { index: index + 1, total })}>
+          <div role="img" className="flex shrink-0 items-center gap-1.5 pb-1.5" aria-label={t("caseOfTotal", { index: index + 1, total })}>
             {Array.from({ length: total }, (_, d) => (
-              <span key={d} className={cn("h-1.5 rounded-full", d === index ? "w-8 bg-brand" : "w-1.5 bg-ink/20")} />
+              <span key={d} aria-hidden="true" className={cn("h-1.5 rounded-full", d === index ? "w-8 bg-brand" : "w-1.5 bg-ink/20")} />
             ))}
           </div>
         </div>

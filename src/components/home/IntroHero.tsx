@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useRef } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import {
   m,
@@ -19,24 +18,16 @@ import { PlatformIcon } from "@/components/sections/PlatformIcon";
 import { VideoButton } from "@/components/home/VideoButton";
 import { Typewriter } from "@/components/motion/Typewriter";
 import { useSiteData } from "@/i18n/site-data";
+// Static gradient renders with the HTML; the WebGL mesh loads on first interaction.
+import { GradientBackground } from "@/components/ui/paper-design-shader-background";
 
-/* Overlapping puffs along the hero's bottom edge, sized in % so they scale. */
+/* Soft clouds along the hero's bottom edge over the gradient seam (3 light layers for low GPU raster cost). */
 const CLOUD_PUFFS = [
-  { left: "-8%", width: "34%", height: "55%", bottom: "-18%", opacity: 1 },
-  { left: "14%", width: "30%", height: "75%", bottom: "-30%", opacity: 0.95 },
-  { left: "34%", width: "34%", height: "62%", bottom: "-22%", opacity: 1 },
-  { left: "56%", width: "30%", height: "80%", bottom: "-34%", opacity: 0.95 },
-  { left: "76%", width: "34%", height: "58%", bottom: "-20%", opacity: 1 },
-  { left: "6%", width: "22%", height: "40%", bottom: "18%", opacity: 0.6 },
-  { left: "44%", width: "20%", height: "36%", bottom: "24%", opacity: 0.5 },
-  { left: "70%", width: "22%", height: "40%", bottom: "16%", opacity: 0.6 },
+  { left: "-6%", width: "38%", height: "64%", bottom: "-24%", opacity: 0.95 },
+  { left: "31%", width: "38%", height: "68%", bottom: "-26%", opacity: 0.95 },
+  { left: "68%", width: "38%", height: "64%", bottom: "-24%", opacity: 0.95 },
 ] as const;
 
-// WebGL backdrop: client-only, loaded after the hero copy.
-const GradientBackground = dynamic(
-  () => import("@/components/ui/paper-design-shader-background").then((m) => m.GradientBackground),
-  { ssr: false },
-);
 
 /*
  * Hero: headline on top, a fan of channel cards rising from the bottom edge.
@@ -71,18 +62,13 @@ function FanCard({
       style={{ x, y, rotate }}
       className="absolute left-1/2 top-0 w-[160px] sm:w-[236px] lg:w-[290px] origin-bottom will-change-transform"
     >
-      {/* Load-in: rise from below, staggered outward from the centre */}
-      <m.div
-        initial={{ y: 220, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{
-          duration: 0.7,
-          delay: 0.12 + Math.abs(index - 1.5) * 0.06,
-          ease: [0.22, 1, 0.36, 1],
-        }}
+      {/* Load-in: CSS GPU rise from already-visible state so Speed Index & hydration stay fast */}
+      <div
+        className="hero-in"
+        style={{ animationDelay: `${(0.04 + Math.abs(index - 1.5) * 0.04).toFixed(2)}s` }}
       >
         {children}
-      </m.div>
+      </div>
     </m.div>
   );
 }
@@ -99,79 +85,70 @@ function MobileFanLoop({
   reduceMotion: boolean;
 }) {
   const scrollerRef = useRef<HTMLDivElement>(null);
-  const floatPosRef = useRef(0);
-  const interactingRef = useRef(false);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const singleWidthRef = useRef(0);
   const resumeTimerRef = useRef<number | null>(null);
-  const repeated = useMemo(() => [...platforms, ...platforms, ...platforms], [platforms]);
+  // Four copies: room for the drift (one set) on top of the scroll wrap range (0.4–1.6 sets).
+  const repeated = useMemo(() => [...platforms, ...platforms, ...platforms, ...platforms], [platforms]);
 
+  /*
+   * Auto-drift is a CSS transform animation on the inner track (compositor only),
+   * so it costs no main-thread work per frame. Native scroll stays for swipe/drag;
+   * the wrap-around logic only runs on real user scrolls.
+   */
   useEffect(() => {
     const el = scrollerRef.current;
-    if (!el) return;
+    const track = trackRef.current;
+    if (!el || !track) return;
+    // Skip work completely on lg+ desktop viewports where the mobile scroller is hidden.
+    if (window.matchMedia("(min-width: 1024px)").matches) return;
 
-    const initCenter = () => {
-      const single = el.scrollWidth / 3;
+    const measure = () => {
+      const items = track.children;
+      const first = items[0] as HTMLElement | undefined;
+      const nextSet = items[platforms.length] as HTMLElement | undefined;
+      if (!first || !nextSet) return;
+      const single = nextSet.offsetLeft - first.offsetLeft;
       if (single <= 0) return;
-      // Offset slightly past the start of set 2 so Meta/Instagram sit centered like desktop fan
-      const step = single / platforms.length;
-      const startPos = single + step * 0.65;
-      el.scrollLeft = startPos;
-      floatPosRef.current = startPos;
+      const changed = single !== singleWidthRef.current;
+      singleWidthRef.current = single;
+      track.style.setProperty("--hero-loop-shift", `${-single}px`);
+      // ~27px/s, matching the previous drift speed.
+      track.style.setProperty("--hero-loop-duration", `${(single / 27).toFixed(1)}s`);
+      // Offset slightly past the start of set 2 so Meta/Instagram sit centered like desktop fan.
+      if (changed) el.scrollLeft = single + (single / platforms.length) * 0.65;
     };
 
-    initCenter();
-    const ro = new ResizeObserver(() => {
-      if (!interactingRef.current && el.scrollLeft === 0) initCenter();
-    });
+    // Measure after hydration settles to avoid forced reflow during boot.
+    const timer = window.setTimeout(measure, 0);
+    const ro = new ResizeObserver(measure);
     ro.observe(el);
 
-    if (reduceMotion) return () => ro.disconnect();
-
-    let rafId = 0;
-    let last = performance.now();
-    const tick = (now: number) => {
-      const dt = Math.min(now - last, 48);
-      last = now;
-      if (!interactingRef.current && el.scrollWidth > el.clientWidth) {
-        const single = el.scrollWidth / 3;
-        floatPosRef.current += 0.45 * (dt / 16.67);
-        if (floatPosRef.current >= single * 1.6) {
-          floatPosRef.current -= single;
-        }
-        el.scrollLeft = floatPosRef.current;
-      }
-      rafId = window.requestAnimationFrame(tick);
-    };
-    rafId = window.requestAnimationFrame(tick);
-
     return () => {
+      window.clearTimeout(timer);
       ro.disconnect();
-      window.cancelAnimationFrame(rafId);
       if (resumeTimerRef.current !== null) window.clearTimeout(resumeTimerRef.current);
     };
-  }, [platforms.length, reduceMotion]);
+  }, [platforms.length]);
 
   const pauseTemporarily = (delayMs = 1400) => {
-    interactingRef.current = true;
+    const track = trackRef.current;
+    if (!track) return;
+    track.classList.add("hero-loop-paused");
     if (resumeTimerRef.current !== null) window.clearTimeout(resumeTimerRef.current);
     resumeTimerRef.current = window.setTimeout(() => {
-      const el = scrollerRef.current;
-      if (el) floatPosRef.current = el.scrollLeft;
-      interactingRef.current = false;
+      track.classList.remove("hero-loop-paused");
     }, delayMs);
   };
 
   const handleScroll = () => {
     const el = scrollerRef.current;
-    if (!el) return;
-    const single = el.scrollWidth / 3;
-    if (single <= 0) return;
+    const single = singleWidthRef.current;
+    if (!el || single <= 0) return;
     if (el.scrollLeft < single * 0.4) {
       el.scrollLeft += single;
     } else if (el.scrollLeft >= single * 1.6) {
       el.scrollLeft -= single;
-    }
-    if (interactingRef.current) {
-      floatPosRef.current = el.scrollLeft;
     }
   };
 
@@ -182,7 +159,8 @@ function MobileFanLoop({
     }
     const el = scrollerRef.current;
     if (!el) return;
-    interactingRef.current = true;
+    // Hold the drift for the whole drag; pauseTemporarily on release schedules the resume.
+    pauseTemporarily(60_000);
     const startX = e.clientX;
     const startScroll = el.scrollLeft;
 
@@ -207,12 +185,16 @@ function MobileFanLoop({
       onTouchStart={() => pauseTemporarily(1800)}
       onTouchEnd={() => pauseTemporarily(1200)}
       onWheel={() => pauseTemporarily(1400)}
-      className="lg:hidden relative z-10 flex h-full w-full items-start gap-3.5 sm:gap-5 overflow-x-auto overflow-y-hidden px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden cursor-grab active:cursor-grabbing select-none"
+      className="lg:hidden relative z-10 h-full w-full overflow-x-auto overflow-y-hidden px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden cursor-grab active:cursor-grabbing select-none"
       style={{
         maskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
         WebkitMaskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
       }}
     >
+      <div
+        ref={trackRef}
+        className={`flex h-full w-max items-start gap-3.5 sm:gap-5${reduceMotion ? "" : " hero-loop-track"}`}
+      >
       {repeated.map((p, idx) => (
         <div
           key={`${idx}-${p.id}`}
@@ -224,9 +206,8 @@ function MobileFanLoop({
                 <Image
                   src="/images/platforms/meta.webp"
                   alt=""
-                  width={360}
-                  height={359}
-                  sizes="80px"
+                  width={80}
+                  height={80}
                   className="h-[86%] w-[86%] object-contain pointer-events-none"
                 />
               ) : (
@@ -237,6 +218,7 @@ function MobileFanLoop({
           </div>
         </div>
       ))}
+      </div>
     </div>
   );
 }
@@ -335,9 +317,9 @@ export function IntroHero() {
                     <Image
                       src="/images/platforms/meta.webp"
                       alt=""
-                      width={360}
-                      height={359}
-                      sizes="96px"
+                      width={96}
+                      height={96}
+                      priority
                       className="h-[86%] w-[86%] object-contain"
                     />
                   ) : (
@@ -356,7 +338,7 @@ export function IntroHero() {
           {CLOUD_PUFFS.map((c, i) => (
             <span
               key={i}
-              className="absolute rounded-full bg-paper blur-2xl"
+              className="absolute rounded-full bg-paper blur-xl"
               style={{ left: c.left, width: c.width, height: c.height, bottom: c.bottom, opacity: c.opacity }}
             />
           ))}

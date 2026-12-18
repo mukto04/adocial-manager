@@ -80,10 +80,10 @@ function OrbitItem({ item, index, progress }: { item: Item; index: number; progr
       <span className="flex h-16 w-16 md:h-[90px] md:w-[90px] items-center justify-center rounded-[18px] md:rounded-[24px] border border-line bg-paper shadow-[0_8px_20px_-14px_rgba(11,22,51,0.2)] [&_svg]:h-8 [&_svg]:w-8 md:[&_svg]:h-11 md:[&_svg]:w-11">
         {item.image ? (
           <span className="art-well relative h-11 w-11 rounded-[10px] md:h-16 md:w-16 md:rounded-[14px]">
-            <Image src={item.image} alt="" fill sizes="64px" className="object-contain mix-blend-multiply" />
+            <Image src={item.image} alt="" width={64} height={64} className="h-full w-full object-contain mix-blend-multiply" />
           </span>
         ) : item.platform === "meta" ? (
-          <Image src="/images/platforms/meta.webp" alt="" width={360} height={359} sizes="90px" className="h-10 w-10 md:h-14 md:w-14 object-contain" />
+          <Image src="/images/platforms/meta.webp" alt="" width={56} height={56} className="h-10 w-10 md:h-14 md:w-14 object-contain" />
         ) : item.platform ? (
           <PlatformIcon id={item.platform} />
         ) : Icon ? (
