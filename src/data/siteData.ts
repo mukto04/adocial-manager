@@ -33,7 +33,7 @@ export const SITE_META = {
 };
 
 export const CONTACT = {
-  email: "hello@adocial.com",
+  email: "adocial07@gmail.com",
   whatsappNumber: "447882760266",
   whatsappDisplay: "+44 7882 760266",
   whatsappLink:
