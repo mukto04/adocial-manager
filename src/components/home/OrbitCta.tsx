@@ -58,11 +58,11 @@ export function OrbitCta({ afterWhite = false }: { afterWhite?: boolean }) {
     >
       {afterWhite && <CloudEdge from="white" to="canvas" />}
       <Container>
-        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft px-5 pt-12 pb-8 text-center md:pt-[310px] md:pb-[130px]">
+        <div className="relative isolate flex flex-col items-center overflow-hidden rounded-[30px] bg-brand-tint-soft px-5 pt-12 pb-8 text-center md:pt-[235px] md:pb-[110px] lg:pt-[280px] lg:pb-[120px] xl:pt-[310px] xl:pb-[130px]">
           {/* Desktop ring: centred, 16px from the top, clipped by the card. */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute top-4 left-1/2 -z-10 hidden aspect-square w-[clamp(1000px,calc(100%-80px),1200px)] -translate-x-1/2 md:block"
+            className="pointer-events-none absolute top-4 left-1/2 -z-10 hidden aspect-square w-[clamp(660px,calc(100%-48px),1200px)] -translate-x-1/2 md:block lg:w-[clamp(860px,calc(100%-64px),1200px)]"
           >
             <div className="relative h-full w-full animate-[orbit-spin_82s_linear_infinite] will-change-transform motion-reduce:animate-none">
               {tiles.map((src, i) => (

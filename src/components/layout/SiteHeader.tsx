@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { MenuPreview } from "@/components/layout/MenuPreview";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { useSiteData } from "@/i18n/site-data";
@@ -178,7 +178,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 width={300}
                 height={78}
                 priority
-                className="h-[22px] md:h-6 w-auto object-contain dark:brightness-[1.35]"
+                className="h-[26px] md:h-7 w-auto object-contain dark:brightness-[1.35]"
               />
             </Link>
             <div className="justify-self-end -me-2 flex items-center gap-0.5">
@@ -218,18 +218,18 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                  * step back to muted ink. No dividers.
                  */}
                 <nav aria-label={t("primaryNavigation")}>
-                  <ul ref={listRef} className="relative -mx-4 flex flex-col gap-1">
-                    {/* One shared highlight (pill + arrow) that glides to the lit row. */}
+                  <ul ref={listRef} className="relative -mx-1 flex flex-col gap-1 md:-mx-4">
+                    {/* One shared concentric pill + circle arrow that glides to the lit row. */}
                     <span
                       aria-hidden="true"
                       className={cn(
-                        "pointer-events-none absolute inset-x-0 top-0 flex items-center justify-end rounded-[18px] bg-canvas px-4 transition-[transform,height,opacity] duration-500 motion-reduce:transition-none",
+                        "pointer-events-none absolute inset-x-0 top-0 flex items-center justify-end rounded-full bg-canvas pe-1.5 transition-[transform,height,opacity] duration-500 motion-reduce:transition-none",
                         EASE,
                         hl ? "opacity-100" : "opacity-0",
                       )}
                       style={hl ? { transform: `translateY(${hl.top}px)`, height: hl.height } : undefined}
                     >
-                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-strong text-white">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-strong text-white md:h-10 md:w-10">
                         <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" />
                       </span>
                     </span>
@@ -246,7 +246,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                             onFocus={() => setPreview(item.href)}
                             aria-current={active ? "page" : undefined}
                             data-href={item.href}
-                            className="relative flex items-center gap-4 rounded-[18px] py-2.5 ps-4 pe-16 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                            className="relative flex items-center gap-4 rounded-full py-2.5 ps-4 pe-14 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
                           >
                             <span
                               className={cn(
@@ -276,21 +276,25 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 {...reveal(420)}
                 className={cn(
                   reveal(420).className,
-                  "mt-8 md:mt-10 grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:gap-12 type-body text-ink-secondary",
+                  "mt-6 grid gap-4 border-t border-line pt-5 md:mt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:items-center md:gap-12 md:pt-6",
                 )}
               >
-                <span>{SITE_META.tagline}</span>
+                <span className="type-accent-sm text-ink-secondary">{SITE_META.tagline}</span>
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <a href={`mailto:${CONTACT.email}`} className="transition-colors hover:text-ink">
+                  <a
+                    href={`mailto:${CONTACT.email}`}
+                    className="inline-flex items-center gap-2 rounded-full border border-line bg-canvas px-3.5 py-2 type-label-medium text-ink transition-colors hover:border-brand/40 hover:text-brand-ink"
+                  >
+                    <Mail className="h-3.5 w-3.5 text-brand-ink" aria-hidden="true" />
                     {CONTACT.email}
                   </a>
                   <Link
                     href="/contact"
                     onClick={close}
-                    className="inline-flex items-center gap-2 transition-colors hover:text-ink"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-brand px-4 py-2 type-label-medium text-white shadow-[0_10px_24px_-12px_rgba(39,95,235,0.65)] transition-colors hover:bg-brand-strong"
                   >
                     {t("letsTalk")}
-                    <span className="h-2 w-2 rounded-full bg-brand" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" aria-hidden="true" />
                   </Link>
                 </div>
               </div>

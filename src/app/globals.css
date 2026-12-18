@@ -894,6 +894,14 @@ html.lenis body {
   line-height: var(--line-height-heading);
   letter-spacing: 0;
 }
+.type-accent-sm {
+  font-family: var(--font-accent-family);
+  font-style: italic;
+  font-size: var(--type-list);
+  font-weight: var(--font-regular);
+  line-height: var(--line-height-subheading);
+  letter-spacing: 0.01em;
+}
 
 /* Home closing CTA: tile ring turns once per cycle (see OrbitCta). */
 @keyframes orbit-spin {
@@ -922,10 +930,15 @@ html.lenis body {
   width: 0.7em;
   height: 0.7em;
 }
-/* Top bar edges line up with the link columns (8% under 1440px, 14% at 1440px+). */
-@container (min-width: 621px) and (max-width: 1439px) {
+/* Top bar edges line up with the link columns across tablet (7%), mid-desktop (10%), and wide desktop (14%). */
+@container (min-width: 621px) and (max-width: 1100px) {
   .adocial-tear .tpf-top {
-    padding: 0 8%;
+    padding: 0 7%;
+  }
+}
+@container (min-width: 1101px) and (max-width: 1439px) {
+  .adocial-tear .tpf-top {
+    padding: 0 10%;
   }
 }
 @container (min-width: 1440px) {

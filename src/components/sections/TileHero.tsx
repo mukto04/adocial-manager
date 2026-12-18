@@ -46,8 +46,8 @@ export function TileHero({
   const reduce = useReducedMotion();
 
   return (
-    <section className="bg-paper pt-24 pb-16 md:pt-32 md:pb-20">
-      <Container className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-12">
+    <section className="bg-paper pt-24 pb-16 md:pt-28 md:pb-24 lg:pb-28">
+      <Container className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:gap-8 xl:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] xl:gap-12">
         <div>
           <Reveal {...softReveal}>
             <SectionLabel>{eyebrow}</SectionLabel>
@@ -71,14 +71,14 @@ export function TileHero({
           </Reveal>
         </div>
 
-        <ul className="grid grid-cols-3 gap-3 md:gap-5">
+        <ul className="grid grid-cols-3 gap-3 md:gap-4 xl:gap-5">
           {tiles.map((t, i) => (
             <m.li
               key={t.id}
               initial={reduce ? false : { opacity: 0, y: 28 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: reduce ? 0 : 0.55, delay: reduce ? 0 : 0.08 + i * 0.08, ease: EASE }}
-              className={i === 1 ? "translate-y-4 sm:translate-y-8 md:translate-y-12" : undefined}
+              className={i === 1 ? "translate-y-4 sm:translate-y-6 lg:translate-y-8 xl:translate-y-10" : undefined}
             >
               <Link
                 href={t.href}
@@ -111,7 +111,7 @@ export function TileHero({
                     )}
                   />
                 </span>
-                <span className="mt-2.5 block text-center type-body-medium leading-snug text-ink sm:mt-4 sm:text-start">{t.title}</span>
+                <span className="mt-3 block text-center type-label-medium leading-snug text-ink text-balance sm:mt-4">{t.title}</span>
               </Link>
             </m.li>
           ))}

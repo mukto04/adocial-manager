@@ -91,7 +91,7 @@ export function ProcessSteps() {
                   onClick={() => setActive(i)}
                   onKeyDown={(e) => onKeyDown(e, i)}
                   className={cn(
-                    "relative isolate flex h-12 cursor-pointer items-center justify-center rounded-[14px] px-4 text-center transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 md:h-14",
+                    "relative isolate flex min-h-12 cursor-pointer items-center justify-center rounded-[14px] px-2.5 py-2 text-center transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 md:min-h-14 md:px-3 xl:px-4",
                     selected ? "text-brand-ink" : "text-ink-muted hover:text-ink"
                   )}
                 >
@@ -108,7 +108,7 @@ export function ProcessSteps() {
                   <span className="type-label-medium lg:hidden">
                     {s.number}
                   </span>
-                  <span className="sr-only truncate type-body-medium lg:not-sr-only">{s.title}</span>
+                  <span className="sr-only type-label-medium leading-snug lg:not-sr-only">{s.title}</span>
                 </button>
               );
             })}
@@ -127,12 +127,12 @@ export function ProcessSteps() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: reduce ? 0 : 0.22, ease: EASE }}
-                className="flex flex-col rounded-[24px] border border-line bg-paper p-5 md:p-10"
+                className="flex flex-col rounded-[24px] border border-line bg-paper p-5 md:p-8 xl:p-10"
               >
                 <p className="type-accent text-brand-ink">{step.timing}</p>
                 <h3 className="mt-2.5 type-h3 text-ink md:mt-3">{step.title}</h3>
                 <p className="mt-3 max-w-[480px] type-body text-ink-secondary md:mt-4">{step.description}</p>
-                <ul className="mt-5 mb-2 grid gap-2.5 sm:grid-cols-2 sm:gap-x-6 md:mt-6 md:mb-8">
+                <ul className="mt-5 mb-2 grid gap-2.5 sm:grid-cols-2 sm:gap-x-5 md:mt-6 md:mb-8">
                   {step.points.map((pt) => (
                     <li key={pt} className="flex items-start gap-2.5 type-body-sm text-ink">
                       <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-ink">
@@ -165,7 +165,7 @@ export function ProcessSteps() {
               </m.div>
             </AnimatePresence>
 
-            <div className="relative flex flex-col overflow-hidden rounded-[24px] bg-night p-5 text-white md:min-h-[380px] md:p-10">
+            <div className="relative flex flex-col overflow-hidden rounded-[24px] bg-night p-5 text-white md:p-8 lg:min-h-[380px] xl:p-10">
               {/* Rounded-tile pattern, screened onto the navy so only its lighter tiles show. */}
               <Image
                 src="/images/patterns/tile-grid.webp"
@@ -175,37 +175,41 @@ export function ProcessSteps() {
                 className="pointer-events-none object-cover opacity-85 mix-blend-screen"
               />
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-br from-black/15 to-black/35" />
-              <div className="relative mb-3 flex items-start justify-between gap-4 md:pointer-events-none md:mb-0 md:block">
-                <span aria-hidden="true" className="font-display type-h1 leading-none text-white/12 tabular-nums md:hidden">
-                  {step.number}
-                </span>
-                <AnimatePresence mode="wait" initial={false}>
-                  <m.div
-                    key={step.number}
-                    aria-hidden="true"
-                    initial={{ opacity: 0, scale: 0.88, rotate: -6 }}
-                    animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                    exit={{ opacity: 0, scale: 0.92, rotate: 4 }}
-                    transition={{ duration: reduce ? 0 : 0.32, ease: EASE }}
-                    className="relative h-[104px] w-[104px] shrink-0 md:pointer-events-none md:absolute md:end-8 md:top-6 md:h-[230px] md:w-[230px]"
-                  >
-                    <Image src={STEP_ART[active % STEP_ART.length]} alt="" fill sizes="(min-width: 768px) 230px, 104px" className="object-contain" />
-                  </m.div>
-                </AnimatePresence>
+
+              <div className="flex flex-col md:flex-row-reverse md:items-center md:justify-between md:gap-8 lg:mt-auto lg:block">
+                <div className="relative mb-3 flex items-start justify-between gap-4 md:mb-0 md:shrink-0 md:block lg:static lg:pointer-events-none">
+                  <span aria-hidden="true" className="font-display type-h1 leading-none text-white/12 tabular-nums md:hidden">
+                    {step.number}
+                  </span>
+                  <AnimatePresence mode="wait" initial={false}>
+                    <m.div
+                      key={step.number}
+                      aria-hidden="true"
+                      initial={{ opacity: 0, scale: 0.88, rotate: -6 }}
+                      animate={{ opacity: 1, scale: 1, rotate: 0 }}
+                      exit={{ opacity: 0, scale: 0.92, rotate: 4 }}
+                      transition={{ duration: reduce ? 0 : 0.32, ease: EASE }}
+                      className="relative h-[104px] w-[104px] shrink-0 md:h-[176px] md:w-[176px] lg:pointer-events-none lg:absolute lg:end-8 lg:top-6 lg:h-[185px] lg:w-[185px] xl:h-[225px] xl:w-[225px]"
+                    >
+                      <Image src={STEP_ART[active % STEP_ART.length]} alt="" fill sizes="(min-width: 1280px) 225px, (min-width: 768px) 176px, 104px" className="object-contain" />
+                    </m.div>
+                  </AnimatePresence>
+                </div>
+
+                <div className="relative min-w-0 flex-1">
+                  <p className="type-label-medium text-white/70">{t("deliverable")}</p>
+                  <p className="mt-2 type-h5 text-white lg:max-w-[58%] xl:max-w-[62%]">{step.deliverable}</p>
+                  {/* Kept clear of the step art in the top-right corner on desktop. */}
+                  <p className="mt-2 type-body text-white/75 lg:max-w-[58%] xl:max-w-[62%]">{step.summary}</p>
+                  <p className="mt-4 flex w-full max-w-full flex-col gap-0.5 rounded-2xl bg-white/[0.08] px-4 py-2.5 type-label-medium text-white ring-1 ring-inset ring-white/15 sm:inline-flex sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2 sm:rounded-full sm:bg-white/10 sm:px-3.5 sm:py-1.5">
+                    <span className="text-white/60">{t("outcome")}</span>
+                    <span>{step.outcome}</span>
+                  </p>
+                </div>
               </div>
 
-              <div className="relative mt-auto">
-                <p className="type-label-medium text-white/70">{t("deliverable")}</p>
-                <p className="mt-2 type-h5 text-white md:max-w-[62%]">{step.deliverable}</p>
-                {/* Kept clear of the step art in the top-right corner. */}
-                <p className="mt-2 type-body text-white/75 md:max-w-[62%]">{step.summary}</p>
-                <p className="mt-4 flex w-full max-w-full flex-col gap-0.5 rounded-2xl bg-white/[0.08] px-4 py-2.5 type-label-medium text-white ring-1 ring-inset ring-white/15 sm:inline-flex sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2 sm:rounded-full sm:bg-white/10 sm:px-3.5 sm:py-1.5">
-                  <span className="text-white/60">{t("outcome")}</span>
-                  <span>{step.outcome}</span>
-                </p>
-
-                {/* Same height as the arrow row in the white card (pt-5 + 44px buttons) so the dividers line up. */}
-                <div className="mt-6 flex min-h-[56px] items-center gap-2 border-t border-white/[0.06] pt-4 md:mt-8 md:min-h-[64px] md:pt-5" aria-hidden="true">
+              {/* Same height as the arrow row in the white card (pt-5 + 44px buttons) so the dividers line up. */}
+              <div className="relative mt-6 flex min-h-[56px] items-center gap-2 border-t border-white/[0.06] pt-4 md:mt-8 md:min-h-[64px] md:pt-5" aria-hidden="true">
                   {PROCESS_STEPS.map((s, i) => (
                     <span
                       key={s.number}
@@ -226,7 +230,6 @@ export function ProcessSteps() {
                     </span>
                   ))}
                 </div>
-              </div>
             </div>
           </div>
         </div>

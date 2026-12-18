@@ -14,7 +14,7 @@ export function PricingSection({ headingLevel = "h2" }: { headingLevel?: "h2" | 
       <Container>
         <SplitHeading soft as={headingLevel} label={PRICING.eyebrow} lead={PRICING.heading} muted={PRICING.headingMuted} />
 
-        <div className="mt-12 grid grid-cols-1 gap-4 md:mt-16 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-4 md:mt-16 lg:grid-cols-2">
           {PRICING.plans.map((p, i) => (
             <Reveal key={p.id} {...softReveal} delay={i * 0.15}>
               <article

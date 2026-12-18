@@ -11,10 +11,10 @@ export function InsightsBlock() {
     <section id="insights" className="relative bg-canvas py-14 md:py-28">
       <CloudEdge from="white" to="canvas" />
       <Container className="relative">
-        {/* Same header as the other sections: split heading left, its companion on the right. */}
-        <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-12">
+        {/* Same header as the other sections: stacked cleanly on mobile/tablet, split heading + companion on lg+. */}
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <SplitHeading soft label={INSIGHTS_INTRO.eyebrow} lead={INSIGHTS_INTRO.heading} muted={INSIGHTS_INTRO.headingAccent} />
-          <Reveal {...softReveal} delay={0.1} className="md:max-w-[400px]">
+          <Reveal {...softReveal} delay={0.1} className="max-w-[540px] lg:max-w-[400px]">
             <p className="type-body text-ink-secondary">{INSIGHTS_INTRO.copy}</p>
           </Reveal>
         </div>

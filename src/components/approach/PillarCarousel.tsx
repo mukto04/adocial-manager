@@ -81,12 +81,13 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
   const [focused, setFocused] = useState(false);
   const [desktop, setDesktop] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
   const inView = useInView(ref, { amount: 0.4 });
   const reduce = useReducedMotion();
   const running = desktop && inView && !hovered && !focused && !reduce;
 
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
+    const mq = window.matchMedia("(min-width: 1280px)");
     const update = () => setDesktop(mq.matches);
     update();
     mq.addEventListener("change", update);
@@ -99,7 +100,14 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
     return () => window.clearTimeout(timer);
   }, [running, active]);
 
-  const step = (d: 1 | -1) => setActive((a) => (a + d + TOTAL) % TOTAL);
+  const step = (d: 1 | -1) => {
+    if (desktop) {
+      setActive((a) => (a + d + TOTAL) % TOTAL);
+      return;
+    }
+    const dir = document.documentElement.dir === "rtl" ? -d : d;
+    listRef.current?.scrollBy({ left: dir * 356, behavior: reduce ? "auto" : "smooth" });
+  };
 
   return (
     <>
@@ -125,7 +133,7 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
         </div>
       </div>
 
-      <Reveal yOffset={24} duration={0.6} className="mt-8 md:mt-14 lg:mt-8">
+      <Reveal yOffset={24} duration={0.6} className="mt-8 md:mt-14 xl:mt-8">
         <div
           ref={ref}
           onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(true)}
@@ -135,8 +143,9 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
           className="@container"
         >
           <ul
+            ref={listRef}
             aria-label={t("listLabel")}
-            className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:-mx-[30px] md:scroll-px-[30px] md:px-[30px] lg:relative lg:mx-0 lg:block lg:h-[480px] lg:overflow-visible lg:px-0 lg:pb-0 lg:[--off:calc((100cqw_-_var(--u)*5.35_-_64px)/2)] lg:[--u:max(calc((100cqw_-_64px)/5.35),min(280px,calc((100vw_-_112px)/5.35)))]"
+            className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:-mx-[30px] md:scroll-px-[30px] md:px-[30px] xl:relative xl:mx-0 xl:block xl:h-[480px] xl:overflow-visible xl:px-0 xl:pb-0 xl:[--off:calc((100cqw_-_var(--u)*5.35_-_64px)/2)] xl:[--u:max(calc((100cqw_-_64px)/5.35),min(280px,calc((100vw_-_112px)/5.35)))]"
           >
             {PROCESS_PILLARS.map((p, i) => {
               const Icon = ICONS[p.icon];
@@ -148,22 +157,22 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                   data-open={open || undefined}
                   style={{ "--x": slotX(slotOf(i, active)) } as CSSProperties}
                   className={cn(
-                    "group relative min-h-[340px] w-[min(320px,85vw)] shrink-0 snap-start rounded-[24px] border border-line bg-paper lg:min-h-[440px]",
-                    "lg:absolute lg:top-[55px] lg:left-0 lg:h-[370px] lg:w-(--u) lg:translate-x-(--x) lg:border-transparent lg:bg-brand-tint lg:transition-[translate,top,width,height,background-color,box-shadow] lg:duration-700",
-                    "lg:data-open:z-10 lg:data-open:top-0 lg:data-open:h-[480px] lg:data-open:w-[calc(var(--u)*1.35)] lg:data-open:bg-paper lg:data-open:shadow-[0_24px_48px_-24px_rgba(11,22,51,0.28)]",
-                    gens[i] > 0 && "lg:animate-[pillar-wrap-in_600ms_cubic-bezier(0.22,1,0.36,1)] motion-reduce:animate-none",
+                    "group relative min-h-[340px] w-[min(320px,85vw)] shrink-0 snap-start rounded-[24px] border border-line bg-paper md:w-[calc((100cqw-16px)/2)] lg:w-[340px] xl:min-h-0",
+                    "xl:absolute xl:top-[55px] xl:left-0 xl:z-[2] xl:h-[370px] xl:w-(--u) xl:translate-x-(--x) xl:border-transparent xl:bg-brand-tint xl:transition-[translate,top,width,height,background-color,box-shadow] xl:duration-700",
+                    "xl:data-open:z-10 xl:data-open:top-0 xl:data-open:h-[480px] xl:data-open:w-[calc(var(--u)*1.35)] xl:data-open:bg-paper xl:data-open:shadow-[0_24px_48px_-24px_rgba(11,22,51,0.28)]",
+                    gens[i] > 0 && "xl:z-0 xl:animate-[pillar-wrap-in_600ms_cubic-bezier(0.22,1,0.36,1)] motion-reduce:animate-none",
                     EASE,
                   )}
                 >
-                  {/* Closed face (desktop only) */}
+                  {/* Closed face (xl+ desktop fan only) */}
                   <button
                     type="button"
                     onClick={() => setActive(i)}
                     inert={!desktop || open}
                     aria-label={t("show", { title: p.title })}
                     className={cn(
-                      "absolute top-0 start-0 hidden h-[370px] w-(--u) cursor-pointer flex-col items-start rounded-[24px] p-6 text-start text-brand-ink transition-[opacity,background-color] hover:bg-paper/50 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-strong lg:flex",
-                      open ? "pointer-events-none opacity-0 duration-150" : "opacity-100 delay-300 duration-300",
+                      "absolute top-0 start-0 hidden h-[370px] w-(--u) cursor-pointer flex-col items-start rounded-[24px] p-6 text-start text-brand-ink transition-[opacity,background-color] hover:bg-paper/50 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-strong xl:flex",
+                      open ? "pointer-events-none opacity-0 duration-150" : "opacity-100 delay-75 duration-300",
                     )}
                   >
                     <span className="w-full min-w-0 type-h4 hyphens-auto break-words">{p.title}</span>
@@ -190,12 +199,12 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                     </span>
                   </button>
 
-                  {/* Open face: full card below lg; on desktop drawn at the open width and faded in */}
+                  {/* Open face: full card below xl; on xl+ drawn at the open width and faded in */}
                   <div
                     inert={desktop && !open}
                     className={cn(
-                      "relative flex h-full min-h-[340px] flex-col items-start rounded-[24px] p-5 text-brand-ink sm:p-6 lg:absolute lg:inset-0 lg:min-h-0 lg:right-auto lg:bottom-auto lg:h-[480px] lg:w-[calc(var(--u)*1.35)] lg:bg-linear-to-b lg:from-paper lg:from-55% lg:to-brand-tint-soft/70 lg:p-7 lg:transition-opacity",
-                      open ? "lg:opacity-100 lg:delay-300 lg:duration-400" : "lg:pointer-events-none lg:opacity-0 lg:duration-150",
+                      "relative flex h-full min-h-[340px] flex-col items-start rounded-[24px] p-5 text-brand-ink sm:p-6 xl:absolute xl:inset-0 xl:min-h-0 xl:right-auto xl:bottom-auto xl:h-[480px] xl:w-[calc(var(--u)*1.35)] xl:bg-linear-to-b xl:from-paper xl:from-55% xl:to-brand-tint-soft/70 xl:p-7 xl:transition-opacity",
+                      open ? "xl:opacity-100 xl:delay-75 xl:duration-300" : "xl:pointer-events-none xl:opacity-0 xl:duration-150",
                     )}
                   >
                     <p className="flex items-start gap-3">
@@ -203,20 +212,20 @@ export function PillarCarousel({ header }: { header?: ReactNode }) {
                       <span className="max-w-[170px] pt-3 type-body font-medium leading-snug! text-brand-ink/80">{p.unit}</span>
                     </p>
 
-                    {/* Name tag with a cursor-style pointer on desktop where it hangs off the card's right edge;
-                    on mobile/tablet (< lg) keep it a clean rounded pill without the corner horn. */}
-                    <div className="relative mt-5 w-fit max-w-full lg:mt-5 lg:-me-[84px] lg:self-end lg:z-10 lg:drop-shadow-[0_12px_20px_rgba(37,99,235,0.28)]">
-                      <svg viewBox="0 0 29 29" className="absolute -top-[5px] -start-[5px] hidden h-[29px] w-[29px] text-brand rtl:-scale-x-100 lg:block" aria-hidden="true">
+                    {/* Name tag with a cursor-style pointer on xl+ where it hangs off the card's right edge;
+                    below xl (< 1280px) keep it a clean rounded pill without the corner horn. */}
+                    <div className="relative mt-5 w-fit max-w-full xl:mt-5 xl:-me-[84px] xl:self-end xl:z-10 xl:drop-shadow-[0_12px_20px_rgba(37,99,235,0.28)]">
+                      <svg viewBox="0 0 29 29" className="absolute -top-[5px] -start-[5px] hidden h-[29px] w-[29px] text-brand rtl:-scale-x-100 xl:block" aria-hidden="true">
                         <path d="M0 0 Q14 0 29 5 L29 29 L5 29 Q0 14 0 0 Z" fill="currentColor" />
                       </svg>
-                      <h3 className="relative flex min-h-10 items-center rounded-full bg-brand px-4 py-1.5 type-label-medium text-white lg:h-12 lg:px-5 lg:py-0 lg:whitespace-nowrap">
+                      <h3 className="relative flex min-h-10 items-center rounded-full bg-brand px-4 py-1.5 type-label-medium text-white xl:h-12 xl:px-5 xl:py-0 xl:whitespace-nowrap">
                         {p.title}
                       </h3>
                     </div>
 
-                    <p className="mt-5 type-body text-ink-secondary lg:mt-6">{p.text}</p>
+                    <p className="mt-5 type-body text-ink-secondary xl:mt-6">{p.text}</p>
                     {/* Footer: same note + value pair as the closed cards, aligned side-by-side with the link */}
-                    <div className="mt-auto flex w-full items-end justify-between gap-3 border-t border-dashed border-brand/20 pt-4 dark:border-line-strong lg:flex-wrap lg:gap-4">
+                    <div className="mt-auto flex w-full items-end justify-between gap-4 border-t border-dashed border-brand/20 pt-4 dark:border-line-strong xl:flex-wrap">
                       <p className="min-w-0 flex-1">
                         <span className="block type-label text-ink-secondary">{p.note}</span>
                         <span className="mt-1 block type-h4 text-brand-ink">{p.value}</span>

@@ -27,26 +27,28 @@ export function WhySection() {
             above the carousel box, so add that back. */}
         <Reveal yOffset={24} duration={0.6} className="mt-12 md:mt-[104px] lg:mt-[140px]">
           <div className="overflow-hidden rounded-[24px] bg-night p-6 text-white md:p-10">
-            <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
-              <div className="flex flex-col">
-                <h3 className="type-h3 text-white">{COMPARISON.heading}</h3>
-                <p className="mt-3 max-w-[360px] type-body text-white/75">{COMPARISON.copy}</p>
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-stretch lg:gap-0">
+                <div>
+                  <h3 className="type-h3 text-white">{COMPARISON.heading}</h3>
+                  <p className="mt-3 max-w-[360px] type-body text-white/75">{COMPARISON.copy}</p>
+                </div>
                 {/* Glass cubes: transparent cut-out, so it sits straight on the navy card. */}
                 <Image
                   src="/images/patterns/comparison-cubes.webp"
                   alt=""
                   width={607}
                   height={611}
-                  sizes="(min-width: 1024px) 280px, 180px"
-                  className="mt-8 h-[180px] w-auto self-center lg:mt-auto lg:h-[260px] lg:pt-6"
+                  sizes="(min-width: 1024px) 280px, 160px"
+                  className="h-[150px] w-auto shrink-0 self-center sm:h-[140px] lg:mt-auto lg:h-[260px] lg:pt-6"
                 />
               </div>
 
               <div className="relative">
-                {/* Adocial column panel: runs from the second column to the card's right, bottom (and on lg, top) edges */}
+                {/* Adocial column panel: rounded highlight panel on tablet; bleeds to card edges on lg+. */}
                 <div
                   aria-hidden="true"
-                  className="absolute -top-3 -right-6 -bottom-6 left-[calc(50%_-_12px)] hidden bg-brand sm:block md:-right-10 md:-bottom-10 lg:-top-10"
+                  className="absolute -top-4 -end-4 -bottom-4 start-[calc(50%_-_12px)] hidden rounded-[18px] bg-brand sm:block lg:-top-10 lg:-end-10 lg:-bottom-10 lg:rounded-none"
                 />
 
                 <div className="relative hidden grid-cols-2 gap-6 pb-3 sm:grid">
@@ -62,7 +64,7 @@ export function WhySection() {
                         {other}
                       </span>
                       <span className="flex items-center gap-3 type-body-medium text-white">
-                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand sm:bg-paper sm:text-brand">
+                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand sm:bg-white sm:text-brand">
                           <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
                         </span>
                         <span className="sr-only">Adocial:</span>

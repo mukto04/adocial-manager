@@ -81,10 +81,10 @@ export function RoiCalculator() {
     <section id="roi" className="relative bg-paper py-20 md:py-28">
       <CloudEdge from="canvas" to="white" />
       <Container className="relative">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <SplitHeading soft label={ROI.eyebrow} lead={ROI.heading} muted={ROI.headingMuted} />
           <Reveal {...softReveal} delay={0.1}>
-            <p className="max-w-[440px] type-body text-ink-secondary md:text-body-lg! md:leading-(--line-height-lead)!">{ROI.copy}</p>
+            <p className="max-w-[540px] type-body text-ink-secondary lg:max-w-[440px] lg:text-body-lg! lg:leading-(--line-height-lead)!">{ROI.copy}</p>
           </Reveal>
         </div>
 
@@ -147,7 +147,7 @@ export function RoiCalculator() {
                 {/* Header: title + the inputs being projected */}
                 <div className="flex items-center justify-between gap-3 border-b border-white/20 pb-5">
                   <p className="type-accent text-white">{t("projectedMonthlyReturns")}</p>
-                  <span className="rounded-full bg-white/15 px-3 py-1 type-label-medium text-white tabular-nums">
+                  <span className="shrink-0 whitespace-nowrap rounded-full bg-white/15 px-3 py-1 type-label-medium text-white tabular-nums">
                     {usd(spend)} · {roas.toFixed(1)}x
                   </span>
                 </div>
@@ -159,16 +159,19 @@ export function RoiCalculator() {
                       {usd(gross)}
                     </dd>
                   </div>
-                  <div className="mt-7 grid grid-cols-2 gap-3">
+                  <div className="mt-7 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3">
                     {[
                       { label: t("marginLift"), value: `+${usd(lift)}` },
                       { label: t("returnPerDollar"), value: `$${roas.toFixed(2)}` },
                       { label: t("feeSavedVsAgency"), value: t("perMonth", { amount: usd(saving) }) },
                       { label: t("feeSavedPerYear"), value: usd(saving * 12) },
                     ].map((m) => (
-                      <div key={m.label} className="rounded-[18px] bg-white/10 p-4">
-                        <dt className="type-label text-white/80">{m.label}</dt>
-                        <dd className="mt-2 font-display text-figure-xs leading-none tracking-[-0.04em] text-white tabular-nums">
+                      <div
+                        key={m.label}
+                        className="flex items-center justify-between gap-4 rounded-[16px] bg-white/10 px-4 py-3.5 sm:block sm:rounded-[18px] sm:p-4"
+                      >
+                        <dt className="min-w-0 type-label text-white/80">{m.label}</dt>
+                        <dd className="shrink-0 whitespace-nowrap font-display text-figure-xs leading-none tracking-[-0.04em] text-white tabular-nums sm:mt-2">
                           {m.value}
                         </dd>
                       </div>

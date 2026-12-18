@@ -506,14 +506,25 @@ const CSS =
   ".tpf-copy{white-space:nowrap}.tpf-extra{display:flex}" +
   ".tpf-credit{grid-column:2;grid-row:1;font-size:var(--font-caption,.75rem);letter-spacing:.08em;text-transform:uppercase;opacity:.62;white-space:nowrap;text-align:center}" +
   ".tpf-handle{grid-column:3;grid-row:1;justify-self:end;white-space:nowrap}" +
-  // mid widths (< 1440px): keep link columns clear of the tear slope, tighten bottom rows cleanly
+  // mid widths (< 1440px): keep link columns clear of the tear slope and side links clear of the wordmark
   "@container (max-width: 1480px){.tpf-foot{grid-template-columns:1fr auto}.tpf-credit{grid-column:1/-1;grid-row:1}.tpf-left{grid-row:2}.tpf-handle{grid-column:2;grid-row:2}}" +
-  "@container (max-width: 1439px) and (min-width: 621px){" +
-  ".tpf-col{top:24.5%;gap:max(4px,.65cqmin)}.tpf-col.l{left:8%}.tpf-col.r{right:8%}.tpf-col ul{gap:max(3px,.45cqmin)}" +
-  ".tpf-pin{top:66%}.tpf-brand{top:64%}.tpf-side:has(.tpf-side-img){top:73.5%}.tpf-foot{padding:0 8%;bottom:4%;row-gap:10px}" +
+  "@container (max-width: 1439px) and (min-width: 1101px){" +
+  ".tpf-col{top:24.5%;gap:max(4px,.65cqmin)}.tpf-col.l{left:10%}.tpf-col.r{right:10%}.tpf-col ul{gap:max(3px,.45cqmin)}" +
+  ".tpf-pin{top:66%}.tpf-brand{top:64%}.tpf-side.l{left:22%!important}.tpf-side.r{left:78%!important}.tpf-side:has(.tpf-side-img){top:73.5%}.tpf-foot{padding:0 10%;bottom:4.5%;row-gap:10px}" +
+  "}" +
+  "@container (max-width: 1100px) and (min-width: 621px){" +
+  ".tpf-flank{display:none}" +
+  ".tpf-top{top:8%}.tpf-news{top:13.2%}" +
+  ".tpf-status{top:25%;font-size:var(--font-body-sm,.9375rem)}.tpf-badge{top:28.5%}" +
+  ".tpf-col{top:30.5%;gap:4px;font-size:var(--font-body-sm,.9375rem)}.tpf-col.l{left:7%}.tpf-col.r{right:7%}.tpf-col ul{gap:3px}.tpf-big{margin-top:4px;font-size:var(--type-h3,1.875rem)}" +
+  ".tpf-pin{top:63.5%;width:max(42px,7.2cqmin);height:max(84px,14.4cqmin)}" +
+  ".tpf-brand{top:62%;gap:6px}.tpf-brand-top{order:1;padding:0 .15em}.tpf-word{font-size:var(--type-figure-lg,4.5rem)}" +
+  ".tpf-side{font-size:var(--font-label,.875rem)}.tpf-side.l{left:16%!important}.tpf-side.r{left:84%!important}.tpf-side:has(.tpf-side-img){top:73%;gap:6px}.tpf-side-img{height:2.7em}" +
+  ".tpf-foot{padding:0 7%;bottom:4%;row-gap:10px}" +
   "}" +
   "@container (max-width: 1100px){.tpf-flank{display:none}}" +
   "@media (max-width: 1439px){.tpf{min-height:700px}}" +
+  "@media (max-width: 1100px) and (min-width: 641px){.tpf{min-height:760px}}" +
   "@media (max-width: 640px){.tpf{min-height:800px}}" +
   ".tpf-handle:hover{text-decoration:underline;text-underline-offset:.2em}" +
   // phone column: rearranged vertical rhythm & scaled typography for mobile legibility

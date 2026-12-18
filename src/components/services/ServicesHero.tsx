@@ -3,9 +3,9 @@ import { useTranslations } from "next-intl";
 import { useSiteData } from "@/i18n/site-data";
 
 const IMAGE_FIT: Record<string, string> = {
-  meta: "p-7 md:p-11",
-  google: "p-5 md:p-8",
-  tracking: "p-2 scale-[1.15] md:p-3",
+  meta: "p-6 md:p-8 lg:p-9",
+  google: "p-4 md:p-6 lg:p-7",
+  tracking: "p-2 scale-[1.1] md:p-3",
 };
 
 /** /services opening; tiles jump to each service row below. */

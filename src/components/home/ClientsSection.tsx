@@ -104,19 +104,19 @@ export function ClientsSection() {
             </Cell>
           ))}
           <Cell index={CLIENTS.segments.length} className="h-full lg:col-span-2">
-            <div className="grid h-full grid-cols-1 gap-3 rounded-[24px] bg-brand p-3 text-white md:grid-cols-[1.1fr_1fr]">
-              {/* Art panel: same white panel as the segment cards; on top on phones. */}
-              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-paper md:order-last md:aspect-auto md:min-h-[240px]">
+            <div className="grid h-full grid-cols-1 gap-3 rounded-[24px] bg-brand p-3 text-white lg:grid-cols-[1.1fr_1fr]">
+              {/* Art panel: matches ClientCard panel below lg; splits right side at 2-col lg+. */}
+              <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] bg-paper dark:bg-[radial-gradient(circle_at_45%_32%,#1d2c52_0%,var(--bg-canvas)_82%)] lg:order-last lg:aspect-auto lg:min-h-[240px]">
                 <Image
-                  src="/images/menu/contact-chat-v2.webp"
+                  src="/images/clients/chat-bubbles.webp"
                   alt=""
                   fill
                   sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 90vw"
-                  className="object-contain p-6 md:p-8"
+                  className="object-contain p-5 md:p-6 lg:p-8"
                 />
               </div>
-              <div className="flex flex-col px-4 pt-3 pb-4 md:justify-center md:px-7 md:py-7">
-                <p className="max-w-[16ch] type-h3 text-white">{SERVICES_PAGE.clientsCta.title}</p>
+              <div className="flex flex-col px-4 pt-3 pb-4 lg:justify-center lg:px-7 lg:py-7">
+                <p className="type-h3 text-white lg:max-w-[16ch]">{SERVICES_PAGE.clientsCta.title}</p>
                 <p className="mt-3 max-w-[44ch] type-body text-white/90">{SERVICES_PAGE.clientsCta.text}</p>
                 <Button asChild variant="white" badge="start" className="mt-8 focus-visible:ring-white focus-visible:ring-offset-brand">
                   <Link href="/contact">

@@ -298,11 +298,18 @@ export function CaseStudies({ preview = false, headingLevel = "h2" }: { preview?
       {/* Only the home teaser follows another section; on /results this is the first section. */}
       {preview && <CloudEdge from="white" to="canvas" />}
       <Container className="relative">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div
+          className={cn(
+            "flex flex-col gap-6",
+            preview
+              ? "md:flex-row md:items-end md:justify-between"
+              : "lg:flex-row lg:items-end lg:justify-between lg:gap-12",
+          )}
+        >
           <SplitHeading soft as={headingLevel} label={PROOF.eyebrow} lead={PROOF.heading} muted={PROOF.headingMuted} />
           {!preview && (
             <Reveal {...softReveal} delay={0.1}>
-              <p className="max-w-[40ch] type-body text-ink-secondary md:text-end">{PROOF.copy}</p>
+              <p className="max-w-[42ch] type-body text-ink-secondary lg:text-end">{PROOF.copy}</p>
             </Reveal>
           )}
           {preview && (

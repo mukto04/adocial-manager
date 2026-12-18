@@ -45,7 +45,7 @@ export function EngageTabs() {
 
         <Reveal {...softReveal} delay={0.2} className="mt-12 md:mt-16">
           {/* Service cards stand on the page; the detail panel is its own dark card. */}
-          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,400px)_1fr]">
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,340px)_1fr] xl:grid-cols-[minmax(0,400px)_1fr]">
 
             <div role="tablist" aria-label={t("servicesLabel")} aria-orientation="vertical" className="flex flex-col gap-3">
               {SERVICES.map((s, i) => {

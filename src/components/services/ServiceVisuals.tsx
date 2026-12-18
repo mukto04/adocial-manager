@@ -43,7 +43,7 @@ const drift = (duration: number, delay = 0): Transition => ({
 
 function Source({ children }: { children: React.ReactNode }) {
   return (
-    <p className="absolute bottom-4 left-4 z-10 rounded-full bg-paper/85 px-2.5 py-1 type-small text-ink-muted backdrop-blur-sm md:bottom-5 md:left-5">{children}</p>
+    <p className="absolute bottom-4 left-4 z-10 max-w-[calc(100%-2rem)] truncate rounded-full bg-paper/85 px-2.5 py-1 type-small text-ink-muted backdrop-blur-sm md:bottom-5 md:left-5">{children}</p>
   );
 }
 
@@ -67,7 +67,7 @@ export function MergeVisual() {
   const t = (d: number): Transition => (reduce ? { duration: 0 } : { ...SPRING_FAST, delay: d });
 
   return (
-    <div ref={ref} className="relative h-[230px] w-[250px]">
+    <div ref={ref} className="relative h-[230px] w-[250px] sm:scale-[1.2] md:scale-[1.38] lg:scale-[1.15]">
       {data.inputs.map((name, i) => {
         return (
           <m.div
@@ -82,9 +82,9 @@ export function MergeVisual() {
             <m.div
               animate={loop ? { y: [0, -5] } : { y: 0 }}
               transition={loop ? drift(1.6, i * 0.35) : { duration: 0.3 }}
-              className="relative flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full border border-line bg-paper shadow-[0_6px_16px_-8px_rgba(11,22,51,0.18)]"
+              className="relative flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full border border-line bg-paper shadow-[0_6px_16px_-8px_rgba(11,22,51,0.18)] dark:border-line-strong dark:bg-canvas/90"
             >
-              <Image src={PLACEMENT_IMAGES[i]} alt="" fill sizes="60px" className={cn("object-contain", i < 2 ? "scale-[1.12]" : "p-[9px]")} />
+              <Image src={PLACEMENT_IMAGES[i]} alt="" fill sizes="60px" className={cn("object-contain", i < 2 ? "p-2" : "p-[9px]")} />
             </m.div>
             <span className="sr-only">{name}</span>
           </m.div>
@@ -143,7 +143,7 @@ export function MergeVisual() {
           transition={loop ? { duration: PULSE_CYCLE, times: [0, 0.48, 0.6, 0.8], repeat: Infinity, ease: "easeOut" } : { duration: 0.3 }}
           className="flex h-[46px] items-center gap-2 rounded-full bg-gradient-to-r from-brand-tint via-brand to-brand-strong pr-5 pl-2 whitespace-nowrap text-white shadow-[0_14px_30px_-14px_rgba(39,95,235,0.7)]"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-paper/90 text-brand">
+          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-brand">
             <Check className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
           </span>
           <span className="type-label-medium">{data.result}</span>
@@ -168,7 +168,7 @@ export function BarsVisual() {
 
   return (
     <>
-      <div ref={ref} className="relative flex h-[200px] items-end gap-3 pt-10">
+      <div ref={ref} className="relative flex h-[200px] items-end gap-3 pt-10 sm:scale-[1.15] md:scale-[1.32] lg:scale-[1.14]">
         {data.bars.map((h, i) => {
           const lifted = i === data.highlight;
           return (
@@ -342,7 +342,7 @@ export function MetricsVisual() {
 
   return (
     <>
-      <div ref={ref} className="relative flex w-[310px] max-w-[80%] flex-col" style={{ gap: ROW_GAP }}>
+      <div ref={ref} className="relative flex w-[310px] max-w-[80%] flex-col sm:scale-[1.15] md:scale-[1.28] lg:scale-[1.12]" style={{ gap: ROW_GAP }}>
         {/* One highlight slab behind the rows; it glides to the active row. */}
         <m.span
           aria-hidden="true"

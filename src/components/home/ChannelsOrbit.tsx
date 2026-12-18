@@ -114,7 +114,7 @@ export function ChannelsOrbit() {
     <div ref={ref} className="relative h-[280vh] motion-reduce:h-auto">
       <div
         className="sticky top-0 flex h-screen items-center justify-center overflow-hidden motion-reduce:static motion-reduce:h-[90vh]
-          [--rx:min(40vw,540px)] [--ry:min(34vh,290px)] md:[--rx:min(38vw,540px)]"
+          [--rx:min(40vw,540px)] [--ry:min(30vh,280px)] md:[--rx:min(36vw,540px)] md:[--ry:min(31vh,285px)] lg:[--ry:min(32vh,290px)]"
       >
         <m.h2
           style={{ scale: titleScale, opacity: titleOpacity, y: titleY }}

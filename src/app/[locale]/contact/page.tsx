@@ -99,8 +99,8 @@ export default function ContactPage() {
             <SplitHeading as="h1" soft label={CONTACT_PAGE.eyebrow} lead={CONTACT_PAGE.heading} muted={CONTACT_PAGE.headingMuted} />
 
             <div className="mt-12 grid grid-cols-1 gap-4 md:mt-16 lg:grid-cols-[minmax(0,360px)_1fr] lg:items-start lg:gap-6">
-              {/* Left: ways to reach us, compact rows that stay beside the form */}
-              <Reveal {...softReveal} className="order-2 flex flex-col gap-3 lg:sticky lg:top-28 lg:order-1">
+              {/* Left: ways to reach us, compact rows on desktop, 2-col grid on tablet */}
+              <Reveal {...softReveal} className="order-2 grid grid-cols-1 gap-3 md:grid-cols-2 lg:sticky lg:top-28 lg:order-1 lg:grid-cols-1">
                 {CONTACT_PAGE.reach.map((r) => {
                   const Icon = REACH_ICONS[r.id];
                   const link =
@@ -113,12 +113,12 @@ export default function ContactPage() {
                   const body = (
                     <>
                       <div className="flex items-start gap-4">
-                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint-soft text-brand-ink transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand-ink ring-1 ring-inset ring-brand/20 transition-colors duration-300 dark:bg-[#1b2e5e] dark:text-[#a8c2ff] dark:ring-brand/40 group-hover:bg-brand group-hover:text-white group-hover:ring-brand">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
-                        <div className="min-w-0 flex-1">
-                          <h2 className="pe-10 type-body-medium text-ink">{r.title}</h2>
-                          <p className="mt-0.5 type-label text-ink-secondary">{r.note}</p>
+                        <div className="min-w-0 flex-1 pe-12">
+                          <h2 className="type-body-medium text-ink">{r.title}</h2>
+                          <p className="mt-0.5 type-label leading-snug text-ink-secondary">{r.note}</p>
                         </div>
                       </div>
 
@@ -136,8 +136,8 @@ export default function ContactPage() {
                       <span
                         aria-hidden="true"
                         className={cn(
-                          "absolute top-1 end-1 flex h-[52px] w-[52px] items-center justify-center rounded-full bg-paper text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] transition-colors duration-300",
-                          link && "group-hover:bg-brand group-hover:text-white",
+                          "absolute top-1 end-1 flex h-[52px] w-[52px] items-center justify-center rounded-full bg-paper text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] ring-1 ring-line/80 transition-colors duration-300",
+                          link && "group-hover:bg-brand group-hover:text-white group-hover:ring-brand",
                         )}
                       >
                         {link ? (
@@ -149,8 +149,10 @@ export default function ContactPage() {
                         )}
                       </span>
                       {link ? (
-                        <p className="mt-4 border-t border-line pt-4 type-label-medium text-ink transition-colors group-hover:text-brand-ink">
-                          {link.label}
+                        <p className="mt-auto pt-4">
+                          <span className="block border-t border-line pt-4 type-label-medium text-ink transition-colors group-hover:text-brand-ink">
+                            {link.label}
+                          </span>
                         </p>
                       ) : (
                         <ul className="mt-4 flex flex-wrap gap-1.5 border-t border-line pt-4">
@@ -164,7 +166,7 @@ export default function ContactPage() {
                     </>
                   );
 
-                  const card = "group relative block rounded-[20px] bg-paper p-5 md:p-6";
+                  const card = "group relative flex h-full flex-col rounded-[20px] bg-paper p-5 md:p-6";
                   return link ? (
                     <a
                       key={r.id}
