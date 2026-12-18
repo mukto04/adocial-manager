@@ -16,7 +16,7 @@ const nextConfig = {
     return config;
   },
   experimental: {
-    // inlineCss off: it also copies the full CSS into the RSC payload (~160 KB per page).
+    inlineCss: true,
     optimizePackageImports: ["lucide-react", "framer-motion", "@icons-pack/react-simple-icons"],
   },
   images: {

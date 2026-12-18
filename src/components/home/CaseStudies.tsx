@@ -1,11 +1,11 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { m, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ArrowUpRight, ImageIcon } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, isolateLeadingFigure } from "@/lib/utils";
 import { ArrowBadge, Button } from "@/components/ui/button";
 import { CloudEdge } from "@/components/home/CloudEdge";
 import { Container, SplitHeading } from "@/components/home/primitives";
@@ -27,29 +27,61 @@ function splitLift(lift: string) {
  * spring. The visual slot shows `image` when a case has one, else a
  * placeholder frame.
  */
-function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: number }) {
+function ScrollPopActive({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className: string;
+}) {
   const ref = useRef<HTMLElement>(null);
-  const reduce = useReducedMotion();
-  const { HOME_RESULTS } = useSiteData();
-  const t = useTranslations("ui.CaseStudies");
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start 0.4"] });
   const p = useSpring(scrollYProgress, { stiffness: 180, damping: 28, mass: 0.6 });
   const scale = useTransform(p, [0, 1], [0.88, 1]);
   const y = useTransform(p, [0, 1], [100, 0]);
+  return (
+    <m.article ref={ref} style={{ scale, y }} className={className}>
+      {children}
+    </m.article>
+  );
+}
+
+function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: number }) {
+  const ref = useRef<HTMLElement>(null);
+  const [near, setNear] = useState(false);
+  const reduce = useReducedMotion();
+  const { HOME_RESULTS } = useSiteData();
+  const t = useTranslations("ui.CaseStudies");
   const [liftValue, liftLabel] = splitLift(c.lift);
   const num = String(index + 1).padStart(2, "0");
 
-  return (
-    <m.article
-      ref={ref}
-      style={reduce ? undefined : { scale, y }}
-      className="grid origin-center grid-cols-1 gap-3 rounded-[28px] border border-line bg-paper p-3 shadow-[0_24px_48px_-36px_rgba(11,22,51,0.35)] will-change-transform md:p-4 lg:grid-cols-2 lg:gap-4"
-    >
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || reduce) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setNear(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "800px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [reduce]);
+
+  const cardClass =
+    "grid origin-center grid-cols-1 gap-3 rounded-[28px] border border-line bg-paper p-3 shadow-[0_24px_48px_-36px_rgba(11,22,51,0.35)] will-change-transform md:p-4 lg:grid-cols-2 lg:gap-4";
+
+  const content = (
+    <>
       {/* Copy */}
       <div className={cn("flex flex-col justify-center px-4 py-8 md:px-8 lg:py-12", index % 2 === 1 && "lg:order-last")}>
         <p className="flex items-center gap-2 type-body-sm text-ink-secondary">
           <span className="h-2 w-2 rounded-[2px] bg-brand" aria-hidden="true" />
-          {t("caseLabel", { num, client: c.client })}
+          {/* FSI…PDI isolate the Latin client name so "Co." keeps its period in RTL. */}
+          {t("caseLabel", { num, client: `⁨${c.client}⁩` })}
         </p>
         <h3 className="mt-4 max-w-[22ch] type-h3 text-ink">{c.title}</h3>
 
@@ -92,7 +124,7 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
           <div>
             <p className="type-body-sm text-ink-secondary">{c.sector}</p>
             <p className="mt-1 type-h5 tabular-nums text-ink">
-              {liftValue} <span className="type-body-sm text-ink-secondary">{liftLabel}</span>
+              {isolateLeadingFigure(liftValue)} <span className="type-body-sm text-ink-secondary">{liftLabel}</span>
             </p>
           </div>
           <div role="img" className="flex shrink-0 items-center gap-1.5 pb-1.5" aria-label={t("caseOfTotal", { index: index + 1, total })}>
@@ -102,7 +134,17 @@ function PopCard({ c, index, total }: { c: CaseStudy; index: number; total: numb
           </div>
         </div>
       </div>
-    </m.article>
+    </>
+  );
+
+  if (near && !reduce) {
+    return <ScrollPopActive className={cardClass}>{content}</ScrollPopActive>;
+  }
+
+  return (
+    <article ref={ref} className={cardClass}>
+      {content}
+    </article>
   );
 }
 
@@ -184,9 +226,9 @@ function CaseSelector({ cases }: { cases: CaseStudy[] }) {
               >
                 <span className="min-w-0 flex-1">
                   <span className={cn("block truncate type-body-medium transition-colors", on ? "text-ink" : "text-ink-secondary group-hover:text-ink")}>
-                    {cs.client}
+                    <bdi>{cs.client}</bdi>
                   </span>
-                  <span className={cn("mt-0.5 block truncate type-label tabular-nums", on ? "text-brand-ink" : "text-ink-muted")}>{cs.lift}</span>
+                  <span className={cn("mt-0.5 block truncate type-label tabular-nums", on ? "text-brand-ink" : "text-ink-muted")}>{isolateLeadingFigure(cs.lift)}</span>
                 </span>
               </button>
             );
@@ -252,11 +294,11 @@ function CaseBody({ c, index: i, total }: { c: CaseStudy; index: number; total: 
               </span>
             </div>
 
-            <h3 className="mt-8 type-h3 text-ink">{c.client}</h3>
+            <h3 className="mt-8 type-h3 text-ink"><bdi>{c.client}</bdi></h3>
             <p className="mt-2 max-w-[52ch] type-body text-ink-secondary">{c.title}</p>
 
             <p className="mt-8 flex flex-wrap items-baseline gap-x-3">
-              <span className="type-display tabular-nums text-ink">{liftValue}</span>
+              <span className="type-display tabular-nums text-ink">{isolateLeadingFigure(liftValue)}</span>
               <span className="type-body-medium text-ink-muted">{liftLabel}</span>
             </p>
 

@@ -91,7 +91,12 @@ export const HERO = {
   copy: "We help ambitious businesses reach the right people, generate qualified leads, and make clearer decisions through strategic, performance-focused advertising.",
   primaryCta: { label: "Book a free strategy call", href: "/contact" },
   secondaryCta: { label: "Explore our services", href: "/services" },
-  video: { label: "Watch video", src: "/videos/case-study-sneaker-720.mp4" },
+  video: {
+    label: "Watch video",
+    src: "/videos/hero-720.mp4",
+    webm: "/videos/hero-720.webm",
+    poster: "/videos/hero-poster.webp",
+  },
   note: "Clear strategy. Thoughtful testing. Transparent reporting.",
   principles: ["Signal-led", "Test-driven", "Human clarity"],
   trust: ["Meta Certified Media Buying", "Google Premier Partner", "$3.4M+ Audited Spend"],

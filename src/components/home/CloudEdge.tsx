@@ -2,11 +2,9 @@ import { cn } from "@/lib/utils";
 
 /* Small puffs straddling the seam, sized in % so they scale with width. */
 const PUFFS = [
-  { left: "-4%", width: "26%" },
-  { left: "20%", width: "24%" },
-  { left: "42%", width: "26%" },
-  { left: "64%", width: "24%" },
-  { left: "84%", width: "24%" },
+  { left: "-4%", width: "36%" },
+  { left: "32%", width: "36%" },
+  { left: "68%", width: "36%" },
 ] as const;
 
 const FADE_FROM = { white: "from-paper", canvas: "from-canvas" } as const;

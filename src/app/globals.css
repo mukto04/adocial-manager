@@ -713,6 +713,15 @@ html:not(.motion-ready) [data-reveal] {
   }
 }
 
+@keyframes marquee-scroll-rtl {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
 .animate-marquee-logos {
   display: flex;
   width: max-content;
@@ -725,6 +734,12 @@ html:not(.motion-ready) [data-reveal] {
   width: max-content;
   will-change: transform;
   animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee-logos:dir(rtl),
+.animate-marquee-gallery:dir(rtl),
+.marquee-track:dir(rtl) {
+  animation-name: marquee-scroll-rtl;
 }
 
 .marquee-wrapper:hover .animate-marquee-logos,

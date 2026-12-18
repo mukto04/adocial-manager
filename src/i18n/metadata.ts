@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { LOCALES, type Locale } from "@/i18n/locales";
 
-export type PageKey = "home" | "services" | "approach" | "results" | "pricing" | "contact" | "legal" | "notFound";
+export type PageKey = "home" | "services" | "approach" | "results" | "pricing" | "contact" | "legal" | "notFound" | "offline";
 
 /** "/pricing" in `de` → "/de/pricing"; English keeps unprefixed URLs. */
 export function localizedPath(locale: string, path: string) {

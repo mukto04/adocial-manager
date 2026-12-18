@@ -1,5 +1,3 @@
-"use client";
-
 import { Container, SplitHeading } from "@/components/home/primitives";
 import { BrandMark } from "@/components/home/BrandMark";
 import { CloudEdge } from "@/components/home/CloudEdge";
@@ -119,11 +117,14 @@ export function IntegrationsWall() {
           ))}
         </ul>
 
-        <ul aria-label={t("howWeWork")} className="mx-auto mt-16 flex max-w-[900px] flex-wrap justify-center gap-x-8 gap-y-3 md:mt-20">
+        <ul
+          aria-label={t("howWeWork")}
+          className="mx-auto mt-16 flex w-fit max-w-full flex-col items-start gap-x-8 gap-y-3 sm:w-auto sm:max-w-[900px] sm:flex-row sm:flex-wrap sm:justify-center md:mt-20"
+        >
           {PLATFORM_TRUST.map((t) => (
-            <li key={t} className="flex items-center gap-2.5 type-body text-ink-secondary">
-              <Check className="h-4 w-4 shrink-0 text-brand" strokeWidth={2.5} aria-hidden="true" />
-              {t}
+            <li key={t} className="flex items-start gap-2.5 type-body text-ink-secondary">
+              <Check className="mt-[0.35em] h-4 w-4 shrink-0 text-brand" strokeWidth={2.5} aria-hidden="true" />
+              <span>{t}</span>
             </li>
           ))}
         </ul>

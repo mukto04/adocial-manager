@@ -5,6 +5,7 @@ import { Container } from "@/components/home/primitives";
 import { ProofChip } from "@/components/home/ProofChip";
 import { TapeMarquee } from "@/components/home/TapeMarquee";
 import { useSiteData } from "@/i18n/site-data";
+import { isolateLeadingFigure } from "@/lib/utils";
 
 // Desktop orbit positions + tilt for the four chips (order matches HOME.proof.chips).
 const CHIP_LAYOUT = [
@@ -112,7 +113,7 @@ export function ProofSection() {
                         <dl className="relative z-10 flex flex-col-reverse items-center">
                           <dt className="mt-2 type-body-sm md:type-body lg:text-body-lg text-ink-secondary">{b.label}</dt>
                           <dd className="mt-4 font-display text-figure-sm font-semibold leading-none tracking-[-0.03em] text-ink md:type-stat lg:text-[length:var(--type-h1)]">
-                            {b.value}
+                            {isolateLeadingFigure(b.value)}
                           </dd>
                         </dl>
                       </div>

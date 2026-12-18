@@ -28,7 +28,7 @@ function Tape({
             <li
               key={`${dup}-${w}`}
               className={cn(
-                "flex shrink-0 items-center gap-5 pr-5 md:gap-7 md:pr-7 font-display font-bold uppercase leading-none tracking-[-0.02em] text-marquee",
+                "flex shrink-0 items-center gap-5 pe-5 md:gap-7 md:pe-7 font-display font-bold uppercase leading-none tracking-[-0.02em] text-marquee",
                 textClass,
               )}
             >

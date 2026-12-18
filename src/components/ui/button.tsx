@@ -14,12 +14,12 @@ const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          "bg-brand-strong border-brand-strong text-white hover:bg-brand-deep hover:border-brand-deep shadow-[0_10px_30px_-12px_rgba(26,69,184,0.55)]",
+          "bg-brand-strong border-brand-strong text-white hover:bg-brand-deep hover:border-brand-deep dark:bg-[#1e5ae8] dark:border-[#1e5ae8] dark:hover:bg-[#1749c4] dark:hover:border-[#1749c4] shadow-[0_10px_30px_-12px_rgba(26,69,184,0.55)]",
         secondary:
           "bg-paper border-line-strong text-ink hover:border-brand-strong hover:text-brand-ink",
         // Brand pill, usually with a white <ArrowBadge />.
         pill:
-          "bg-brand border-brand text-white shadow-[0_12px_28px_-12px_rgba(39,95,235,0.6)] hover:bg-brand-strong dark:hover:bg-brand-deep hover:border-brand-strong dark:hover:border-brand-deep",
+          "bg-brand border-brand text-white shadow-[0_12px_28px_-12px_rgba(39,95,235,0.6)] hover:bg-brand-strong dark:bg-[#1e5ae8] dark:border-[#1e5ae8] dark:hover:bg-[#1749c4] hover:border-brand-strong dark:hover:border-[#1749c4]",
         // Soft tinted pill with a brand border and trailing arrow.
         "pill-outline":
           "bg-brand-tint-soft border-2 border-brand text-brand-ink hover:bg-brand-tint",
@@ -31,8 +31,8 @@ const buttonVariants = cva(
       },
       // Side that holds a round badge: tighter padding so it sits concentric.
       badge: {
-        start: "pl-1.5",
-        end: "pr-1.5",
+        start: "ps-1.5",
+        end: "pe-1.5",
       },
     },
     defaultVariants: {

@@ -37,6 +37,15 @@ const twMerge = extendTailwindMerge({
 });
 
 /**
+ * Wraps a leading figure ("+1,180%", "−64%", "<2", "$50k") in LRI…PDI marks so
+ * it keeps its left-to-right order inside RTL text: without them the sign
+ * drifts to the far end ("1,180%+") and "<" mirrors. No-op for LTR pages.
+ */
+export function isolateLeadingFigure(text: string) {
+  return text.replace(/^([+\-−<>≈~]?[$€£]?\d[\d.,:]*[%kKmMxX]?\+?)/, "⁦$1⁩");
+}
+
+/**
  * Merges Tailwind CSS classes safely, resolving style conflicts.
  */
 export function cn(...inputs: ClassValue[]) {

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import dynamic from "next/dynamic";
-import { LazyMotion, MotionConfig } from "framer-motion";
+import { domAnimation, LazyMotion, MotionConfig } from "framer-motion";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 
@@ -12,17 +12,6 @@ const Toaster = dynamic(
 );
 
 const USER_SCROLL_EVENTS = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
-
-const loadFeatures = () =>
-  new Promise<typeof import("framer-motion")["domAnimation"]>((resolve) => {
-    const load = () => import("framer-motion").then((mod) => resolve(mod.domAnimation));
-    const rIC =
-      typeof window !== "undefined"
-        ? (window.requestIdleCallback as ((cb: () => void, opts?: { timeout: number }) => number) | undefined)
-        : undefined;
-    if (rIC) rIC(load, { timeout: 600 });
-    else setTimeout(load, 250);
-  });
 
 export function ClientProviders({ children }: { children: React.ReactNode }) {
   // Scroll reveals start hidden only once React has hydrated. Until then (or if
@@ -50,7 +39,7 @@ export function ClientProviders({ children }: { children: React.ReactNode }) {
 
   return (
     <ThemeProvider>
-    <LazyMotion features={loadFeatures}>
+    <LazyMotion features={domAnimation}>
       <MotionConfig reducedMotion="user">
         <SmoothScroll />
         {children}

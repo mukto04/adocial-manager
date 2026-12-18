@@ -61,11 +61,11 @@ export function PlatformsSection() {
       </Reveal>
 
       <Reveal yOffset={20} delay={0.1} className="mx-auto max-w-[1320px] px-5 md:px-[30px] 2xl:px-0">
-        <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+        <ul className="mx-auto mt-10 flex w-fit max-w-full flex-col items-start gap-x-8 gap-y-3 sm:w-auto sm:flex-row sm:flex-wrap sm:justify-center">
           {PLATFORM_TRUST.map((item) => (
-            <li key={item} className="inline-flex items-center gap-2 type-label-medium text-ink">
-              <Check className="h-4 w-4 text-brand-ink" aria-hidden="true" />
-              {item}
+            <li key={item} className="inline-flex items-start gap-2 type-label-medium text-ink">
+              <Check className="mt-[0.2em] h-4 w-4 shrink-0 text-brand-ink" aria-hidden="true" />
+              <span>{item}</span>
             </li>
           ))}
         </ul>

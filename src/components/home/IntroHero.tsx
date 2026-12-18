@@ -297,7 +297,12 @@ export function IntroHero() {
               <ArrowIcon />
             </Link>
           </Button>
-          <VideoButton src={HERO.video.src} label={HERO.video.label} />
+          <VideoButton
+            src={HERO.video.src}
+            webm={HERO.video.webm}
+            poster={HERO.video.poster}
+            label={HERO.video.label}
+          />
         </div>
       </m.div>
 

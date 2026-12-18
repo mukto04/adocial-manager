@@ -25,11 +25,18 @@ const BLUR_BANDS = [
   { blur: "blur(12px)", mask: "linear-gradient(to bottom, transparent 75%, #000 100%)" },
 ];
 
-/** Label that rolls up to a second copy on hover, one letter after another. */
+// Cursive scripts (Arabic, Persian…) join letters: splitting them into spans breaks the shaping.
+const JOINING_SCRIPT = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/;
+
+/**
+ * Label that rolls up to a second copy on hover, one letter after another
+ * (one word after another for joining scripts, so letters stay connected).
+ */
 function RollingLabel({ text }: { text: string }) {
+  const units = JOINING_SCRIPT.test(text) ? text.split(/(\s+)/).filter(Boolean) : Array.from(text);
   return (
     <span className="relative inline-flex overflow-hidden" aria-label={text}>
-      {Array.from(text).map((ch, i) => (
+      {units.map((ch, i) => (
         <span
           key={i}
           aria-hidden="true"
@@ -37,7 +44,7 @@ function RollingLabel({ text }: { text: string }) {
           style={{ transitionDelay: `${i * 18}ms` }}
         >
           {ch === " " ? " " : ch}
-          <span className="absolute left-0 top-full">{ch === " " ? " " : ch}</span>
+          <span className="absolute start-0 top-full">{ch === " " ? " " : ch}</span>
         </span>
       ))}
     </span>
