@@ -59,16 +59,6 @@ export function IntegrationsWall() {
   const { HOME, PLATFORM_TRUST } = useSiteData();
   const t = useTranslations("ui.IntegrationsWall");
   const { eyebrow, heading, headingMuted, items } = HOME.integrations;
-  const columns: Item[][] = [];
-  for (let i = 0; i < items.length; i += 2) columns.push(items.slice(i, i + 2));
-
-  // Mobile (<640px): balanced 4-3-4-3 alternating rows so there are zero lonely trailing tiles.
-  const mobileRows = [
-    items.slice(0, 4),
-    items.slice(4, 7),
-    items.slice(7, 11),
-    items.slice(11, 14),
-  ];
 
   return (
     <section className="relative overflow-x-clip bg-paper py-24 md:py-32">
@@ -83,37 +73,13 @@ export function IntegrationsWall() {
           />
         </div>
 
-        {/* Mobile (<640px): symmetric 4-3-4-3 staggered brick grid */}
-        <div
-          role="region"
-          aria-label={t("supportedPlatforms")}
-          className="mx-auto mt-14 flex flex-col items-center gap-3 sm:hidden"
-        >
-          {mobileRows.map((row, rIdx) => (
-            <ul key={rIdx} className="flex items-center justify-center gap-3">
-              {row.map((item) => (
-                <Tile key={item.id} item={item} />
-              ))}
-            </ul>
-          ))}
-        </div>
-
-        {/* Tablet (sm/md), Compact Laptop (lg/xl <1440px) & Desktop (2xl+): all 7 columns on one balanced staggered wave */}
+        {/* Single 14-item list: 4-3-4-3 centered weave on mobile (<640px) and 7×2 staggered wave on sm+. */}
         <ul
           aria-label={t("supportedPlatforms")}
-          className="mx-auto mt-20 hidden max-w-[900px] items-start justify-center sm:flex sm:gap-x-3 md:mt-24 md:gap-x-4 lg:gap-x-5 2xl:gap-x-[25px]"
+          className="mx-auto mt-14 flex max-w-[308px] flex-wrap justify-center gap-3 sm:mt-20 sm:grid sm:max-w-[900px] sm:grid-flow-col sm:grid-rows-2 sm:justify-center sm:gap-3 md:mt-24 md:gap-4 lg:gap-5 2xl:gap-[25px] max-sm:[&>li:nth-child(5)]:ms-6 max-sm:[&>li:nth-child(7)]:me-6 sm:[&>li:nth-child(4n+3)]:translate-y-6 sm:[&>li:nth-child(4n+4)]:translate-y-6 md:[&>li:nth-child(4n+3)]:translate-y-7 md:[&>li:nth-child(4n+4)]:translate-y-7 lg:[&>li:nth-child(4n+3)]:translate-y-8 lg:[&>li:nth-child(4n+4)]:translate-y-8 2xl:[&>li:nth-child(4n+3)]:translate-y-[34px] 2xl:[&>li:nth-child(4n+4)]:translate-y-[34px]"
         >
-          {columns.map((col, c) => (
-            <li
-              key={c}
-              className={c % 2 === 1 ? "pt-6 md:pt-7 lg:pt-8 2xl:pt-[34px]" : undefined}
-            >
-              <ul className="flex flex-col gap-3 md:gap-4 lg:gap-5 2xl:gap-[25px]">
-                {col.map((item) => (
-                  <Tile key={item.id} item={item} />
-                ))}
-              </ul>
-            </li>
+          {items.map((item) => (
+            <Tile key={item.id} item={item} />
           ))}
         </ul>
 

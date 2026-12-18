@@ -3,7 +3,6 @@
 import * as React from "react"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
-import "./pushpin-tear-footer.css"
 
 /**
  * Pushpin Tear Footer — a site footer made as a torn poster. An electric-blue
