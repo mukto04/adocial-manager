@@ -227,13 +227,20 @@ export function IntroHero() {
   const { AD_PLATFORMS, HERO, HOME } = useSiteData();
   const t = useTranslations("ui.IntroHero");
   const heroSubtitles = useMemo(() => [HOME.intro.lede, ...HERO.trust], [HOME, HERO]);
-  const ref = useRef<HTMLElement>(null);
+  const heroH = useRef(900);
   const reduce = useReducedMotion();
-  // 0 while the hero fills the screen -> 1 once it has scrolled fully away.
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  useEffect(() => {
+    const update = () => {
+      heroH.current = Math.max(560, window.innerHeight || 900);
+    };
+    update();
+    window.addEventListener("resize", update, { passive: true });
+    return () => window.removeEventListener("resize", update);
+  }, []);
+  // Window scroll normalized against viewport height avoids offsetParent/scrollHeight forced reflow on mount.
+  const { scrollY } = useScroll();
   const frozen = useMotionValue(0);
-  // Function transform keeps opacity JS-driven (see StatementReveal note).
-  const live = useTransform(scrollYProgress, (v) => v);
+  const live = useTransform(scrollY, (y) => Math.min(1, Math.max(0, y / heroH.current)));
   const spread = reduce ? frozen : live;
 
   const copyY = useTransform(spread, [0, 1], [0, -90]);
@@ -241,7 +248,6 @@ export function IntroHero() {
 
   return (
     <section
-      ref={ref}
       id="home"
       aria-label={t("introduction")}
       className="relative isolate flex min-h-svh flex-col overflow-hidden bg-canvas"

@@ -47,6 +47,7 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [hl, setHl] = useState<{ top: number; height: number } | null>(null);
   const litHref = preview ?? pathname;
   useLayoutEffect(() => {
+    if (!open) return;
     const measure = () => {
       const row = listRef.current?.querySelector<HTMLElement>(`a[data-href="${litHref}"]`);
       // Measure the <li>: it is transformed by the reveal, so it is the link's offsetParent.

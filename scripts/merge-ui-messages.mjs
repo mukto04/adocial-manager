@@ -16,5 +16,6 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
   }
   console.log(f, Object.keys(frag).length, "components");
 }
-const { meta, data, ui: _old, ...rest } = en;
+const { meta, data, ...rest } = en;
+delete rest.ui; // replaced by the merged ui
 fs.writeFileSync(enFile, JSON.stringify({ meta, ui, data, ...rest }, null, 2) + "\n");
